@@ -17,14 +17,17 @@ faq:
     resposta: "Só quando o problema é entrega, ou seja, o anúncio quase não aparece. Se as pessoas veem o anúncio e não clicam, clicam e não chamam ou chamam e somem, mais verba só aumenta o desperdício. Primeiro descubra em qual etapa a campanha trava."
   - pergunta: "Como saber se o problema é o imóvel e não o anúncio?"
     resposta: "Desconfie do imóvel quando criativos diferentes falham do mesmo jeito, quando os contatos somem logo depois de saber o preço e quando o mesmo imóvel também não gera procura nos portais. Nesses casos, a conversa é com o proprietário, sobre preço ou condição, não com o gerenciador de anúncios."
+capa:
+  src: ./imagens/anuncios-de-imoveis-que-nao-geram-leads.jpg
+  alt: "Homem de terno sentado à mesa do escritório olhando pensativo para o notebook"
+  autor: "Kampus Production"
+  autorUrl: "https://www.pexels.com/@kampus"
+  fonteUrl: "https://www.pexels.com/photo/pensive-man-sitting-behind-his-desk-using-laptop-8428053/"
 ---
 
 Quando anúncios de imóveis não geram leads, o problema está em uma de cinco etapas: o anúncio não está sendo entregue, as pessoas não param para ver, clicam mas não chamam, chamam mas somem, ou conversam mas não marcam visita. Cada etapa tem sintomas próprios e uma correção diferente. Por isso, antes de trocar tudo ou aumentar a verba, siga os passos na ordem e descubra onde a campanha trava.
 
 O guia de [tráfego pago para imobiliárias](/blog/trafego-pago-para-imobiliarias/) lista os erros mais comuns. Este post faz o caminho inverso: parte do sintoma que você está vendo e chega à causa.
-
-![Homem de terno sentado à mesa do escritório olhando pensativo para o notebook](./imagens/anuncios-de-imoveis-que-nao-geram-leads.jpg)
-*Foto: [Kampus Production](https://www.pexels.com/@kampus) / [Pexels](https://www.pexels.com/photo/pensive-man-sitting-behind-his-desk-using-laptop-8428053/)*
 
 ## Antes de começar: junte os números certos
 

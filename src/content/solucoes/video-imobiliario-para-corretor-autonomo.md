@@ -50,6 +50,12 @@ relacionados:
   - como-fazer-video-de-imovel
   - como-anunciar-imoveis-na-internet
   - trafego-pago-para-imobiliarias
+capa:
+  src: ./imagens/video-imobiliario-para-corretor-autonomo.jpg
+  alt: "Homem gravando conteúdo com o celular preso num tripé, dentro de casa"
+  autor: "Kampus Production"
+  autorUrl: "https://www.pexels.com/@kampus"
+  fonteUrl: "https://www.pexels.com/photo/an-influencer-using-his-smartphone-on-a-tripod-7514834/"
 ---
 
 ## O corretor autônomo vende o imóvel e vende a si mesmo

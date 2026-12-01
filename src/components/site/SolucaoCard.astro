@@ -1,0 +1,46 @@
+---
+import { Image } from 'astro:assets';
+import { ArrowUpRight } from 'lucide-react';
+import { publico, servico } from '@/config/site';
+import { PUBLICO_ICON, SERVICO_ICON } from '@/lib/icons';
+import { capitalizar, solucaoUrl, type Solucao } from '@/lib/content';
+
+type Props = {
+  solucao: Solucao;
+  as?: 'h2' | 'h3';
+  /** Mostra o resumo da solução (no índice). */
+  resumo?: boolean;
+};
+const { solucao, as: Titulo = 'h3', resumo = false } = Astro.props;
+const { data } = solucao;
+const serv = servico(data.servico);
+const pub = publico(data.publico);
+const ServIcon = SERVICO_ICON[data.servico];
+const PubIcon = PUBLICO_ICON[data.publico];
+const busca = `${data.title} ${data.nicho} ${pub?.nome ?? ''} ${serv?.nome ?? ''} ${data.keywords.join(' ')}`;
+---
+
+<a
+  href={solucaoUrl(solucao.id)}
+  data-filtro-item
+  data-servico={data.servico}
+  data-publico={data.publico}
+  data-busca={busca}
+  class="card-link group flex h-full flex-col overflow-hidden"
+>
+  <div class="media media-zoom aspect-[16/9]">
+    <Image src={data.capa.src} alt={data.capa.alt} widths={[400, 640, 900]} sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw" />
+    <div class="shade-b"></div>
+    <span class="badge badge-glass absolute left-4 top-4">{ServIcon && <ServIcon className="h-3.5 w-3.5 text-brand-300" />}{serv?.slug === 'video-imobiliario' ? 'Vídeo' : serv?.nome}</span>
+    <span class="absolute bottom-3 left-4 right-4 truncate font-display text-sm font-semibold text-white/90">{capitalizar(data.nicho)}</span>
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    <span class="flex items-center gap-1.5 text-xs font-medium text-ink-300">{PubIcon && <PubIcon className="h-3.5 w-3.5 text-brand-400" />}{pub?.nome}</span>
+    <Titulo class="mt-2 font-display text-[1.05rem] font-bold leading-snug text-white transition-colors group-hover:text-brand-100" style="text-wrap: balance">{data.title}</Titulo>
+    {resumo && <p class="mt-2.5 line-clamp-2 text-sm leading-relaxed text-ink-300">{data.description}</p>}
+    <div class="mt-auto flex items-center justify-between pt-5">
+      <span class="text-xs font-semibold text-brand-300">Ver solução</span>
+      <span class="card-arrow"><ArrowUpRight className="h-4 w-4" /></span>
+    </div>
+  </div>
+</a>

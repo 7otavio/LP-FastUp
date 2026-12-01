@@ -17,14 +17,17 @@ faq:
     resposta: "Não existe regra fixa. Uma sugestão é fazer três ou quatro tentativas espaçadas ao longo de duas semanas, cada uma com algo novo, e depois encerrar com uma mensagem educada deixando a porta aberta. Se a pessoa pedir para não receber mais mensagens, pare na hora e registre o pedido."
   - pergunta: "Posso mandar uma lista de imóveis logo na primeira resposta?"
     resposta: "Evite. Sem saber o que a pessoa procura, a lista vira ruído e ela para de ler. Responda primeiro sobre o imóvel que ela viu, faça uma ou duas perguntas e só então envie outras opções, poucas e escolhidas a dedo."
+capa:
+  src: ./imagens/como-responder-lead-imobiliario-no-whatsapp.jpg
+  alt: "Homem sentado à mesa de madeira digitando no celular, com notebook, caderno e xícara de café à frente"
+  autor: "Zen Chung"
+  autorUrl: "https://www.pexels.com/@zen-chung"
+  fonteUrl: "https://www.pexels.com/photo/faceless-guy-freelancer-working-on-netbook-in-house-5749146/"
 ---
 
 Para responder um lead imobiliário no WhatsApp, responda em minutos durante o horário de atendimento, comece falando do imóvel ou do assunto que trouxe a pessoa até você, faça uma ou duas perguntas por vez e ofereça a visita assim que o perfil fizer sentido. Fora do horário, uma mensagem de ausência avisa quando você volta, e o retorno sai no primeiro horário do dia seguinte. Quem para de responder recebe follow-up com data marcada. Quem pede para parar não recebe mais nada.
 
 Os canais que trazem esse contato estão no guia de [como anunciar imóveis na internet](/blog/como-anunciar-imoveis-na-internet/). Aqui o foco é o que acontece depois que a mensagem chega.
-
-![Homem sentado à mesa de madeira digitando no celular, com notebook, caderno e xícara de café à frente](./imagens/como-responder-lead-imobiliario-no-whatsapp.jpg)
-*Foto: [Zen Chung](https://www.pexels.com/@zen-chung) / [Pexels](https://www.pexels.com/photo/faceless-guy-freelancer-working-on-netbook-in-house-5749146/)*
 
 ## Prazo de resposta: o que fazer em cada horário
 

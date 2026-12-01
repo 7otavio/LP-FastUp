@@ -49,6 +49,12 @@ faq:
 relacionados:
   - como-fazer-video-de-imovel
   - trafego-pago-para-imobiliarias
+capa:
+  src: ./imagens/video-imobiliario-para-lancamentos-na-planta.jpg
+  alt: "Maquete de empreendimento residencial com torres e área verde"
+  autor: "Engin Akyurt"
+  autorUrl: "https://www.pexels.com/@enginakyurt"
+  fonteUrl: "https://www.pexels.com/photo/a-high-raised-concrete-building-3656188/"
 ---
 
 ## Como mostrar o que ainda não existe

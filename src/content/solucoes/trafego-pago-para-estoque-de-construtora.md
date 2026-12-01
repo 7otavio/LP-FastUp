@@ -52,14 +52,17 @@ relacionados:
   - trafego-pago-para-imobiliarias
   - anuncios-de-imoveis-que-nao-geram-leads
   - funil-de-vendas-imobiliario
+capa:
+  src: ./imagens/trafego-pago-para-estoque-de-construtora.jpg
+  alt: "Sala de apartamento novo e vazio, com piso de madeira, paredes brancas e janelas amplas"
+  autor: "Max Vakhtbovych"
+  autorUrl: "https://www.pexels.com/@artbovich"
+  fonteUrl: "https://www.pexels.com/photo/white-room-with-wooden-flooring-8146158/"
 ---
 
 ## Estoque pronto pede outra campanha, não a do lançamento
 
 Quando o prédio fica pronto e ainda sobram unidades, muita construtora repete a campanha do lançamento: fachada, lazer, localização. Só que agora o comprador pode ver o apartamento de verdade, e é isso que ele quer. Falar do empreendimento inteiro atrai gente interessada em tipologias que já esgotaram e esconde justamente o que está disponível.
-
-![Sala de apartamento novo e vazio, com piso de madeira, paredes brancas e janelas amplas](./imagens/trafego-pago-para-estoque-de-construtora.jpg)
-*Foto: [Max Vakhtbovych](https://www.pexels.com/@artbovich) / [Pexels](https://www.pexels.com/photo/white-room-with-wooden-flooring-8146158/)*
 
 A campanha de estoque inverte a lógica. Cada unidade vira um anúncio, com andar, face, planta, vaga e o que ela tem de melhor. O vídeo é da unidade real, gravado na hora em que ela recebe mais luz, com a vista que o comprador vai ter da janela. E a mensagem fala com quem tem pressa: quem paga aluguel, quem vendeu outro imóvel ou quem não quer esperar anos de obra. "Pronto para morar" é um argumento que nenhum lançamento tem.
 

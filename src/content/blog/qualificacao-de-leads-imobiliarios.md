@@ -17,14 +17,17 @@ faq:
     resposta: "Não descarte de qualquer jeito. Registre o motivo, pergunte se a pessoa quer receber novidades no futuro e, se ela aceitar, marque um novo contato mais para frente. Se ela não quiser, encerre com uma mensagem educada e não insista."
   - pergunta: "Devo perguntar a renda do cliente logo no início?"
     resposta: "Na maioria dos casos, não. Pergunte primeiro como ele pretende pagar. Se for financiar, sugira uma simulação com o banco ou com um correspondente bancário antes da visita. Assim a capacidade de pagamento aparece sem uma pergunta invasiva logo de cara."
+capa:
+  src: ./imagens/qualificacao-de-leads-imobiliarios.jpg
+  alt: "Corretor de terno conversando com um casal numa mesa, com uma pasta de anotações aberta à frente"
+  autor: "Kampus Production"
+  autorUrl: "https://www.pexels.com/@kampus"
+  fonteUrl: "https://www.pexels.com/photo/salesman-discussing-real-estate-to-a-senior-couple-8815884/"
 ---
 
 Qualificação de leads imobiliários é descobrir, nas primeiras conversas, se o contato tem perfil para comprar o imóvel que você oferece e em quanto tempo. Na prática, você confere sete critérios: finalidade (morar ou investir), região, faixa de valor, forma de pagamento, prazo, quem decide e o que é inegociável. Com essas respostas, cada lead vira quente, morno ou frio, e cada classificação tem um próximo passo: visita, acompanhamento ou encerramento respeitoso.
 
 O objetivo não é eliminar gente. É dar a cada contato o atendimento certo e parar de lotar a agenda com visitas que não tinham chance.
-
-![Corretor de terno conversando com um casal numa mesa, com uma pasta de anotações aberta à frente](./imagens/qualificacao-de-leads-imobiliarios.jpg)
-*Foto: [Kampus Production](https://www.pexels.com/@kampus) / [Pexels](https://www.pexels.com/photo/salesman-discussing-real-estate-to-a-senior-couple-8815884/)*
 
 ## O que é um lead qualificado no mercado imobiliário
 

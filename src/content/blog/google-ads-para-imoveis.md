@@ -17,14 +17,17 @@ faq:
     resposta: "Não há valor fixo. Na pesquisa, você costuma pagar por clique, e o custo varia com a disputa por cada palavra-chave na sua região. Comece com poucas palavras-chave muito específicas e uma verba que você consiga manter por algumas semanas, e ajuste pelo custo de cada contato."
   - pergunta: "O Perfil da Empresa no Google é a mesma coisa que Google Ads?"
     resposta: "Não. O Perfil da Empresa é a ficha gratuita da imobiliária que aparece no Google e no Maps quando alguém pesquisa o seu nome ou imobiliárias na região. O Google Ads é pago e mostra anúncios para quem pesquisa as palavras-chave que você escolher."
+capa:
+  src: ./imagens/google-ads-para-imoveis.jpg
+  alt: "Mulher sentada no sofá da sala usando notebook e segurando uma caneca"
+  autor: "Andrea Piacquadio"
+  autorUrl: "https://www.pexels.com/@olly"
+  fonteUrl: "https://www.pexels.com/photo/smiling-black-female-drinking-coffee-and-using-netbook-3960438/"
 ---
 
 Google Ads para imóveis vale a pena quando já existe gente pesquisando o tipo de imóvel que você oferece, na sua região, e quando você tem uma página para onde levar esse clique. É o caso de locação, imóveis comerciais, empreendimentos com nome conhecido e bairros muito procurados. Para começar, monte uma campanha de pesquisa com poucas palavras-chave específicas, uma lista de palavras negativas, anúncios que repetem o que a pessoa buscou e uma forma de medir quantos contatos chegam.
 
 Se quase ninguém pesquisa o tipo de imóvel que você tem, ou se você ainda não tem página de imóvel, o Google pode esperar. A seguir, como decidir e como montar a primeira campanha sem queimar verba.
-
-![Mulher sentada no sofá da sala usando notebook e segurando uma caneca](./imagens/google-ads-para-imoveis.jpg)
-*Foto: [Andrea Piacquadio](https://www.pexels.com/@olly) / [Pexels](https://www.pexels.com/photo/smiling-black-female-drinking-coffee-and-using-netbook-3960438/)*
 
 ## O que muda quando o anúncio está na busca
 

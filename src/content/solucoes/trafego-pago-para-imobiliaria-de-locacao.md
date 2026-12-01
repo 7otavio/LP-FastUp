@@ -54,14 +54,17 @@ relacionados:
   - como-anunciar-imoveis-na-internet
   - como-responder-lead-imobiliario-no-whatsapp
   - qualificacao-de-leads-imobiliarios
+capa:
+  src: ./imagens/trafego-pago-para-imobiliaria-de-locacao.jpg
+  alt: "Mão segurando um molho de chaves dentro de uma sala clara e mobiliada"
+  autor: "Jakub Zerdzicki"
+  autorUrl: "https://www.pexels.com/@jakubzerdzicki"
+  fonteUrl: "https://www.pexels.com/photo/hand-holding-keys-in-modern-home-interior-29871187/"
 ---
 
 ## Por que locação pede uma campanha própria
 
 Na venda, o comprador pesquisa por meses. Na locação, a decisão costuma sair em dias. O inquilino tem prazo para deixar o imóvel atual, abre vários anúncios na mesma tarde e chama quem responde primeiro. Ao mesmo tempo, o aluguel atrai muito mais mensagens do que a venda, e boa parte delas não se encaixa nas condições do imóvel.
-
-![Mão segurando um molho de chaves dentro de uma sala clara e mobiliada](./imagens/trafego-pago-para-imobiliaria-de-locacao.jpg)
-*Foto: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) / [Pexels](https://www.pexels.com/photo/hand-holding-keys-in-modern-home-interior-29871187/)*
 
 Por isso, o objetivo da campanha não é gerar o máximo de contatos. É encurtar o tempo entre a devolução das chaves e o novo contrato assinado. Cada mês parado custa condomínio e IPTU ao proprietário e deixa a imobiliária sem receita daquele imóvel.
 

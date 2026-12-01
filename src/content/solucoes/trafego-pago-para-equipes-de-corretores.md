@@ -53,14 +53,17 @@ relacionados:
   - gestao-de-equipe-de-corretores
   - crm-imobiliario
   - como-responder-lead-imobiliario-no-whatsapp
+capa:
+  src: ./imagens/trafego-pago-para-equipes-de-corretores.jpg
+  alt: "Duas mulheres trabalham em notebooks enquanto um colega em pé consulta papéis em escritório claro"
+  autor: "olia danilevich"
+  autorUrl: "https://www.pexels.com/@olia-danilevich"
+  fonteUrl: "https://www.pexels.com/photo/people-working-together-at-the-office-6326260/"
 ---
 
 ## Com equipe, gerar contato é só metade do trabalho
 
 Numa imobiliária com vários corretores, a campanha pode trazer bons contatos e mesmo assim dar prejuízo. O lead cai num grupo e ninguém assume, dois corretores disputam o mesmo cliente ou a resposta demora porque cada um acha que o outro vai atender. No fim do mês, o gestor sabe quanto investiu, mas não sabe quem converteu.
-
-![Duas mulheres trabalham em notebooks enquanto um colega em pé consulta papéis em escritório claro](./imagens/trafego-pago-para-equipes-de-corretores.jpg)
-*Foto: [olia danilevich](https://www.pexels.com/@olia-danilevich) / [Pexels](https://www.pexels.com/photo/people-working-together-at-the-office-6326260/)*
 
 Por isso, a campanha para equipes começa pela entrega, não pelo anúncio. Antes de gastar o primeiro real, é preciso saber para onde vai cada contato, quem é o dono dele e o que acontece se ninguém responder.
 

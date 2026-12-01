@@ -51,14 +51,17 @@ relacionados:
   - como-captar-imoveis
   - como-fazer-video-de-imovel
   - conteudo-para-corretor-de-imoveis
+capa:
+  src: ./imagens/video-imobiliario-para-captacao-de-imoveis.jpg
+  alt: "Corretora mostrando um tablet a um casal de proprietários dentro de casa"
+  autor: "Kampus Production"
+  autorUrl: "https://www.pexels.com/@kampus"
+  fonteUrl: "https://www.pexels.com/photo/a-couple-and-a-real-estate-agent-looking-at-a-digital-tablet-8730014/"
 ---
 
 ## O proprietário quer ver antes de assinar
 
 Na reunião de captação, o proprietário tem uma pergunta na cabeça: o que você vai fazer de diferente das outras imobiliárias? Responder com 'muita divulgação' não convence. Mostrar convence.
-
-![Corretora mostrando um tablet a um casal de proprietários dentro de casa](./imagens/video-imobiliario-para-captacao-de-imoveis.jpg)
-*Foto: [Kampus Production](https://www.pexels.com/@kampus) / [Pexels](https://www.pexels.com/photo/a-couple-and-a-real-estate-agent-looking-at-a-digital-tablet-8730014/)*
 
 O portfólio de vídeos é o argumento mais concreto que o corretor pode levar. No celular ou no tablet, o dono vê como outros imóveis foram apresentados: a luz, o ritmo, as informações na tela. Na hora, ele imagina a própria casa ali. E quando ele diz que o imóvel já está em várias imobiliárias, o vídeo responde sem discussão: em quantas delas o imóvel aparece desse jeito?
 

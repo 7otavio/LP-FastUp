@@ -52,14 +52,17 @@ relacionados:
   - qualificacao-de-leads-imobiliarios
   - trafego-pago-para-imobiliarias
   - funil-de-vendas-imobiliario
+capa:
+  src: ./imagens/trafego-pago-para-imoveis-para-investidores.jpg
+  alt: "Studio compacto e claro, com cama, divisória de madeira e cozinha integrada ao fundo"
+  autor: "Max Vakhtbovych"
+  autorUrl: "https://www.pexels.com/@artbovich"
+  fonteUrl: "https://www.pexels.com/photo/apartment-studio-interior-8142976/"
 ---
 
 ## O investidor compra pela conta, não pelo tour
 
 Studio e compacto costumam ter dois compradores: quem quer morar e quem quer investir. O segundo é mais racional. Antes de visitar, ele quer ver tabela, planta, metragem, previsão de condomínio e o que existe em volta. Anúncio feito só de vídeo bonito e área de lazer gera curiosidade, mas não responde às perguntas que ele faz primeiro.
-
-![Studio compacto e claro, com cama, divisória de madeira e cozinha integrada ao fundo](./imagens/trafego-pago-para-imoveis-para-investidores.jpg)
-*Foto: [Max Vakhtbovych](https://www.pexels.com/@artbovich) / [Pexels](https://www.pexels.com/photo/apartment-studio-interior-8142976/)*
 
 Por isso o criativo para investidor é mais objetivo. Mostra a localização com fatos: a universidade a poucos minutos a pé, o hospital na mesma rua, o polo de empresas do bairro, sempre que for verdade. Mostra a planta e como ela aproveita cada metro. E coloca no texto a tabela e as condições aprovadas pela incorporadora, para quem não tem perfil desistir antes de chamar.
 

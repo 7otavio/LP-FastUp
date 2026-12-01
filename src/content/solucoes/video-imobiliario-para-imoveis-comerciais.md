@@ -56,14 +56,17 @@ faq:
 relacionados:
   - como-fazer-video-de-imovel
   - como-anunciar-imoveis-na-internet
+capa:
+  src: ./imagens/video-imobiliario-para-imoveis-comerciais.jpg
+  alt: "Interior de galpão vazio, iluminado e com piso claro"
+  autor: "Craftsman Concrete Floors"
+  autorUrl: "https://www.pexels.com/@craftsman-concrete-floors-2159674718"
+  fonteUrl: "https://www.pexels.com/photo/spacious-modern-warehouse-interior-in-texas-36217325/"
 ---
 
 ## Empresa decide por informação, não por emoção
 
 No residencial, o vídeo faz o comprador se imaginar morando ali. No comercial, o interessado quer saber se a operação dele cabe no espaço. Ele vai perguntar pé-direito, energia, vagas, banheiros, acesso de carga, valor e condomínio. Se o vídeo não responde, ele liga para perguntar ou passa para o próximo anúncio.
-
-![Interior de galpão vazio, iluminado e com piso claro](./imagens/video-imobiliario-para-imoveis-comerciais.jpg)
-*Foto: [Craftsman Concrete Floors](https://www.pexels.com/@craftsman-concrete-floors-2159674718) / [Pexels](https://www.pexels.com/photo/spacious-modern-warehouse-interior-in-texas-36217325/)*
 
 Por isso, o vídeo comercial tem tom objetivo. Os dados aparecem na tela no momento em que o ambiente é mostrado: a metragem na tomada aberta, o pé-direito junto da imagem do teto, as vagas no estacionamento. A trilha fica baixa e o ritmo é de visita técnica, não de propaganda.
 

@@ -17,14 +17,17 @@ faq:
     resposta: "Pode mostrar uma referência visual, sempre indicada como aproximada. As medidas e as divisas que valem estão na documentação do imóvel, como a matrícula e a planta. Não afirme no vídeo que as linhas desenhadas são as divisas exatas."
   - pergunta: "A Fast Up faz o voo com drone?"
     resposta: "Não. A Fast Up faz o roteiro, a captação em solo e a edição. Quando o imóvel tem imagens aéreas feitas por um piloto habilitado, elas entram na edição junto com o tour interno."
+capa:
+  src: ./imagens/video-de-imovel-com-drone.jpg
+  alt: "Drone branco com câmera voando sobre telhados sob céu azul"
+  autor: "Atlantic Ambience"
+  autorUrl: "https://www.pexels.com/@freestockpro"
+  fonteUrl: "https://www.pexels.com/photo/selective-focus-photograph-of-white-quadcopter-drone-during-blue-hour-319968/"
 ---
 
 Vídeo de imóvel com drone vale a pena quando a localização, o terreno ou a vista fazem parte do que está sendo vendido: loteamentos, imóveis rurais, casas em condomínio, casas com terreno grande, imóveis com vista ou perto da praia, lançamentos e alto padrão. Nesses casos, poucos segundos de imagem aérea mostram o que nenhuma tomada no chão consegue. Em apartamento sem vista numa região adensada, o drone acrescenta pouco. E mesmo quando compensa, ele funciona melhor no gancho e no contexto do vídeo, não como o vídeo inteiro.
 
 Este guia trata só da parte aérea: quando usar, o que mostrar, quais tomadas pedir e como contratar o piloto. Roteiro, gravação e edição do tour interno estão no guia de [como fazer vídeo de imóvel](/blog/como-fazer-video-de-imovel/).
-
-![Drone branco com câmera voando sobre telhados sob céu azul](./imagens/video-de-imovel-com-drone.jpg)
-*Foto: [Atlantic Ambience](https://www.pexels.com/@freestockpro) / [Pexels](https://www.pexels.com/photo/selective-focus-photograph-of-white-quadcopter-drone-during-blue-hour-319968/)*
 
 ## Quando o drone vale a pena
 

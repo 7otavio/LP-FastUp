@@ -51,14 +51,17 @@ faq:
 relacionados:
   - como-fazer-video-de-imovel
   - video-de-imovel-com-drone
+capa:
+  src: ./imagens/video-imobiliario-para-locacao-por-temporada.jpg
+  alt: "Varanda de madeira com redes coloridas, mesa com cadeiras e vegetação tropical ao fundo"
+  autor: "Maria Camila Castaño"
+  autorUrl: "https://www.pexels.com/@mariacamila"
+  fonteUrl: "https://www.pexels.com/photo/hammocks-at-a-balcony-7329929/"
 ---
 
 ## O hóspede escolhe os dias, não os cômodos
 
 Quem procura casa de temporada já sabe a cidade e as datas. O que ainda está decidindo é como vão ser esses dias: café da manhã na varanda, tarde na piscina, churrasco à noite, crianças indo a pé até a praia. Um tour que só passa pelos cômodos responde metade da pergunta. O vídeo de temporada precisa mostrar a estadia.
-
-![Varanda de madeira com redes coloridas, mesa com cadeiras e vegetação tropical ao fundo](./imagens/video-imobiliario-para-locacao-por-temporada.jpg)
-*Foto: [Maria Camila Castaño](https://www.pexels.com/@mariacamila) / [Pexels](https://www.pexels.com/photo/hammocks-at-a-balcony-7329929/)*
 
 Por isso, o roteiro segue a ordem de um dia, não a planta da casa. A chegada, a área externa com boa luz, os quartos com as camas arrumadas, a cozinha pronta para usar. Quando a localização é argumento, entra o caminho real a pé até a praia, o centro ou o comércio, com o tempo de caminhada dito sem arredondar para baixo. Imagens aéreas entram quando houver, feitas por um piloto habilitado. O guia de [vídeo de imóvel com drone](/blog/video-de-imovel-com-drone/) mostra quando elas valem a pena.
 

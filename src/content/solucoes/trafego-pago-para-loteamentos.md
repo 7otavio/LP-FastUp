@@ -49,6 +49,12 @@ faq:
 relacionados:
   - trafego-pago-para-imobiliarias
   - funil-de-vendas-imobiliario
+capa:
+  src: ./imagens/trafego-pago-para-loteamentos.jpg
+  alt: "Vista aérea de terreno rural dividido em áreas demarcadas, com árvores espalhadas"
+  autor: "Pexels User"
+  autorUrl: "https://www.pexels.com/@pexels-user-422927472"
+  fonteUrl: "https://www.pexels.com/photo/aerial-view-of-trees-in-desert-15422584/"
 ---
 
 ## Por que loteamento pede uma campanha própria

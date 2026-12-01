@@ -53,14 +53,17 @@ faq:
 relacionados:
   - como-fazer-video-de-imovel
   - video-de-imovel-com-drone
+capa:
+  src: ./imagens/video-imobiliario-para-imoveis-na-praia.jpg
+  alt: "Vista de uma rua entre prédios que termina na faixa de areia, com coqueiros e o mar ao fundo"
+  autor: "Juan Pablo Daniel"
+  autorUrl: "https://www.pexels.com/@who0ne"
+  fonteUrl: "https://www.pexels.com/photo/coastal-cityscape-with-modern-architecture-40271967/"
 ---
 
 ## O vídeo faz o papel da primeira visita
 
 No litoral, é comum o comprador morar longe do imóvel. Ele não passa na frente por acaso nem visita três apartamentos numa tarde. Antes de pegar a estrada, quer ter certeza de que a viagem vale a pena. Por isso, o vídeo de imóvel na praia precisa ser completo, não só bonito.
-
-![Vista de uma rua entre prédios que termina na faixa de areia, com coqueiros e o mar ao fundo](./imagens/video-imobiliario-para-imoveis-na-praia.jpg)
-*Foto: [Juan Pablo Daniel](https://www.pexels.com/@who0ne) / [Pexels](https://www.pexels.com/photo/coastal-cityscape-with-modern-architecture-40271967/)*
 
 Completo quer dizer: todos os ambientes, na ordem de quem entra, sem pular a área de serviço ou o banheiro antigo. O caminho real a pé até a areia, com o tempo de caminhada na tela. A vista como o olho vê, com os prédios vizinhos que estiverem no meio. E o sol: onde ele bate de manhã e à tarde, porque quem vai passar o verão ali costuma perguntar isso logo no primeiro contato.
 

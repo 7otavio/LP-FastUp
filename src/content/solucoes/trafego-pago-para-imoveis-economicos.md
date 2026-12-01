@@ -54,14 +54,17 @@ relacionados:
   - qualificacao-de-leads-imobiliarios
   - trafego-pago-para-imobiliarias
   - funil-de-vendas-imobiliario
+capa:
+  src: ./imagens/trafego-pago-para-imoveis-economicos.jpg
+  alt: "Mulher sorri segurando as chaves ao lado do companheiro em apartamento claro com caixas de mudança"
+  autor: "Gustavo Fring"
+  autorUrl: "https://www.pexels.com/@gustavo-fring"
+  fonteUrl: "https://www.pexels.com/photo/a-happy-woman-holding-a-bunch-of-keys-4971275/"
 ---
 
 ## Por que imóvel econômico pede uma campanha própria
 
 Quem procura um imóvel econômico muitas vezes está comprando o primeiro. Paga aluguel, quer sair dele e tem muitas dúvidas: quanto precisa de entrada, se pode usar o FGTS, se tem direito a subsídio e, principalmente, se o banco vai aprovar. O anúncio desperta interesse com facilidade, porque fala de um sonho concreto. O difícil é transformar esse interesse em crédito aprovado.
-
-![Mulher sorri segurando as chaves ao lado do companheiro em apartamento claro com caixas de mudança](./imagens/trafego-pago-para-imoveis-economicos.jpg)
-*Foto: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) / [Pexels](https://www.pexels.com/photo/a-happy-woman-holding-a-bunch-of-keys-4971275/)*
 
 Por isso, a medida de sucesso não é o número de mensagens. Um anúncio barato que enche o WhatsApp de gente sem condição de financiar sai caro na ponta: ocupa o plantão e esconde quem poderia comprar. O que interessa é quantos contatos chegam à simulação e quantos têm o crédito aprovado.
 

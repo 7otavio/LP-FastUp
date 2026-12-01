@@ -17,14 +17,17 @@ faq:
     resposta: "Mostre o que ele ganha: um plano de divulgação concreto, com fotos, vídeo, anúncios e relatório de visitas, um prazo definido e um único preço no mercado. Proponha um prazo razoável e combine que a renovação depende do trabalho entregue."
   - pergunta: "Quantos imóveis um corretor deve captar por mês?"
     resposta: "Não existe um número certo para todo mundo. Parta da sua meta de vendas e dos seus próprios números: quantos imóveis captados recebem proposta e quantos proprietários você precisa abordar para conseguir uma autorização. Com isso, a meta de captação sai da sua realidade, não de um palpite."
+capa:
+  src: ./imagens/como-captar-imoveis.jpg
+  alt: "Corretor com prancheta conversando com um casal sentado no sofá da sala"
+  autor: "Alena Darmel"
+  autorUrl: "https://www.pexels.com/@a-darmel"
+  fonteUrl: "https://www.pexels.com/photo/realtor-talking-to-clients-7641869/"
 ---
 
 Para captar imóveis para vender, combine dois movimentos: captação ativa, em que você vai atrás do proprietário (indicação, presença no bairro, síndicos, quem anuncia sozinho e parcerias), e captação passiva, em que o proprietário chega até você por conteúdo e anúncios. Depois, chegue preparado à conversa, mostre uma análise de preço com imóveis parecidos, apresente um plano de marketing concreto e saia com a autorização por escrito, com ou sem exclusividade.
 
 Sem imóvel bom na carteira, não há o que anunciar. Este guia mostra onde encontrar proprietários, como abordar, como conversar sobre preço e como decidir sobre exclusividade.
-
-![Corretor com prancheta conversando com um casal sentado no sofá da sala](./imagens/como-captar-imoveis.jpg)
-*Foto: [Alena Darmel](https://www.pexels.com/@a-darmel) / [Pexels](https://www.pexels.com/photo/realtor-talking-to-clients-7641869/)*
 
 ## Por que a captação vem antes de qualquer anúncio
 

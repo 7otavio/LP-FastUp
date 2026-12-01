@@ -48,6 +48,12 @@ faq:
 relacionados:
   - trafego-pago-para-imobiliarias
   - funil-de-vendas-imobiliario
+capa:
+  src: ./imagens/trafego-pago-para-lancamentos-na-planta.jpg
+  alt: "Guindastes de obra ao lado de prédios residenciais em construção"
+  autor: "Timothy Huliselan"
+  autorUrl: "https://www.pexels.com/@timothy-huliselan-205951426"
+  fonteUrl: "https://www.pexels.com/photo/yellow-tower-cranes-beside-buildings-11960186/"
 ---
 
 ## O lançamento tem fases, e a campanha também

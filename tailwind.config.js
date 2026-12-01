@@ -39,8 +39,17 @@ export default {
           soft: '#28C228',
         },
       },
+      maxWidth: {
+        prose: '46rem',
+      },
+      transitionTimingFunction: {
+        'out-expo': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
       boxShadow: {
         glow: '0 0 40px -8px rgba(29, 179, 29, 0.5)',
+        'glow-sm': '0 0 24px -6px rgba(29, 179, 29, 0.45)',
+        lift: '0 24px 60px -24px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(84, 214, 84, 0.12)',
+        panel: 'inset 0 1px 0 0 rgba(255, 255, 255, 0.06), 0 30px 80px -40px rgba(0, 0, 0, 0.8)',
         'glow-lg': '0 0 80px -10px rgba(29, 179, 29, 0.45)',
         card: '0 12px 40px -12px rgba(0,0,0,0.35)',
       },
@@ -70,6 +79,14 @@ export default {
           '0%': { backgroundPosition: '0 0' },
           '100%': { backgroundPosition: '40px 40px' },
         },
+        shimmer: {
+          '0%': { backgroundPosition: '-400px 0' },
+          '100%': { backgroundPosition: '400px 0' },
+        },
+        'toast-in': {
+          '0%': { opacity: '0', transform: 'translate(-50%, 12px) scale(.98)' },
+          '100%': { opacity: '1', transform: 'translate(-50%, 0) scale(1)' },
+        },
       },
       animation: {
         'fade-up': 'fade-up 0.7s cubic-bezier(0.16,1,0.3,1) both',
@@ -78,6 +95,8 @@ export default {
         'pulse-ring': 'pulse-ring 2.5s cubic-bezier(0.16,1,0.3,1) infinite',
         'marquee': 'marquee 28s linear infinite',
         'grid-pan': 'grid-pan 8s linear infinite',
+        shimmer: 'shimmer 1.6s linear infinite',
+        'toast-in': 'toast-in .35s cubic-bezier(0.16,1,0.3,1) both',
       },
     },
   },

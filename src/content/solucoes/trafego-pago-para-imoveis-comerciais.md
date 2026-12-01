@@ -55,14 +55,17 @@ relacionados:
   - trafego-pago-para-imobiliarias
   - google-ads-para-imoveis
   - qualificacao-de-leads-imobiliarios
+capa:
+  src: ./imagens/trafego-pago-para-imoveis-comerciais.jpg
+  alt: "Sala comercial vazia com piso de madeira clara, forro com luminárias e janela"
+  autor: "Peter Vang"
+  autorUrl: "https://www.pexels.com/@peter-vang-2157328093"
+  fonteUrl: "https://www.pexels.com/photo/spacious-modern-office-with-natural-light-35539060/"
 ---
 
 ## Imóvel comercial é decisão técnica
 
 Quem procura sala, loja ou galpão não está escolhendo onde morar. É um empresário, um profissional liberal ou um investidor, muitas vezes com sócios, avaliando se o espaço comporta a operação. As perguntas são diretas: quantos metros, qual o pé-direito, qual a carga de energia, quantas vagas, se o caminhão entra, quantas pessoas passam na frente.
-
-![Sala comercial vazia com piso de madeira clara, forro com luminárias e janela](./imagens/trafego-pago-para-imoveis-comerciais.jpg)
-*Foto: [Peter Vang](https://www.pexels.com/@peter-vang-2157328093) / [Pexels](https://www.pexels.com/photo/spacious-modern-office-with-natural-light-35539060/)*
 
 Isso muda o anúncio. A emoção do imóvel residencial dá lugar à informação. Um vídeo que mostra a fachada, a porta de carga e o quadro de energia convence mais do que uma trilha bonita. E como as opções do Meta para segmentar por profissão ou cargo são limitadas, é o próprio anúncio que separa quem precisa daquele espaço de quem só está olhando.
 

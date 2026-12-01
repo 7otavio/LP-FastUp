@@ -1,0 +1,40 @@
+---
+import { ListOrdered } from 'lucide-react';
+
+type Props = { itens: { slug: string; text: string }[] };
+const { itens } = Astro.props;
+---
+
+{itens.length > 2 && (
+  <nav aria-label="Sumário" data-toc>
+    <p class="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-ink-400"><ListOrdered className="h-4 w-4 text-brand-400" />Neste artigo</p>
+    <ol class="mt-4 space-y-0.5 border-l border-white/[0.06]">
+      {itens.map((item) => (
+        <li><a href={`#${item.slug}`} class="toc-link -ml-px" data-toc-link={item.slug}>{item.text}</a></li>
+      ))}
+    </ol>
+  </nav>
+)}
+
+<script>
+  // Destaca no sumário a seção que está sendo lida.
+  const links = new Map<string, HTMLAnchorElement>();
+  document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]').forEach((a) => {
+    const slug = a.dataset.tocLink!;
+    // O mesmo sumário aparece no celular e no desktop: guarda o primeiro e marca os dois.
+    if (!links.has(slug)) links.set(slug, a);
+  });
+  const setAtivo = (slug: string) => {
+    document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]').forEach((a) => {
+      a.setAttribute('aria-current', String(a.dataset.tocLink === slug));
+    });
+  };
+  const titulos = [...links.keys()].map((slug) => document.getElementById(slug)).filter(Boolean) as HTMLElement[];
+  if (titulos.length) {
+    const observer = new IntersectionObserver((entries) => {
+      const visivel = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+      if (visivel) setAtivo(visivel.target.id);
+    }, { rootMargin: '-90px 0px -65% 0px' });
+    titulos.forEach((t) => observer.observe(t));
+  }
+</script>

@@ -53,6 +53,12 @@ faq:
 relacionados:
   - como-fazer-video-de-imovel
   - video-de-imovel-com-drone
+capa:
+  src: ./imagens/video-imobiliario-para-condominios-fechados.jpg
+  alt: "Piscina de área de lazer de condomínio com casas e playground ao fundo"
+  autor: "Max Vakhtbovych"
+  autorUrl: "https://www.pexels.com/@artbovich"
+  fonteUrl: "https://www.pexels.com/photo/clear-sky-over-swimming-pool-7546708/"
 ---
 
 ## Em condomínio, a casa vem com o lugar
@@ -64,9 +70,6 @@ Por isso, a produção trabalha em duas camadas. A primeira é o condomínio: po
 ## Gravar o condomínio uma vez, usar em todas as casas
 
 O condomínio é gravado uma vez, com autorização da administração, e vira um banco de trechos. A cada nova casa no mesmo condomínio, a equipe grava só o imóvel e reaproveita portaria, ruas e lazer. O padrão visual se repete, e quem vê duas casas do mesmo lugar reconhece o condomínio na hora.
-
-![Piscina de área de lazer de condomínio com casas e playground ao fundo](./imagens/video-imobiliario-para-condominios-fechados.jpg)
-*Foto: [Max Vakhtbovych](https://www.pexels.com/@artbovich) / [Pexels](https://www.pexels.com/photo/clear-sky-over-swimming-pool-7546708/)*
 
 Para a imobiliária com várias casas no mesmo condomínio, isso muda a conta: menos tempo de gravação por imóvel e um único pedido de autorização para as áreas comuns. Quando houver imagens aéreas, feitas por um piloto habilitado e com o aval da administração, elas mostram a escala e o verde do condomínio. Veja quando elas compensam no guia de [vídeo de imóvel com drone](/blog/video-de-imovel-com-drone/).
 

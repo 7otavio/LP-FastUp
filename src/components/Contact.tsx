@@ -12,7 +12,7 @@ export function Contact() {
       <div className="relative mx-auto max-w-7xl container-px">
         <div className="reveal grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:gap-16">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-brand-400">Contato</p>
+            <p className="eyebrow">Contato</p>
             <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">
               Vamos dar um <span className="text-gradient-green">Up</span> no seu negócio
             </h2>
@@ -44,7 +44,7 @@ export function Contact() {
             </div>
             <h3 className="mt-7 font-display text-2xl font-bold text-white">Seu próximo passo começa com uma conversa.</h3>
             <p className="mt-3 text-sm leading-relaxed text-ink-200">Fale com a equipe sobre os serviços ou tire suas dúvidas sobre o curso.</p>
-            <a href={whatsappLink()} target="_blank" rel="noreferrer noopener" className="group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-500 px-6 py-4 text-base font-bold text-ink-900 shadow-glow transition-all hover:bg-brand-400 hover:shadow-glow-lg">
+            <a href={whatsappLink()} target="_blank" rel="noreferrer noopener" className="btn btn-primary btn-lg group mt-7 w-full">
               Falar no WhatsApp
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>

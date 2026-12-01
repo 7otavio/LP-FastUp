@@ -1,0 +1,75 @@
+---
+/**
+ * Filtro reutilizável para grades de cards (blog e soluções).
+ * Marcação esperada dentro de [data-filtro]:
+ *  - botões [data-filtro-grupo="<atributo>"][data-valor="<valor>|todos"] (aria-pressed)
+ *  - campo [data-filtro-busca]
+ *  - itens [data-filtro-item] com data-<atributo> e data-busca
+ *  - [data-filtro-contagem], [data-filtro-vazio], [data-filtro-limpar], [data-filtro-descricao] (opcionais)
+ * O hash da URL (#valor) ativa o botão correspondente, para links como /blog/#trafego-pago.
+ * Sem JavaScript, todos os itens continuam visíveis.
+ */
+---
+
+<script>
+  const normalizar = (texto: string) => texto.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+  document.querySelectorAll<HTMLElement>('[data-filtro]').forEach((raiz) => {
+    const botoes = [...raiz.querySelectorAll<HTMLButtonElement>('[data-filtro-grupo]')];
+    const itens = [...raiz.querySelectorAll<HTMLElement>('[data-filtro-item]')];
+    const busca = raiz.querySelector<HTMLInputElement>('[data-filtro-busca]');
+    const contagem = raiz.querySelector<HTMLElement>('[data-filtro-contagem]');
+    const vazio = raiz.querySelector<HTMLElement>('[data-filtro-vazio]');
+    const descricao = raiz.querySelector<HTMLElement>('[data-filtro-descricao]');
+    const grupos = [...new Set(botoes.map((b) => b.dataset.filtroGrupo!))];
+    const ativo: Record<string, string> = Object.fromEntries(grupos.map((g) => [g, 'todos']));
+    const singular = raiz.dataset.filtroSingular ?? 'item';
+    const plural = raiz.dataset.filtroPlural ?? 'itens';
+
+    const aplicar = () => {
+      const termo = normalizar(busca?.value.trim() ?? '');
+      let visiveis = 0;
+      for (const item of itens) {
+        const passaGrupos = grupos.every((g) => ativo[g] === 'todos' || item.dataset[g] === ativo[g]);
+        const passaBusca = !termo || normalizar(item.dataset.busca ?? item.textContent ?? '').includes(termo);
+        item.hidden = !(passaGrupos && passaBusca);
+        if (!item.hidden) visiveis++;
+      }
+      for (const b of botoes) b.setAttribute('aria-pressed', String(ativo[b.dataset.filtroGrupo!] === b.dataset.valor));
+      if (contagem) contagem.textContent = `${visiveis} ${visiveis === 1 ? singular : plural}`;
+      if (vazio) vazio.hidden = visiveis > 0;
+      if (descricao) {
+        const botaoAtivo = botoes.find((b) => b.getAttribute('aria-pressed') === 'true' && b.dataset.valor !== 'todos');
+        descricao.textContent = botaoAtivo?.dataset.descricao ?? descricao.dataset.padrao ?? '';
+      }
+    };
+
+    botoes.forEach((b) => b.addEventListener('click', () => {
+      const grupo = b.dataset.filtroGrupo!;
+      // Clicar de novo no filtro ativo volta para "todos".
+      ativo[grupo] = ativo[grupo] === b.dataset.valor && b.dataset.valor !== 'todos' ? 'todos' : b.dataset.valor!;
+      history.replaceState(null, '', ativo[grupo] === 'todos' ? location.pathname : `#${ativo[grupo]}`);
+      aplicar();
+    }));
+    busca?.addEventListener('input', aplicar);
+    raiz.querySelectorAll('[data-filtro-limpar]').forEach((el) => el.addEventListener('click', () => {
+      grupos.forEach((g) => (ativo[g] = 'todos'));
+      if (busca) busca.value = '';
+      history.replaceState(null, '', location.pathname);
+      aplicar();
+      busca?.focus();
+    }));
+
+    const doHash = () => {
+      const valor = decodeURIComponent(location.hash.slice(1));
+      const botao = botoes.find((b) => b.dataset.valor === valor);
+      if (!botao) return false;
+      ativo[botao.dataset.filtroGrupo!] = valor;
+      aplicar();
+      raiz.scrollIntoView({ block: 'start' });
+      return true;
+    };
+    window.addEventListener('hashchange', doHash);
+    if (!doHash()) aplicar();
+  });
+</script>

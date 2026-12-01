@@ -19,8 +19,8 @@ export function Hero() {
       <div className="relative mx-auto max-w-7xl container-px">
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           <div className="hero-copy">
-            <div className="hero-eyebrow inline-flex items-center gap-2 rounded-full border border-brand-500/30 bg-brand-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-brand-300">
-              <span className="h-1.5 w-1.5 rounded-full bg-brand-400" />
+            <div className="hero-eyebrow badge badge-brand px-3.5 py-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-brand-400 shadow-[0_0_8px_#54D654]" />
               MKT Imobiliário
             </div>
 
@@ -45,10 +45,10 @@ export function Hero() {
             </div>
 
             <div className="hero-actions mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a href="#servicos" className="primary-cta group inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-7 py-3.5 text-base font-semibold text-ink-900 shadow-glow transition-all hover:bg-brand-400 hover:shadow-glow-lg">
+              <a href="#servicos" className="primary-cta btn btn-primary btn-lg group">
                 Ver serviços <ArrowUp className="h-4.5 w-4.5 transition-transform group-hover:-translate-y-0.5" strokeWidth={3} />
               </a>
-              <a href="#curso" className="secondary-cta group inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-7 py-3.5 text-base font-semibold text-white transition-all hover:border-brand-500/50 hover:bg-white/[0.06]">
+              <a href="#curso" className="secondary-cta btn btn-secondary btn-lg group">
                 <Play className="h-4 w-4 text-brand-400" fill="currentColor" />Conhecer o curso
               </a>
             </div>

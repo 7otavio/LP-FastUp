@@ -54,14 +54,17 @@ faq:
 relacionados:
   - trafego-pago-para-imobiliarias
   - qualificacao-de-leads-imobiliarios
+capa:
+  src: ./imagens/trafego-pago-para-condominios-fechados.jpg
+  alt: "Rua interna arborizada com casas iguais dos dois lados em um dia de sol"
+  autor: "Hert Niks"
+  autorUrl: "https://www.pexels.com/@hert"
+  fonteUrl: "https://www.pexels.com/photo/symmetrical-empty-road-with-identical-houses-25242994/"
 ---
 
 ## Quem compra casa em condomínio está mudando de rotina
 
 Na maioria das vezes, quem procura casa em condomínio fechado mora em apartamento e quer mais espaço, segurança e um lugar onde os filhos possam brincar na rua. A decisão é do casal e passa por escola, trajeto para o trabalho e o custo mensal da taxa. Não é compra por impulso.
-
-![Rua interna arborizada com casas iguais dos dois lados em um dia de sol](./imagens/trafego-pago-para-condominios-fechados.jpg)
-*Foto: [Hert Niks](https://www.pexels.com/@hert) / [Pexels](https://www.pexels.com/photo/symmetrical-empty-road-with-identical-houses-25242994/)*
 
 Por isso, o anúncio não pode vender só a casa. Ele precisa mostrar a rotina que vem junto: a rua interna, a portaria, o parquinho, a quadra, a distância até o comércio. É isso que a família compara com a vida que tem hoje no prédio.
 

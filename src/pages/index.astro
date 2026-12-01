@@ -1,13 +1,40 @@
 ---
+import { getImage } from 'astro:assets';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import App from '@/App';
+import { CATEGORIES, SITE, categoria } from '@/config/site';
+import { ORGANIZATION, absolute, getPosts, getSolucoes, postUrl, readingTime } from '@/lib/content';
+
+// Guias principais (posts pilar) mostrados na seção "Conteúdo e soluções" da home.
+const posts = await getPosts();
+const solucoes = await getSolucoes();
+const pilares = CATEGORIES.map((cat) => posts.find((p) => p.data.category === cat.slug && p.data.pillar)).filter((p) => p !== undefined).slice(0, 3);
+const destaques = await Promise.all(
+  pilares.map(async (p) => {
+    const img = await getImage({ src: p.data.capa.src, widths: [400, 640, 900], format: 'webp' });
+    return {
+      url: postUrl(p.id),
+      titulo: p.data.title,
+      categoria: categoria(p.data.category)?.nome ?? '',
+      categoriaSlug: p.data.category,
+      minutos: readingTime(p.body),
+      imagem: { src: img.src, srcSet: img.srcSet.attribute, alt: p.data.capa.alt, width: 640, height: Math.round((640 * p.data.capa.src.height) / p.data.capa.src.width) },
+    };
+  }),
+);
+
+const jsonLd = [
+  { '@context': 'https://schema.org', ...ORGANIZATION, description: SITE.description },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.fullName, url: absolute('/'), inLanguage: 'pt-BR', publisher: ORGANIZATION },
+];
 ---
 
 <BaseLayout
   title="Fast Up — MKT Imobiliário | Você no topo do mercado imobiliário"
-  description="Fast Up — MKT Imobiliário. Marketing digital focado no mercado imobiliário: produção de vídeo, tráfego pago e o curso Corretor de Autoridade. Você no topo do mercado imobiliário."
+  description="Marketing digital para o mercado imobiliário: produção de vídeo, tráfego pago e o curso Corretor de Autoridade para corretores, imobiliárias e proprietários."
   ogTitle="Fast Up — MKT Imobiliário"
   ogDescription="Você no topo do mercado imobiliário. Marketing digital para corretores, imobiliárias e proprietários."
+  jsonLd={jsonLd}
 >
-  <div id="root"><App client:only="react" /></div>
+  <div id="root"><App client:load page="home" destaques={destaques} totalPosts={posts.length} totalSolucoes={solucoes.length} /></div>
 </BaseLayout>

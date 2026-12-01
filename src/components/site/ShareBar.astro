@@ -1,0 +1,46 @@
+---
+import { Check, Link2, Linkedin, MessageCircle } from 'lucide-react';
+
+type Props = { titulo: string; url: string };
+const { titulo, url } = Astro.props;
+const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${titulo} ${url}`)}`;
+const linkedin = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
+---
+
+<div class="flex flex-wrap items-center gap-2" data-share>
+  <span class="mr-1 text-xs font-semibold uppercase tracking-[0.16em] text-ink-400">Compartilhar</span>
+  <a href={whatsapp} target="_blank" rel="noreferrer noopener" class="btn btn-secondary btn-icon" aria-label="Compartilhar no WhatsApp"><MessageCircle className="h-4 w-4" /></a>
+  <a href={linkedin} target="_blank" rel="noreferrer noopener" class="btn btn-secondary btn-icon" aria-label="Compartilhar no LinkedIn"><Linkedin className="h-4 w-4" /></a>
+  <button type="button" class="btn btn-secondary btn-sm min-h-10" data-copy={url}>
+    <span data-copy-idle class="inline-flex items-center gap-2"><Link2 className="h-4 w-4" />Copiar link</span>
+    <span data-copy-ok hidden class="inline-flex items-center gap-2 text-brand-300"><Check className="h-4 w-4" />Copiado</span>
+  </button>
+</div>
+
+<script>
+  // Copiar link: mostra estado de sucesso no botão e um aviso; em caso de erro, avisa e mantém o link visível.
+  const toast = (texto: string, tipo: 'success' | 'error') => {
+    document.querySelector('[data-toast]')?.remove();
+    const el = document.createElement('div');
+    el.dataset.toast = '';
+    el.setAttribute('role', 'status');
+    el.className = `toast toast-${tipo}`;
+    el.textContent = texto;
+    document.body.append(el);
+    setTimeout(() => el.remove(), 2600);
+  };
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((botao) => {
+    botao.addEventListener('click', async () => {
+      const idle = botao.querySelector<HTMLElement>('[data-copy-idle]');
+      const ok = botao.querySelector<HTMLElement>('[data-copy-ok]');
+      try {
+        await navigator.clipboard.writeText(botao.dataset.copy!);
+        if (idle && ok) { idle.hidden = true; ok.hidden = false; }
+        toast('Link copiado para a área de transferência', 'success');
+        setTimeout(() => { if (idle && ok) { idle.hidden = false; ok.hidden = true; } }, 2200);
+      } catch {
+        toast('Não deu para copiar. Copie o endereço na barra do navegador.', 'error');
+      }
+    });
+  });
+</script>

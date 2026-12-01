@@ -44,11 +44,12 @@ export function BackgroundScene() {
   const scene = useRef<HTMLDivElement>(null);
   const reduced = useReducedMotion();
   const [paused, setPaused] = useState(false);
-  const [tabVisible, setTabVisible] = useState(!document.hidden);
+  const [tabVisible, setTabVisible] = useState(true);
   const running = !reduced && !paused && tabVisible;
 
   useEffect(() => {
     const update = () => setTabVisible(!document.hidden);
+    update();
     document.addEventListener('visibilitychange', update);
     return () => document.removeEventListener('visibilitychange', update);
   }, []);

@@ -48,6 +48,12 @@ faq:
 relacionados:
   - como-fazer-video-de-imovel
   - como-anunciar-imoveis-na-internet
+capa:
+  src: ./imagens/video-imobiliario-para-imoveis-usados.jpg
+  alt: "Sala de estar com janela ampla, plantas, sofá e móveis de madeira sob luz natural"
+  autor: "Lisa Anna"
+  autorUrl: "https://www.pexels.com/@lisa-anna-901356985"
+  fonteUrl: "https://www.pexels.com/photo/window-in-a-living-room-19916712/"
 ---
 
 ## Usado vende pelo detalhe e pela confiança

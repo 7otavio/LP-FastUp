@@ -53,7 +53,7 @@ export function Course() {
       <div className="mx-auto max-w-7xl container-px">
         {/* Header */}
         <div className="reveal max-w-3xl">
-          <div className="inline-flex items-center gap-2 rounded-full border border-brand-500/30 bg-brand-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-brand-300">
+          <div className="badge badge-brand px-3.5 py-1.5">
             <GraduationCap className="h-3.5 w-3.5" />
             Curso Fast Up
           </div>
@@ -187,7 +187,7 @@ export function Course() {
             href={whatsappLink('Olá! Vim pelo site da Fast Up e quero garantir minha vaga no curso Corretor de Autoridade.')}
             target="_blank"
             rel="noreferrer noopener"
-            className="group mt-7 inline-flex items-center gap-2 rounded-full bg-brand-500 px-8 py-4 text-base font-bold text-ink-900 shadow-glow-lg transition-all hover:bg-brand-400 hover:scale-[1.02]"
+            className="btn btn-primary btn-lg group mt-7 px-8"
           >
             Garanta sua vaga
             <ArrowUp className="h-5 w-5 transition-transform group-hover:-translate-y-0.5" strokeWidth={3} />

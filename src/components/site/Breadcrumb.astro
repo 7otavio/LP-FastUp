@@ -1,18 +1,23 @@
 ---
+import { ChevronRight, Home } from 'lucide-react';
+
 type Item = { label: string; href?: string };
 type Props = { items: Item[] };
 const { items } = Astro.props;
 ---
 
-<nav aria-label="Você está em" class="text-sm text-ink-400">
-  <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
+<nav aria-label="Você está em" class="crumbs text-sm text-ink-400">
+  <ol class="flex min-w-0 flex-wrap items-center gap-x-1.5 gap-y-1">
     {items.map((item, index) => (
-      <li class="flex items-center gap-2">
-        {index > 0 && <span aria-hidden="true" class="text-ink-500">/</span>}
+      <li class="flex min-w-0 items-center gap-1.5">
+        {index > 0 && <ChevronRight className="h-3.5 w-3.5 shrink-0 text-ink-500" aria-hidden="true" />}
         {item.href ? (
-          <a href={item.href} class="transition-colors hover:text-brand-300">{item.label}</a>
+          <a href={item.href} class="inline-flex items-center gap-1.5 px-0.5">
+            {index === 0 && <Home className="h-3.5 w-3.5" aria-hidden="true" />}
+            {item.label}
+          </a>
         ) : (
-          <span aria-current="page" class="text-ink-200">{item.label}</span>
+          <span aria-current="page" class="max-w-[14rem] truncate text-ink-200 sm:max-w-md">{item.label}</span>
         )}
       </li>
     ))}

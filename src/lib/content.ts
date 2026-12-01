@@ -1,5 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { getImage } from 'astro:assets';
 import { SITE } from '@/config/site';
+import { EMAIL, WHATSAPP_E164 } from '@/contact';
 
 export type Post = CollectionEntry<'blog'>;
 export type Solucao = CollectionEntry<'solucoes'>;
@@ -13,6 +15,9 @@ export async function getPosts() {
 export async function getSolucoes() {
   return (await getCollection('solucoes', ({ data }) => !data.draft)).sort((a, b) => a.data.title.localeCompare(b.data.title, 'pt-BR'));
 }
+
+/** Primeira letra maiúscula (nichos vêm em minúsculas: "imóveis na praia"). */
+export const capitalizar = (texto: string) => texto.charAt(0).toUpperCase() + texto.slice(1);
 
 export const postUrl = (id: string) => `/blog/${id}/`;
 export const solucaoUrl = (id: string) => `/solucoes/${id}/`;
@@ -40,8 +45,25 @@ export const ORGANIZATION = {
   name: SITE.fullName,
   url: SITE.url,
   logo: absolute('/assets/logo-light.webp'),
+  email: EMAIL,
   sameAs: [SITE.instagram],
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer service',
+    telephone: WHATSAPP_E164,
+    email: EMAIL,
+    availableLanguage: 'Portuguese',
+  },
 };
+
+type Capa = { src: ImageMetadata; alt: string };
+
+/** Versão JPG da capa para og:image e para o schema (1200 px de largura, sem ampliar fotos menores). */
+export async function imagemDeCompartilhamento(capa: Capa) {
+  const width = Math.min(1200, capa.src.width);
+  const img = await getImage({ src: capa.src, width, format: 'jpg', quality: 80 });
+  return { src: img.src, width, height: Math.round((capa.src.height * width) / capa.src.width), alt: capa.alt };
+}
 
 export function breadcrumbLd(items: { name: string; path: string }[]) {
   return {

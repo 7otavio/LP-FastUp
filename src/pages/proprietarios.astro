@@ -1,6 +1,9 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import App from '@/App';
+import { breadcrumbLd } from '@/lib/content';
+
+const jsonLd = [breadcrumbLd([{ name: 'Início', path: '/' }, { name: 'Para proprietários', path: '/proprietarios/' }])];
 ---
 
 <BaseLayout
@@ -8,6 +11,8 @@ import App from '@/App';
   description="Venda seu imóvel com marketing por trás. Produção de vídeo e tráfego pago da Fast Up para valorizar seu imóvel e gerar contatos."
   ogTitle="Para proprietários — Fast Up"
   ogDescription="Seu imóvel com marketing por trás. Conheça a atuação da Fast Up para proprietários."
+  ogImage={{ src: '/assets/interior.jpg', width: 1200, height: 900, alt: 'Sala de estar iluminada com decoração contemporânea' }}
+  jsonLd={jsonLd}
 >
-  <div id="root"><App client:only="react" /></div>
+  <div id="root"><App client:load page="proprietarios" /></div>
 </BaseLayout>

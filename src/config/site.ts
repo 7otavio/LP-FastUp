@@ -60,6 +60,39 @@ export const PUBLICOS = [
   { slug: 'loteadoras', nome: 'Loteadoras' },
 ] as const;
 
+/**
+ * Navegação principal, usada no cabeçalho da landing (React) e das páginas de conteúdo (Astro).
+ * `section` marca os links que levam a uma seção da home. O logo leva ao início;
+ * os menus móveis e o rodapé acrescentam o link "Início" (NAV_INICIO).
+ */
+export const NAV: { href: string; label: string; section?: string }[] = [
+  { href: '/#quem-somos', label: 'Quem somos', section: 'quem-somos' },
+  { href: '/#servicos', label: 'Serviços', section: 'servicos' },
+  { href: '/#curso', label: 'Curso', section: 'curso' },
+  { href: '/solucoes/', label: 'Soluções' },
+  { href: '/blog/', label: 'Blog' },
+  { href: '/#contato', label: 'Contato', section: 'contato' },
+];
+
+export const NAV_INICIO = { href: '/', label: 'Início' };
+
+/** Links do rodapé: posts pilar do blog e atalhos para as soluções. */
+export const FOOTER_LINKS = {
+  blog: [
+    { href: '/blog/trafego-pago-para-imobiliarias/', label: 'Tráfego pago para imobiliárias' },
+    { href: '/blog/como-fazer-video-de-imovel/', label: 'Como fazer vídeo de imóvel' },
+    { href: '/blog/como-anunciar-imoveis-na-internet/', label: 'Como anunciar imóveis na internet' },
+    { href: '/blog/funil-de-vendas-imobiliario/', label: 'Funil de vendas imobiliário' },
+    { href: '/blog/', label: 'Todos os artigos' },
+  ],
+  solucoes: [
+    { href: '/solucoes/#trafego-pago', label: 'Tráfego pago por tipo de imóvel' },
+    { href: '/solucoes/#video-imobiliario', label: 'Vídeo imobiliário por tipo de imóvel' },
+    { href: '/proprietarios/', label: 'Para proprietários' },
+    { href: '/#curso', label: 'Curso Corretor de Autoridade' },
+  ],
+};
+
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];
 export type ServicoSlug = (typeof SERVICOS)[number]['slug'];
 export type PublicoSlug = (typeof PUBLICOS)[number]['slug'];

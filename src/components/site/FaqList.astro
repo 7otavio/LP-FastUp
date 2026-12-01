@@ -1,4 +1,6 @@
 ---
+import { Plus } from 'lucide-react';
+
 type Props = {
   items: { pergunta: string; resposta: string }[];
   titulo?: string;
@@ -6,16 +8,24 @@ type Props = {
 const { items, titulo = 'Perguntas frequentes' } = Astro.props;
 ---
 
-<section aria-labelledby="faq" class="mt-16">
-  <h2 id="faq" class="font-display text-2xl font-bold text-white sm:text-3xl">{titulo}</h2>
-  <div class="mt-6 divide-y divide-white/10 rounded-2xl border border-white/10 bg-white/[0.03]">
-    {items.map((item) => (
-      <details class="group px-5 py-4 sm:px-6">
-        <summary class="flex cursor-pointer list-none items-start justify-between gap-4 font-medium text-white [&::-webkit-details-marker]:hidden">
-          <span>{item.pergunta}</span>
-          <span aria-hidden="true" class="mt-0.5 text-brand-400 transition-transform group-open:rotate-45">+</span>
+<section aria-labelledby="faq" class="mt-20">
+  <div class="flex items-end justify-between gap-4">
+    <div>
+      <p class="eyebrow">Dúvidas</p>
+      <h2 id="faq" class="display-2 mt-3 !text-2xl sm:!text-3xl">{titulo}</h2>
+    </div>
+    <span class="badge badge-muted hidden sm:inline-flex">{items.length} perguntas</span>
+  </div>
+  <div class="mt-8 space-y-3">
+    {items.map((item, index) => (
+      <details class="faq-item group card open:border-brand-500/30 open:bg-white/[0.04]" open={index === 0}>
+        <summary class="flex cursor-pointer list-none items-start justify-between gap-4 rounded-2xl px-5 py-4 text-left font-medium text-white transition-colors hover:text-brand-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400/50 sm:px-6 sm:py-5">
+          <span class="leading-snug">{item.pergunta}</span>
+          <span aria-hidden="true" class="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full border border-white/10 text-brand-300 transition-all duration-300 group-open:rotate-45 group-open:border-brand-500/50 group-open:bg-brand-500 group-open:text-ink-900">
+            <Plus className="h-4 w-4" />
+          </span>
         </summary>
-        <p class="mt-3 leading-relaxed text-ink-200">{item.resposta}</p>
+        <p class="px-5 pb-5 leading-relaxed text-ink-200 sm:px-6 sm:pb-6">{item.resposta}</p>
       </details>
     ))}
   </div>

@@ -54,14 +54,17 @@ relacionados:
   - como-fazer-video-de-imovel
   - funil-de-vendas-imobiliario
   - video-de-imovel-com-drone
+capa:
+  src: ./imagens/video-imobiliario-para-obras-em-andamento.jpg
+  alt: "Pedreiro de capacete e colete refletivo trabalhando no alto de uma parede de blocos em obra"
+  autor: "Malú Pérez"
+  autorUrl: "https://www.pexels.com/@malu-perez-609616616"
+  fonteUrl: "https://www.pexels.com/photo/men-on-a-construction-field-19643543/"
 ---
 
 ## Dois públicos assistem ao mesmo vídeo
 
 O vídeo de lançamento ajuda o comprador a imaginar um prédio que ainda não existe. O vídeo de acompanhamento de obra tem outro trabalho: provar, a cada atualização, que o prédio está saindo do papel. E ele fala com dois públicos ao mesmo tempo.
-
-![Pedreiro de capacete e colete refletivo trabalhando no alto de uma parede de blocos em obra](./imagens/video-imobiliario-para-obras-em-andamento.jpg)
-*Foto: [Malú Pérez](https://www.pexels.com/@malu-perez-609616616) / [Pexels](https://www.pexels.com/photo/men-on-a-construction-field-19643543/)*
 
 Quem já comprou quer saber se o dinheiro está virando parede. Sem notícia, a ansiedade vira ligação, mensagem e reclamação para a equipe de relacionamento. Quem ainda está decidindo quer prova de que a obra anda. Por isso, o mesmo material sai em duas versões: uma mais completa para os clientes e cortes curtos para redes e anúncios. Esse contato depois da assinatura é o pós-venda, etapa que fecha o [funil de vendas imobiliário](/blog/funil-de-vendas-imobiliario/) e que também precisa de conteúdo. Pré-lançamento, decorado e stand ficam na página de [vídeo para lançamento na planta](/solucoes/video-imobiliario-para-lancamentos-na-planta/).
 

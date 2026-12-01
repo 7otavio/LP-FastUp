@@ -49,6 +49,12 @@ relacionados:
   - trafego-pago-para-imobiliarias
   - funil-de-vendas-imobiliario
   - como-fazer-video-de-imovel
+capa:
+  src: ./imagens/trafego-pago-para-imoveis-de-alto-padrao.jpg
+  alt: "Casa com fachada de pedra e piscina ao entardecer, cercada por jardim tropical"
+  autor: "Jonathan Borba"
+  autorUrl: "https://www.pexels.com/@jonathanborba"
+  fonteUrl: "https://www.pexels.com/photo/luxury-villa-with-pool-at-sunset-28586227/"
 ---
 
 ## No alto padrão, menos contato pode ser melhor

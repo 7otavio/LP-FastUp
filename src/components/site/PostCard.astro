@@ -1,0 +1,70 @@
+---
+import { Image } from 'astro:assets';
+import { ArrowUpRight, Clock } from 'lucide-react';
+import { categoria } from '@/config/site';
+import { CATEGORY_ICON } from '@/lib/icons';
+import { formatDate, postUrl, readingTime, type Post } from '@/lib/content';
+
+type Props = {
+  post: Post;
+  /** default: card vertical · destaque: grande, com foto ao lado · compacto: miniatura + título. */
+  variante?: 'default' | 'destaque' | 'compacto';
+  /** Nível do título do card (h2 no índice, h3 nas listas dentro de seções). */
+  as?: 'h2' | 'h3';
+  eager?: boolean;
+};
+const { post, variante = 'default', as: Titulo = 'h3', eager = false } = Astro.props;
+const { data } = post;
+const cat = categoria(data.category);
+const Icon = CATEGORY_ICON[data.category];
+const minutos = readingTime(post.body);
+const busca = `${data.title} ${data.description} ${cat?.nome ?? ''}`;
+---
+
+{variante === 'compacto' ? (
+  <a href={postUrl(post.id)} class="card-link group flex items-center gap-4 p-3 pr-4">
+    <div class="media media-zoom aspect-square w-20 shrink-0 rounded-xl sm:w-24">
+      <Image src={data.capa.src} alt="" widths={[192, 288]} sizes="96px" class="h-full w-full object-cover" />
+    </div>
+    <div class="min-w-0 flex-1">
+      <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-300">{cat?.nome}</span>
+      <Titulo class="mt-1 line-clamp-2 font-display text-[15px] font-semibold leading-snug text-white">{data.title}</Titulo>
+      <span class="mt-1.5 flex items-center gap-1.5 text-xs text-ink-400"><Clock className="h-3.5 w-3.5" />{minutos} min de leitura</span>
+    </div>
+    <span class="card-arrow hidden sm:grid"><ArrowUpRight className="h-4 w-4" /></span>
+  </a>
+) : (
+  <a
+    href={postUrl(post.id)}
+    data-filtro-item
+    data-categoria={data.category}
+    data-busca={busca}
+    class:list={['card-link group flex h-full flex-col overflow-hidden']}
+  >
+    <div class:list={['media media-zoom', variante === 'destaque' ? 'aspect-[16/9]' : 'aspect-[16/10]']}>
+      <Image
+        src={data.capa.src}
+        alt={data.capa.alt}
+        widths={variante === 'destaque' ? [480, 800, 1200] : [400, 640, 900]}
+        sizes={variante === 'destaque' ? '(min-width: 1024px) 700px, 100vw' : '(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw'}
+        loading={eager ? 'eager' : 'lazy'}
+        fetchpriority={eager ? 'high' : 'auto'}
+      />
+      <div class="shade-b opacity-60"></div>
+      <span class="badge badge-glass absolute left-4 top-4">{Icon && <Icon className="h-3.5 w-3.5 text-brand-300" />}{cat?.nome}</span>
+      {data.pillar && <span class="badge badge-solid absolute bottom-4 left-4">Guia completo</span>}
+    </div>
+    <div class:list={['flex flex-1 flex-col', variante === 'destaque' ? 'p-6 sm:p-8' : 'p-5 sm:p-6']}>
+      <Titulo class:list={['font-display font-bold leading-snug text-white transition-colors group-hover:text-brand-100', variante === 'destaque' ? 'text-2xl sm:text-[1.7rem]' : 'text-lg']} style="text-wrap: balance">{data.title}</Titulo>
+      <p class:list={['mt-3 leading-relaxed text-ink-300', variante === 'destaque' ? 'line-clamp-3 text-[15px]' : 'line-clamp-2 text-sm']}>{data.description}</p>
+      <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+        <span class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-400">
+          <time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate)}</time>
+          <span aria-hidden="true" class="h-1 w-1 rounded-full bg-ink-500"></span>
+          <span class="flex items-center gap-1.5"><Clock className="h-3.5 w-3.5" />{minutos} min</span>
+        </span>
+        <span class="card-arrow"><ArrowUpRight className="h-4 w-4" /></span>
+      </div>
+    </div>
+  </a>
+)}

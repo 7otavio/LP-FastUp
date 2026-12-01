@@ -1,12 +1,34 @@
 ---
+import { Image } from 'astro:assets';
+import { BookOpen, Clock, Layers, Search, SearchX } from 'lucide-react';
 import ContentLayout from '@/layouts/ContentLayout.astro';
 import Breadcrumb from '@/components/site/Breadcrumb.astro';
+import PostCard from '@/components/site/PostCard.astro';
+import CtaBox from '@/components/site/CtaBox.astro';
+import Filtro from '@/components/site/Filtro.astro';
 import { CATEGORIES } from '@/config/site';
-import { breadcrumbLd, formatDate, getPosts, postUrl } from '@/lib/content';
+import { CATEGORY_ICON } from '@/lib/icons';
+import { breadcrumbLd, getPosts, postUrl, readingTime, absolute } from '@/lib/content';
+import capa from '@/assets/paginas/blog-capa.jpg';
 
 const posts = await getPosts();
-const grupos = CATEGORIES.map((cat) => ({ cat, posts: posts.filter((p) => p.data.category === cat.slug) })).filter((g) => g.posts.length > 0);
-const jsonLd = [breadcrumbLd([{ name: 'Início', path: '/' }, { name: 'Blog', path: '/blog/' }])];
+const categorias = CATEGORIES.map((cat) => ({ ...cat, total: posts.filter((p) => p.data.category === cat.slug).length })).filter((c) => c.total > 0);
+const pilares = CATEGORIES.map((cat) => posts.find((p) => p.data.category === cat.slug && p.data.pillar)).filter((p) => p !== undefined);
+const [destaque, ...outrosPilares] = pilares;
+const minutos = posts.reduce((soma, p) => soma + readingTime(p.body), 0);
+const descricaoPadrao = 'Guias práticos sobre tráfego pago, vídeo de imóvel, atendimento de leads e gestão comercial.';
+
+const jsonLd = [
+  breadcrumbLd([{ name: 'Início', path: '/' }, { name: 'Blog', path: '/blog/' }]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    name: 'Blog da Fast Up',
+    url: absolute('/blog/'),
+    inLanguage: 'pt-BR',
+    blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.data.title, url: absolute(postUrl(p.id)), datePublished: p.data.pubDate.toISOString() })),
+  },
+];
 ---
 
 <ContentLayout
@@ -14,32 +36,95 @@ const jsonLd = [breadcrumbLd([{ name: 'Início', path: '/' }, { name: 'Blog', pa
   description="Conteúdos práticos sobre tráfego pago, vídeo de imóvel, atendimento de leads e gestão comercial para imobiliárias, corretores e incorporadoras."
   jsonLd={jsonLd}
 >
-  <div class="mx-auto max-w-5xl container-px pb-20 pt-10 sm:pt-14">
-    <Breadcrumb items={[{ label: 'Início', href: '/' }, { label: 'Blog' }]} />
-    <header class="mt-8 max-w-3xl">
-      <p class="text-xs font-semibold uppercase tracking-[0.22em] text-brand-400">Blog</p>
-      <h1 class="mt-4 font-display text-4xl font-extrabold leading-tight text-white sm:text-5xl">Marketing imobiliário na prática</h1>
-      <p class="mt-5 text-lg leading-relaxed text-ink-200">
-        Guias para quem vende imóveis: como anunciar, como gerar contatos, como gravar vídeos que funcionam e como organizar a equipe para não perder venda.
-      </p>
-    </header>
+  <section class="relative isolate overflow-hidden border-b border-white/[0.06]">
+    <div class="media absolute inset-0 -z-10">
+      <Image src={capa} alt="" widths={[640, 1024, 1600]} sizes="100vw" loading="eager" fetchpriority="high" class="opacity-70" />
+      <div class="shade-hero"></div>
+    </div>
+    <div class="mx-auto max-w-7xl container-px pb-14 pt-8 sm:pb-20 sm:pt-12">
+      <Breadcrumb items={[{ label: 'Início', href: '/' }, { label: 'Blog' }]} />
+      <div class="mt-10 max-w-3xl sm:mt-14">
+        <p class="eyebrow">Blog Fast Up</p>
+        <h1 class="display-1 mt-4">Marketing imobiliário na prática</h1>
+        <p class="lead mt-5">Guias para quem vende imóveis: como anunciar, como gerar contatos, como gravar vídeos que funcionam e como organizar a equipe para não perder venda.</p>
+      </div>
+      <dl class="mt-10 grid max-w-2xl grid-cols-3 gap-3">
+        <div class="surface bg-ink-900/60 p-4 backdrop-blur-md sm:p-5"><dt class="flex items-center gap-1.5 text-xs text-ink-300"><BookOpen className="h-3.5 w-3.5 text-brand-400" />Artigos</dt><dd class="mt-1 font-display text-2xl font-extrabold text-white sm:text-3xl">{posts.length}</dd></div>
+        <div class="surface bg-ink-900/60 p-4 backdrop-blur-md sm:p-5"><dt class="flex items-center gap-1.5 text-xs text-ink-300"><Layers className="h-3.5 w-3.5 text-brand-400" />Categorias</dt><dd class="mt-1 font-display text-2xl font-extrabold text-white sm:text-3xl">{categorias.length}</dd></div>
+        <div class="surface bg-ink-900/60 p-4 backdrop-blur-md sm:p-5"><dt class="flex items-center gap-1.5 text-xs text-ink-300"><Clock className="h-3.5 w-3.5 text-brand-400" />Leitura</dt><dd class="mt-1 font-display text-2xl font-extrabold text-white sm:text-3xl">{Math.round(minutos / 60 * 10) / 10}<span class="ml-1 text-sm font-semibold text-ink-300">h</span></dd></div>
+      </dl>
+      <p class="photo-credit mt-8">Foto: <a href="https://www.pexels.com/@polina-kovaleva" target="_blank" rel="noreferrer noopener">Polina Kovaleva</a> / <a href="https://www.pexels.com/photo/a-notebook-with-a-cup-of-coffee-and-an-eyeglass-on-top-5827787/" target="_blank" rel="noreferrer noopener">Pexels</a></p>
+    </div>
+  </section>
 
-    {grupos.map(({ cat, posts }) => (
-      <section aria-labelledby={`cat-${cat.slug}`} class="mt-16">
-        <h2 id={`cat-${cat.slug}`} class="font-display text-2xl font-bold text-white sm:text-3xl">{cat.nome}</h2>
-        <p class="mt-2 text-ink-300">{cat.descricao}</p>
-        <ul class="mt-6 grid gap-4 sm:grid-cols-2">
-          {posts.map((post) => (
-            <li>
-              <a href={postUrl(post.id)} class="flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-colors hover:border-brand-500/50">
-                <span class="font-display text-lg font-semibold leading-snug text-white">{post.data.title}</span>
-                <span class="mt-3 text-sm leading-relaxed text-ink-300">{post.data.description}</span>
-                <span class="mt-4 text-xs text-ink-400">{formatDate(post.data.pubDate)}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
+  <div class="mx-auto max-w-7xl container-px pb-24">
+    {destaque && (
+      <section aria-labelledby="comece-aqui" class="mt-16 sm:mt-20">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="eyebrow">Comece por aqui</p>
+            <h2 id="comece-aqui" class="display-2 mt-3">Guias completos de cada tema</h2>
+          </div>
+          <p class="max-w-sm text-sm text-ink-300">Um guia principal por categoria. Os outros artigos aprofundam cada parte.</p>
+        </div>
+        <div class="mt-8 grid gap-5 lg:grid-cols-[1.35fr_1fr]">
+          <PostCard post={destaque} variante="destaque" as="h3" />
+          <div class="grid gap-3">
+            {outrosPilares.map((p) => <PostCard post={p} variante="compacto" />)}
+          </div>
+        </div>
       </section>
-    ))}
+    )}
+
+    <section aria-labelledby="todos" class="mt-20 scroll-mt-24" data-filtro data-filtro-singular="artigo" data-filtro-plural="artigos">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="eyebrow">Biblioteca</p>
+          <h2 id="todos" class="display-2 mt-3">Todos os artigos</h2>
+          <p class="mt-3 max-w-xl text-ink-300" data-filtro-descricao data-padrao={descricaoPadrao}>{descricaoPadrao}</p>
+        </div>
+        <p class="text-sm text-ink-400" aria-live="polite"><span data-filtro-contagem>{posts.length} artigos</span></p>
+      </div>
+
+      <div class="sticky top-16 z-30 -mx-5 mt-8 border-y border-white/[0.06] bg-ink-900/85 px-5 py-3 backdrop-blur-xl sm:-mx-8 sm:px-8 lg:top-[4.5rem] lg:mx-0 lg:rounded-2xl lg:border lg:px-3">
+        <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+          <div class="-mx-5 flex gap-2 overflow-x-auto px-5 pb-0.5 [scrollbar-width:none] sm:-mx-8 sm:px-8 lg:mx-0 lg:flex-wrap lg:px-0" role="group" aria-label="Filtrar por categoria">
+            <button type="button" class="chip" data-filtro-grupo="categoria" data-valor="todos" aria-pressed="true">Todos <span class="chip-count">{posts.length}</span></button>
+            {categorias.map((cat) => {
+              const Icon = CATEGORY_ICON[cat.slug];
+              return (
+                <button type="button" id={cat.slug} class="chip scroll-mt-40" data-filtro-grupo="categoria" data-valor={cat.slug} data-descricao={cat.descricao} aria-pressed="false">
+                  {Icon && <Icon className="h-4 w-4" />}{cat.nome} <span class="chip-count">{cat.total}</span>
+                </button>
+              );
+            })}
+          </div>
+          <label class="field w-full shrink-0 lg:w-56 xl:w-64">
+            <span class="sr-only">Buscar artigo</span>
+            <Search />
+            <input type="search" class="input" placeholder="Buscar artigo" data-filtro-busca autocomplete="off" />
+          </label>
+        </div>
+      </div>
+
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {posts.map((post) => <PostCard post={post} />)}
+      </div>
+
+      <div class="empty-state mt-8" data-filtro-vazio hidden>
+        <span class="icon-tile"><SearchX className="h-5 w-5" /></span>
+        <p class="mt-4 font-display text-lg font-bold text-white">Nenhum artigo encontrado</p>
+        <p class="mt-1.5 max-w-sm text-sm text-ink-300">Tente outra palavra ou veja todos os artigos.</p>
+        <button type="button" class="btn btn-secondary btn-md mt-6" data-filtro-limpar>Limpar filtros</button>
+      </div>
+    </section>
+
+    <CtaBox
+      titulo="Prefere que a Fast Up cuide disso para você?"
+      texto="Produção de vídeo e tráfego pago para imobiliárias, corretores e incorporadoras, com os contatos chegando no WhatsApp."
+      mensagem="Olá! Vim pelo blog da Fast Up e quero conversar sobre os serviços."
+      link={{ href: '/solucoes/', label: 'Ver soluções' }}
+    />
   </div>
+  <Filtro />
 </ContentLayout>

@@ -18,6 +18,12 @@ faq:
     resposta: "Não necessariamente. No Meta Ads você pode levar o contato direto para o WhatsApp ou usar o formulário da própria plataforma. Para Google Ads, uma página com as informações do imóvel ajuda bastante, porque o anúncio de pesquisa leva a pessoa para um site."
   - pergunta: "Posso anunciar todos os imóveis da carteira ao mesmo tempo?"
     resposta: "Pode, mas raramente é a melhor forma de começar. Com orçamento dividido em muitos anúncios, nenhum recebe verba suficiente para você aprender o que funciona. Comece com poucos imóveis de boa liquidez e amplie depois."
+capa:
+  src: ./imagens/trafego-pago-para-imobiliarias.jpg
+  alt: "Pessoa sentada no sofá rolando o feed do Instagram no celular"
+  autor: "kaboompics"
+  autorUrl: "https://www.pexels.com/@karola-g"
+  fonteUrl: "https://www.pexels.com/photo/person-using-cellphone-6255898/"
 ---
 
 Tráfego pago para imobiliárias é investir em anúncios no Instagram, no Facebook ou no Google para mostrar seus imóveis a pessoas com perfil de compra na sua região e levar esses contatos para o WhatsApp da equipe. Funciona quando três peças estão juntas: o imóvel certo para anunciar, um criativo que prende a atenção e um atendimento rápido. Se uma delas falha, a campanha gera contato, mas não gera visita.

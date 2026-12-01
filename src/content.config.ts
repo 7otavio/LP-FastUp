@@ -1,4 +1,4 @@
-import { defineCollection, reference, z } from 'astro:content';
+import { defineCollection, reference, z, type SchemaContext } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { CATEGORIES, PUBLICOS, SERVICOS, slugs } from './config/site';
 
@@ -11,12 +11,26 @@ const faq = z
   );
 
 /**
+ * Foto de capa (Pexels), exibida no topo da página, nos cards e como imagem de
+ * compartilhamento. O crédito ao fotógrafo e ao Pexels aparece junto da foto.
+ */
+const capa = (image: SchemaContext['image']) =>
+  z.object({
+    src: image(),
+    alt: z.string().min(15),
+    autor: z.string().min(2),
+    autorUrl: z.string().url(),
+    fonteUrl: z.string().url(),
+  });
+
+/**
  * Posts do blog: src/content/blog/<slug>.md
  * A URL final é /blog/<slug>/.
  */
 const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
+    capa: capa(image),
     title: z.string().min(20).max(90),
     description: z.string().min(120).max(160),
     pubDate: z.coerce.date(),
@@ -37,7 +51,8 @@ const blog = defineCollection({
  */
 const solucoes = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/solucoes' }),
-  schema: z.object({
+  schema: ({ image }) => z.object({
+    capa: capa(image),
     title: z.string().min(20).max(90),
     description: z.string().min(120).max(160),
     pubDate: z.coerce.date(),

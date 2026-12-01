@@ -49,6 +49,12 @@ faq:
 relacionados:
   - como-fazer-video-de-imovel
   - trafego-pago-para-imobiliarias
+capa:
+  src: ./imagens/video-imobiliario-para-imoveis-de-alto-padrao.jpg
+  alt: "Cinegrafista filmando com câmera profissional num estabilizador, em ambiente interno"
+  autor: "MENG MEDIA"
+  autorUrl: "https://www.pexels.com/@mengmedia"
+  fonteUrl: "https://www.pexels.com/photo/videographer-with-camera-stabilizer-indoors-38383640/"
 ---
 
 ## O vídeo precisa estar à altura do imóvel

@@ -53,14 +53,17 @@ relacionados:
   - quanto-custa-trafego-pago-para-imobiliaria
   - conteudo-para-corretor-de-imoveis
   - como-responder-lead-imobiliario-no-whatsapp
+capa:
+  src: ./imagens/trafego-pago-para-corretor-autonomo.jpg
+  alt: "Homem sorri olhando o celular sentado no banco do motorista de um carro parado"
+  autor: "Vitaly Gariev"
+  autorUrl: "https://www.pexels.com/@silverkblack"
+  fonteUrl: "https://www.pexels.com/photo/smiling-man-using-smartphone-inside-car-36812491/"
 ---
 
 ## Por que o corretor autônomo anuncia de outro jeito
 
 Uma imobiliária anuncia a carteira com verba da empresa e uma equipe para responder. O corretor autônomo anuncia com o dinheiro da própria comissão e atende cada contato pessoalmente, entre visitas, vistorias e idas ao cartório. Isso muda duas coisas na campanha: onde a verba é colocada e quantos contatos ela deve gerar.
-
-![Homem sorri olhando o celular sentado no banco do motorista de um carro parado](./imagens/trafego-pago-para-corretor-autonomo.jpg)
-*Foto: [Vitaly Gariev](https://www.pexels.com/@silverkblack) / [Pexels](https://www.pexels.com/photo/smiling-man-using-smartphone-inside-car-36812491/)*
 
 Com verba enxuta, espalhar o investimento por toda a carteira faz cada anúncio receber tão pouco que nenhum mostra resultado. E gerar mais conversas do que você consegue responder é pagar por contato que esfria. A campanha certa para o autônomo é pequena, focada e do tamanho da agenda dele.
 

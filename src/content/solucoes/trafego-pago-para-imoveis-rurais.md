@@ -54,14 +54,17 @@ relacionados:
   - trafego-pago-para-imobiliarias
   - video-de-imovel-com-drone
   - como-responder-lead-imobiliario-no-whatsapp
+capa:
+  src: ./imagens/trafego-pago-para-imoveis-rurais.jpg
+  alt: "Pasto verde com gado, ipês floridos e uma pequena construção branca junto à mata"
+  autor: "André Ulysses De Salis"
+  autorUrl: "https://www.pexels.com/@andre-ulysses-de-salis-2100065"
+  fonteUrl: "https://www.pexels.com/photo/cattle-farm-with-flowering-trees-and-green-grass-8290728/"
 ---
 
 ## Imóvel rural não tem um comprador só
 
 Chácara, sítio e fazenda atraem gente com objetivos muito diferentes. O morador da cidade quer um lugar para o fim de semana, com casa pronta, piscina e pomar. O produtor rural quer saber de solo, água, pasto e estrutura de trabalho. O investidor olha área, localização e documentação. Cada perfil para no feed por um motivo, então cada um ganha anúncio próprio.
-
-![Pasto verde com gado, ipês floridos e uma pequena construção branca junto à mata](./imagens/trafego-pago-para-imoveis-rurais.jpg)
-*Foto: [André Ulysses De Salis](https://www.pexels.com/@andre-ulysses-de-salis-2100065) / [Pexels](https://www.pexels.com/photo/cattle-farm-with-flowering-trees-and-green-grass-8290728/)*
 
 O que todos perguntam é parecido: como é o acesso, se a estrada aguenta a época de chuva, de onde vem a água (nascente, poço ou rio), quais são as benfeitorias e como é o relevo. Quando essas respostas estão no vídeo e no texto, o anúncio já faz a primeira triagem.
 

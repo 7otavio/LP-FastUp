@@ -55,14 +55,17 @@ relacionados:
   - como-fazer-video-de-imovel
   - video-de-imovel-com-drone
   - trafego-pago-para-imobiliarias
+capa:
+  src: ./imagens/video-imobiliario-para-loteamentos.jpg
+  alt: "Vista aérea de loteamento em obras com ruas abertas e quadras em terraplenagem"
+  autor: "Tom Fisk"
+  autorUrl: "https://www.pexels.com/@tomfisk"
+  fonteUrl: "https://www.pexels.com/photo/aerial-view-of-construction-site-in-bali-indonesia-36422828/"
 ---
 
 ## Loteamento se vende pelo lugar, não pelo lote
 
 Quem compra lote está comprando um lugar que ainda vai existir: a casa que pretende construir, a rua onde os filhos vão brincar, o caminho até o trabalho. O lote em si é terra. Por isso, o vídeo de loteamento não pode ser um passeio solto por um terreno vazio. Ele precisa responder, na ordem, o que o comprador quer saber: como se chega, o que já está pronto, onde fica o lote e quanto tempo leva até a cidade.
-
-![Vista aérea de loteamento em obras com ruas abertas e quadras em terraplenagem](./imagens/video-imobiliario-para-loteamentos.jpg)
-*Foto: [Tom Fisk](https://www.pexels.com/@tomfisk) / [Pexels](https://www.pexels.com/photo/aerial-view-of-construction-site-in-bali-indonesia-36422828/)*
 
 O vídeo começa no acesso e segue como uma visita: portaria, avenida principal, ruas, área verde, lazer e, por fim, as quadras à venda. A infraestrutura ganha tomadas próprias. Asfalto, meio-fio, postes, iluminação e pontos de água são o que o comprador paga além da terra. O que ainda está em obra também aparece, com o estágio escrito na tela. Esconder uma rua sem asfalto só adia a pergunta para a visita.
 

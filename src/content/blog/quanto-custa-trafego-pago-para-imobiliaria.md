@@ -17,14 +17,17 @@ faq:
     resposta: "Varia muito com a região, o tipo de imóvel, o criativo e a época do ano. Desconfie de números médios que circulam por aí. O seu custo por contato só aparece depois de algumas semanas de campanha, e o número que mais importa é o custo por visita, não o custo por contato."
   - pergunta: "Vale mais a pena pagar portal ou anunciar no Instagram?"
     resposta: "Não precisa ser um ou outro. Portal e anúncio pago atraem compradores em momentos diferentes. O jeito justo de comparar é calcular, para cada origem, quanto custa uma visita e quanto custa uma venda, contando também o tempo da equipe."
+capa:
+  src: ./imagens/quanto-custa-trafego-pago-para-imobiliaria.jpg
+  alt: "Pessoa fazendo contas com calculadora e caneta sobre uma pilha de documentos na mesa"
+  autor: "Mikhail Nilov"
+  autorUrl: "https://www.pexels.com/@mikhail-nilov"
+  fonteUrl: "https://www.pexels.com/photo/person-in-long-sleeve-shirt-holding-a-calculator-8297031/"
 ---
 
 Quanto custa tráfego pago para imobiliária depende de quatro partes somadas: a verba de mídia que você paga ao Meta ou ao Google, a gestão das campanhas, a produção dos criativos e o tempo da equipe para atender os contatos. Não existe um valor de tabela. O caminho seguro é calcular de trás para frente: partir da meta de vendas, descobrir quantas visitas e contatos ela exige e só então chegar à verba.
 
 Quem pergunta "quanto custa" normalmente está olhando só para a primeira parte. É aí que o orçamento estoura ou a campanha é desligada cedo demais. Abaixo você vê cada parte do custo, o que faz o preço do contato variar e um exemplo de orçamento montado a partir da meta.
-
-![Pessoa fazendo contas com calculadora e caneta sobre uma pilha de documentos na mesa](./imagens/quanto-custa-trafego-pago-para-imobiliaria.jpg)
-*Foto: [Mikhail Nilov](https://www.pexels.com/@mikhail-nilov) / [Pexels](https://www.pexels.com/photo/person-in-long-sleeve-shirt-holding-a-calculator-8297031/)*
 
 ## As quatro partes do custo de tráfego pago
 

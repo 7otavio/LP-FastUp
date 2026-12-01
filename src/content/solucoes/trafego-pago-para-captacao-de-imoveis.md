@@ -53,14 +53,17 @@ relacionados:
   - como-captar-imoveis
   - trafego-pago-para-imobiliarias
   - crm-imobiliario
+capa:
+  src: ./imagens/trafego-pago-para-captacao-de-imoveis.jpg
+  alt: "Casal sentado à mesa da cozinha de casa conversando com uma corretora, com papéis na mão"
+  autor: "Ron Lach"
+  autorUrl: "https://www.pexels.com/@ron-lach"
+  fonteUrl: "https://www.pexels.com/photo/couple-listening-attentively-to-the-woman-in-front-9870216/"
 ---
 
 ## Captar é anunciar para outro público
 
 A maioria das campanhas imobiliárias fala com quem quer comprar. A campanha de captação fala com quem tem um imóvel e está pensando em vender. É outro público, com outra pergunta na cabeça: não é "que imóvel é esse?", é "posso confiar nessa imobiliária?". Muitos proprietários já deixaram um imóvel com alguém que só publicou num portal e esperou.
-
-![Casal sentado à mesa da cozinha de casa conversando com uma corretora, com papéis na mão](./imagens/trafego-pago-para-captacao-de-imoveis.jpg)
-*Foto: [Ron Lach](https://www.pexels.com/@ron-lach) / [Pexels](https://www.pexels.com/photo/couple-listening-attentively-to-the-woman-in-front-9870216/)*
 
 Por isso o anúncio de captação não mostra um imóvel à venda, mostra o trabalho. Vídeo do imóvel, anúncios pagos, portais, visitas acompanhadas, relatório para o proprietário: tudo o que a imobiliária faz para vender, de forma concreta. A oferta que abre a conversa é uma análise do preço de mercado do imóvel. Se a imobiliária fizer avaliação formal, confira as exigências do CRECI para esse serviço.
 

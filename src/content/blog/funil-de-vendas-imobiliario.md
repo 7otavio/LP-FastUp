@@ -16,6 +16,12 @@ faq:
     resposta: "O suficiente para você enxergar onde o cliente para, sem burocracia. Entre seis e oito etapas costuma funcionar: novo contato, primeiro atendimento, qualificação, visita agendada, visita feita, proposta, documentação e venda. Ajuste ao seu processo."
   - pergunta: "Qual a diferença entre lead e cliente qualificado?"
     resposta: "Lead é qualquer pessoa que demonstrou interesse, como quem chamou no WhatsApp por causa de um anúncio. Cliente qualificado é o lead que já mostrou ter perfil: sabe o que procura, tem como pagar e tem um prazo para comprar."
+capa:
+  src: ./imagens/funil-de-vendas-imobiliario.jpg
+  alt: "Apresentação com gráficos numa tela grande para a equipe, num escritório moderno"
+  autor: "Vitaly Gariev"
+  autorUrl: "https://www.pexels.com/@silverkblack"
+  fonteUrl: "https://www.pexels.com/photo/business-presentation-in-modern-office-setting-39204822/"
 ---
 
 Funil de vendas imobiliário é o caminho que o cliente percorre desde o primeiro contato até a assinatura do contrato, dividido em etapas como atendimento, qualificação, visita, proposta e fechamento. Montar o seu significa definir essas etapas, deixar claro o que faz um cliente passar de uma para a outra e acompanhar quantos avançam em cada uma. Com isso, você para de achar que "faltam leads" e descobre exatamente onde está perdendo venda.

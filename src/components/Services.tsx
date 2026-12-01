@@ -45,7 +45,7 @@ export function Services() {
       <div className="mx-auto max-w-7xl container-px">
         {/* Header */}
         <div className="reveal max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-brand-400">Serviços</p>
+          <p className="eyebrow">Serviços</p>
           <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">
             Tudo o que você precisa para vender mais
           </h2>
@@ -135,7 +135,7 @@ export function Services() {
             href={whatsappLink()}
             target="_blank"
             rel="noreferrer noopener"
-            className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold text-ink-900 shadow-glow transition-all hover:bg-brand-400 hover:shadow-glow-lg"
+            className="btn btn-primary btn-md group shrink-0"
           >
             Falar com a Fast Up
             <ArrowUp className="h-4 w-4 transition-transform group-hover:-translate-y-0.5" strokeWidth={3} />

@@ -53,14 +53,17 @@ relacionados:
   - como-fazer-video-de-imovel
   - como-responder-lead-imobiliario-no-whatsapp
   - como-anunciar-imoveis-na-internet
+capa:
+  src: ./imagens/video-imobiliario-para-imobiliaria-de-locacao.jpg
+  alt: "Mulher registrando com o celular a sala clara de um imóvel desocupado"
+  autor: "MART PRODUCTION"
+  autorUrl: "https://www.pexels.com/@mart-production"
+  fonteUrl: "https://www.pexels.com/photo/woman-taking-photos-using-her-cellphone-7414962/"
 ---
 
 ## Na locação, velocidade e filtro valem mais que produção
 
 Cada dia de imóvel vago é aluguel que o proprietário deixa de receber. Ao mesmo tempo, quem procura imóvel para alugar costuma ver vários na mesma semana e decide rápido. O vídeo de locação precisa acompanhar esse ritmo: sair logo, ser curto e responder o que o inquilino pergunta antes de marcar visita.
-
-![Mulher registrando com o celular a sala clara de um imóvel desocupado](./imagens/video-imobiliario-para-imobiliaria-de-locacao.jpg)
-*Foto: [MART PRODUCTION](https://www.pexels.com/@mart-production) / [Pexels](https://www.pexels.com/photo/woman-taking-photos-using-her-cellphone-7414962/)*
 
 Isso muda a produção. Não é o vídeo com trilha emocionante e tomadas demoradas. É um tour curto, na ordem de uma visita, com o estado real do imóvel e o custo mensal na tela: aluguel, condomínio e IPTU. Quem não cabe no orçamento desiste ali, sem ocupar a agenda do corretor. Quem continua assistindo já sabe o que vai encontrar.
 

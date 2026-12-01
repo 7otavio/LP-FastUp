@@ -49,6 +49,12 @@ faq:
 relacionados:
   - trafego-pago-para-imobiliarias
   - como-anunciar-imoveis-na-internet
+capa:
+  src: ./imagens/trafego-pago-para-imobiliaria-de-bairro.jpg
+  alt: "Rua tranquila de bairro residencial, arborizada e com casas dos dois lados"
+  autor: "Sami TÜRK"
+  autorUrl: "https://www.pexels.com/@trksami"
+  fonteUrl: "https://www.pexels.com/photo/trees-along-empty-street-in-city-15679617/"
 ---
 
 ## A força da imobiliária de bairro é o bairro

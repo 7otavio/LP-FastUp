@@ -55,6 +55,12 @@ faq:
 relacionados:
   - video-de-imovel-com-drone
   - como-fazer-video-de-imovel
+capa:
+  src: ./imagens/video-imobiliario-para-imoveis-rurais.jpg
+  alt: "Vista aérea de propriedade rural com pasto, árvores e açude"
+  autor: "Stepan Vrany"
+  autorUrl: "https://www.pexels.com/@stepan-vrany-591647707"
+  fonteUrl: "https://www.pexels.com/photo/aerial-view-of-a-pond-and-a-field-27970736/"
 ---
 
 ## Quem compra terra decide de longe
@@ -66,9 +72,6 @@ Por isso, o vídeo de imóvel rural é mais longo e mais completo que o de uma c
 ## O que mostrar, e como mostrar com honestidade
 
 Água costuma ser a primeira pergunta. Nascente, represa, açude, poço e rio ganham tomadas próprias, com o que o proprietário informa escrito na tela. Casa, galpão, curral e cercas aparecem como estão. O pasto e o solo também: o comprador experiente lê a terra pela imagem.
-
-![Vista aérea de propriedade rural com pasto, árvores e açude](./imagens/video-imobiliario-para-imoveis-rurais.jpg)
-*Foto: [Stepan Vrany](https://www.pexels.com/@stepan-vrany-591647707) / [Pexels](https://www.pexels.com/photo/aerial-view-of-a-pond-and-a-field-27970736/)*
 
 Dois cuidados evitam problema na negociação:
 

@@ -52,14 +52,17 @@ relacionados:
   - conteudo-para-corretor-de-imoveis
   - como-fazer-video-de-imovel
   - como-anunciar-imoveis-na-internet
+capa:
+  src: ./imagens/video-imobiliario-para-imobiliaria-de-bairro.jpg
+  alt: "Rua residencial arborizada e ensolarada com duas pessoas caminhando ao fundo"
+  autor: "Fatih Altuntaş"
+  autorUrl: "https://www.pexels.com/@fatihscapture"
+  fonteUrl: "https://www.pexels.com/photo/peaceful-tree-lined-street-in-summer-daylight-32570779/"
 ---
 
 ## O bairro é o que a carteira inteira tem em comum
 
 A imobiliária de bairro anuncia muitos imóveis diferentes, mas quase todos dividem uma coisa: a região. O comprador que vem de fora não sabe se a rua é tranquila, onde fica o mercado ou quanto tempo leva até o centro. O vídeo de bairro responde isso uma vez, bem feito, e serve para muitos anúncios.
-
-![Rua residencial arborizada e ensolarada com duas pessoas caminhando ao fundo](./imagens/video-imobiliario-para-imobiliaria-de-bairro.jpg)
-*Foto: [Fatih Altuntaş](https://www.pexels.com/@fatihscapture) / [Pexels](https://www.pexels.com/photo/peaceful-tree-lined-street-in-summer-daylight-32570779/)*
 
 É um vídeo sobre a região, não sobre um imóvel. Comércio, escolas, parques, transporte e a rotina de quem mora ali. O corretor aparece como guia: caminha pela rua, mostra a padaria que abre cedo, a praça onde as crianças brincam, o ponto de ônibus. Quem assiste percebe que está diante de alguém que conhece o lugar, e essa confiança chega antes do primeiro contato. Ideias de temas e formatos estão no guia de [conteúdo para corretor de imóveis](/blog/conteudo-para-corretor-de-imoveis/).
 

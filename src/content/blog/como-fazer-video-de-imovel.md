@@ -18,6 +18,12 @@ faq:
     resposta: "Não é obrigatório, mas ajuda. Quando o corretor apresenta o imóvel, o comprador já conhece quem vai atender, e isso gera confiança. Se você não se sente à vontade, comece só com o imóvel e uma narração ou textos na tela."
   - pergunta: "Posso usar qualquer música no vídeo?"
     resposta: "Não. Músicas protegidas por direitos autorais podem fazer o vídeo ser silenciado ou removido. Use as músicas liberadas pela própria rede social ou faixas de bancos com licença de uso."
+capa:
+  src: ./imagens/como-fazer-video-de-imovel.jpg
+  alt: "Mulher ajustando a câmera num tripé perto da janela de um apartamento claro"
+  autor: "Ron Lach"
+  autorUrl: "https://www.pexels.com/@ron-lach"
+  fonteUrl: "https://www.pexels.com/photo/a-woman-setting-up-the-camera-8357230/"
 ---
 
 Para fazer um vídeo de imóvel que gera contato, você precisa de quatro coisas: um roteiro curto com um gancho forte nos primeiros segundos, o imóvel preparado e bem iluminado, imagens estáveis gravadas na ordem de uma visita e uma edição com cortes rápidos, legendas e as informações que o comprador procura. Um celular recente resolve. O que separa um vídeo que vende de um que ninguém assiste é o planejamento, não o equipamento.

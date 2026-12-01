@@ -17,14 +17,17 @@ faq:
     resposta: "Não. O atendimento continua no WhatsApp, por telefone e pessoalmente. O CRM guarda quem é o cliente, o que ele procura, em que etapa está e qual é o próximo passo. Alguns sistemas se conectam ao WhatsApp; confirme com o fornecedor como isso funciona e quais são os limites."
   - pergunta: "Dá para levar os contatos da planilha para o CRM?"
     resposta: "Normalmente, sim, por importação de arquivo. Antes, limpe a planilha: tire duplicados e padronize telefones e etapas. Pergunte ao fornecedor se ele ajuda na migração e em qual formato os dados precisam estar."
+capa:
+  src: ./imagens/crm-imobiliario.jpg
+  alt: "Equipe trabalhando em computadores num escritório pequeno e claro, com janelas em arco e plantas"
+  autor: "Kampus Production"
+  autorUrl: "https://www.pexels.com/@kampus"
+  fonteUrl: "https://www.pexels.com/photo/photo-of-people-working-in-the-office-6248982/"
 ---
 
 CRM imobiliário é um sistema que reúne num só lugar os contatos da imobiliária, a etapa de cada negociação, as tarefas de retorno e os imóveis da carteira. Ele serve para nenhum lead ficar sem resposta, para o gestor ver o funil da equipe sem pedir relatório e para mostrar quais canais geram venda. Para escolher, priorize o que a equipe vai usar todo dia: cadastro rápido no celular, funil por etapas, lembretes de follow-up e entrada automática dos contatos de anúncios e portais. Função sofisticada que ninguém usa só encarece.
 
 O guia de [funil de vendas imobiliário](/blog/funil-de-vendas-imobiliario/) recomenda começar na planilha e migrar para um CRM quando a equipe crescer. Este texto é esse próximo passo: como saber a hora, o que exigir do sistema e como implantar sem a equipe abandonar na segunda semana.
-
-![Equipe trabalhando em computadores num escritório pequeno e claro, com janelas em arco e plantas](./imagens/crm-imobiliario.jpg)
-*Foto: [Kampus Production](https://www.pexels.com/@kampus) / [Pexels](https://www.pexels.com/photo/photo-of-people-working-in-the-office-6248982/)*
 
 ## Sinais de que a planilha não dá mais conta
 

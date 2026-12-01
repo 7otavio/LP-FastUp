@@ -17,14 +17,17 @@ faq:
     resposta: "As normas do sistema COFECI/CRECI pedem o número do CRECI na publicidade. Coloque na bio e nos posts e anúncios de imóveis. Confirme os detalhes com o CRECI da sua região."
   - pergunta: "Vale a pena seguir tendências do Instagram?"
     resposta: "Só quando a tendência conversa com o seu trabalho. Um formato em alta aplicado a um tour de imóvel pode funcionar. Uma dancinha sem relação com imóveis atrai seguidores que nunca vão comprar nem vender com você."
+capa:
+  src: ./imagens/conteudo-para-corretor-de-imoveis.jpg
+  alt: "Mulher gravando a si mesma com o celular preso a um tripé com luz de apoio, numa sala clara"
+  autor: "ANTONI SHKRABA production"
+  autorUrl: "https://www.pexels.com/@anthonyshkraba-production"
+  fonteUrl: "https://www.pexels.com/photo/woman-recording-herself-with-the-phone-8791261/"
 ---
 
 Conteúdo para corretor de imóveis que gera autoridade é aquele que mostra que você conhece imóveis, conhece a região e sabe conduzir uma compra, e não só o que está à venda. Na prática, isso significa alternar seis pilares: imóveis apresentados com opinião, guia do bairro, educação do comprador, bastidores da rotina, prova social real e conteúdo para proprietários. Com um calendário semanal simples e cada gravação reaproveitada em vários formatos, dá para manter a constância sem deixar de atender.
 
 Este guia trata do que postar no Instagram e de como organizar a rotina. A parte técnica de gravar e editar está no guia de [como fazer vídeo de imóvel](/blog/como-fazer-video-de-imovel/).
-
-![Mulher gravando a si mesma com o celular preso a um tripé com luz de apoio, numa sala clara](./imagens/conteudo-para-corretor-de-imoveis.jpg)
-*Foto: [ANTONI SHKRABA production](https://www.pexels.com/@anthonyshkraba-production) / [Pexels](https://www.pexels.com/photo/woman-recording-herself-with-the-phone-8791261/)*
 
 ## Por que só postar imóvel não gera autoridade
 

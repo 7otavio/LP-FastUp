@@ -17,14 +17,17 @@ faq:
     resposta: "Escolha uma regra e deixe por escrito: rodízio, especialidade por região ou tipo de imóvel, ou desempenho. Combine também o prazo para o primeiro contato e o repasse automático para o próximo corretor quando esse prazo não é cumprido."
   - pergunta: "O corretor da equipe precisa ser contratado com carteira assinada?"
     resposta: "Não existe uma resposta única. Há imobiliárias que trabalham com CLT, com autônomos e com corretores associados, e cada modelo tem obrigações diferentes. Defina o seu com contador e advogado e confira as regras do CRECI da sua região."
+capa:
+  src: ./imagens/gestao-de-equipe-de-corretores.jpg
+  alt: "Equipe reunida em volta de uma mesa de escritório, conversando com notebooks abertos"
+  autor: "Theo Decker"
+  autorUrl: "https://www.pexels.com/@theo-decker"
+  fonteUrl: "https://www.pexels.com/photo/a-group-of-people-having-a-meeting-in-the-office-5946212/"
 ---
 
 Gestão de equipe de corretores é organizar rotina, metas e acompanhamento para que cada corretor saiba o que fazer na semana e o gestor perceba quem precisa de ajuda antes de o mês fechar. Na prática, são cinco peças: integrar bem quem chega, ter uma rotina semanal fixa, medir atividades além das vendas, conversar individualmente olhando os números e distribuir os contatos com regra clara.
 
 Este guia mostra como montar cada uma delas, que sinais indicam problema e quais erros afastam os bons corretores.
-
-![Equipe reunida em volta de uma mesa de escritório, conversando com notebooks abertos](./imagens/gestao-de-equipe-de-corretores.jpg)
-*Foto: [Theo Decker](https://www.pexels.com/@theo-decker) / [Pexels](https://www.pexels.com/photo/a-group-of-people-having-a-meeting-in-the-office-5946212/)*
 
 ## Integração: as primeiras semanas do corretor novo
 

@@ -18,6 +18,12 @@ faq:
     resposta: "Na maioria dos casos, sim, ou pelo menos uma faixa de preço. Anúncio sem preço costuma atrair curiosos e faz o comprador sério desistir antes de chamar. Se o proprietário não quiser divulgar o valor exato, mostre a faixa ou a condição de pagamento."
   - pergunta: "Preciso de autorização do proprietário para anunciar?"
     resposta: "Sim. Antes de anunciar, tenha a autorização do proprietário por escrito. Além de proteger você, ela é exigida pelas normas da profissão. Confirme os detalhes com o CRECI da sua região."
+capa:
+  src: ./imagens/como-anunciar-imoveis-na-internet.jpg
+  alt: "Casal sorrindo no sofá enquanto olha algo na tela do notebook"
+  autor: "Gustavo Fring"
+  autorUrl: "https://www.pexels.com/@gustavo-fring"
+  fonteUrl: "https://www.pexels.com/photo/couple-watching-movie-on-laptop-3912438/"
 ---
 
 Para anunciar imóveis na internet com resultado, combine canais com funções diferentes: portais para quem já está procurando, Instagram para mostrar o imóvel e construir autoridade, anúncios pagos para chegar a mais compradores, Google para ser encontrado e WhatsApp para atender. Em qualquer canal, o anúncio precisa de boas imagens, informações completas e um caminho rápido até a conversa. Sem isso, você paga pela divulgação e perde o contato no meio do caminho.

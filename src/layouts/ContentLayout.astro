@@ -7,16 +7,20 @@ type Props = {
   title: string;
   description: string;
   ogType?: 'website' | 'article';
+  ogImage?: { src: string; width: number; height: number; alt?: string };
   jsonLd?: Record<string, unknown>[];
+  /** Mostra a barra de progresso de leitura no topo (posts). */
+  progresso?: boolean;
 };
 
-const props = Astro.props;
+const { progresso = false, ...props } = Astro.props;
 ---
 
 <BaseLayout {...props}>
-  <div class="relative min-h-screen bg-ink-900 text-ink-100">
-    <SiteHeader />
-    <main id="conteudo">
+  <div class="relative min-h-screen overflow-x-clip bg-ink-900 text-ink-100">
+    <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-[640px] bg-[radial-gradient(900px_420px_at_80%_-10%,rgba(29,179,29,0.14),transparent_70%)]"></div>
+    <SiteHeader progresso={progresso} />
+    <main id="conteudo" class="relative">
       <slot />
     </main>
     <Footer />

@@ -52,14 +52,17 @@ relacionados:
   - trafego-pago-para-imobiliarias
   - como-responder-lead-imobiliario-no-whatsapp
   - video-de-imovel-com-drone
+capa:
+  src: ./imagens/trafego-pago-para-imoveis-na-praia.jpg
+  alt: "Varanda de apartamento com guarda-corpo de vidro e vista para o mar azul"
+  autor: "Tapas S"
+  autorUrl: "https://www.pexels.com/@tapas-s-1074352640"
+  fonteUrl: "https://www.pexels.com/photo/scenic-ocean-view-from-modern-balcony-34271104/"
 ---
 
 ## Quem compra na praia mora longe
 
 O comprador de imóvel na praia quase sempre mora em outra cidade. Pode ser a família que quer uma casa para as férias, o casal que planeja a aposentadoria perto do mar ou quem pensa em alugar o imóvel na temporada quando não estiver usando. Em comum, todos decidem a distância e só conseguem visitar em fins de semana e feriados.
-
-![Varanda de apartamento com guarda-corpo de vidro e vista para o mar azul](./imagens/trafego-pago-para-imoveis-na-praia.jpg)
-*Foto: [Tapas S](https://www.pexels.com/@tapas-s-1074352640) / [Pexels](https://www.pexels.com/photo/scenic-ocean-view-from-modern-balcony-34271104/)*
 
 Isso muda a campanha. A segmentação não pode ficar presa à cidade do imóvel: ela precisa chegar às cidades de onde saem os compradores, que a própria imobiliária descobre olhando os últimos negócios. O calendário também pesa. A vontade de ter um lugar na praia cresce perto do verão e dos feriados prolongados, então faz sentido reforçar a verba nessas semanas e manter campanhas menores no resto do ano.
 

@@ -54,14 +54,17 @@ relacionados:
   - como-responder-lead-imobiliario-no-whatsapp
   - quanto-custa-trafego-pago-para-imobiliaria
   - trafego-pago-para-imobiliarias
+capa:
+  src: ./imagens/trafego-pago-para-locacao-por-temporada.jpg
+  alt: "Casa de temporada com piscina, deque de madeira e coqueiros em clima tropical"
+  autor: "Alef Morais"
+  autorUrl: "https://www.pexels.com/@alef-morais-336305364"
+  fonteUrl: "https://www.pexels.com/photo/tropical-modern-villa-with-pool-and-palm-trees-34569487/"
 ---
 
 ## Na temporada, o calendário manda
 
 Locação por temporada não segue o ritmo da venda. Quem decide é o hóspede, a decisão leva dias, não meses, e a procura se concentra na alta temporada, nas férias escolares e nos feriados prolongados. Uma campanha que só começa quando o feriado chega disputa as últimas datas livres.
-
-![Casa de temporada com piscina, deque de madeira e coqueiros em clima tropical](./imagens/trafego-pago-para-locacao-por-temporada.jpg)
-*Foto: [Alef Morais](https://www.pexels.com/@alef-morais-336305364) / [Pexels](https://www.pexels.com/photo/tropical-modern-villa-with-pool-and-palm-trees-34569487/)*
 
 Por isso, a campanha é planejada pelo calendário. Antes de cada pico, os anúncios mostram a casa e as datas disponíveis para quem está planejando a viagem. Fora dos picos, a verba diminui e o foco vai para fins de semana e estadias mais longas, quando fizer sentido para o destino. Para dimensionar a verba de cada fase, veja [quanto custa tráfego pago para imobiliária](/blog/quanto-custa-trafego-pago-para-imobiliaria/).
 

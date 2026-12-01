@@ -8,13 +8,14 @@ export default function BrandPlayer() {
   const container = useRef<HTMLDivElement>(null);
   const [userPaused, setUserPaused] = useState(false);
   const [visible, setVisible] = useState(false);
-  const [tabVisible, setTabVisible] = useState(!document.hidden);
+  const [tabVisible, setTabVisible] = useState(true);
   const [scene, setScene] = useState(0);
 
   useEffect(() => {
     const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting), { threshold: .1 });
     if (container.current) observer.observe(container.current);
     const onVisibility = () => setTabVisible(!document.hidden);
+    onVisibility();
     document.addEventListener('visibilitychange', onVisibility);
     return () => { observer.disconnect(); document.removeEventListener('visibilitychange', onVisibility); };
   }, []);

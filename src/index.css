@@ -22,6 +22,8 @@
     outline: 2px solid #54D654;
     outline-offset: 5px;
   }
+  /* O atributo hidden sempre esconde, mesmo com classes de display (flex, grid...). */
+  [hidden] { display: none !important; }
   ::selection {
     @apply bg-brand-500/30 text-white;
   }
@@ -74,6 +76,160 @@
     mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
   }
 }
+
+/* ==========================================================================
+   Design system Fast Up
+   Base única para as 48 páginas: tipografia, botões, superfícies, badges,
+   filtros, campos, artigo, tabelas, estados (hover, foco, vazio, sucesso, erro)
+   e mídia com tratamento (overlay, máscara e fallback).
+   ========================================================================== */
+@layer components {
+  /* Tipografia */
+  .eyebrow { @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-300; }
+  .eyebrow::before { content: ''; @apply h-1.5 w-1.5 shrink-0 rounded-full bg-brand-400; box-shadow: 0 0 10px #54D654aa; }
+  .display-1 { @apply font-display text-[2.3rem] font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.6rem]; text-wrap: balance; }
+  .display-2 { @apply font-display text-[1.85rem] font-extrabold leading-[1.12] tracking-tight text-white sm:text-4xl; text-wrap: balance; }
+  .heading-3 { @apply font-display text-xl font-bold leading-snug text-white sm:text-2xl; text-wrap: balance; }
+  .lead { @apply text-lg leading-relaxed text-ink-200 sm:text-[1.2rem] sm:leading-relaxed; text-wrap: pretty; }
+  .muted { @apply text-sm leading-relaxed text-ink-300; }
+
+  /* Botões: tamanhos + variantes, com hover, foco, ativo e desabilitado */
+  .btn {
+    @apply relative inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-full font-semibold transition-all duration-200 ease-out-expo;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-300 focus-visible:ring-offset-2 focus-visible:ring-offset-ink-900;
+    @apply active:scale-[.98] disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50;
+  }
+  .btn-sm { @apply min-h-9 px-4 text-xs sm:text-sm; }
+  .btn-md { @apply min-h-11 px-6 text-sm; }
+  .btn-lg { @apply min-h-[3.25rem] px-7 text-base; }
+  .btn-primary { @apply bg-brand-500 text-ink-900 shadow-glow-sm hover:bg-brand-400 hover:shadow-glow; }
+  .btn-secondary { @apply border border-white/15 bg-white/[0.04] text-white backdrop-blur hover:border-brand-500/50 hover:bg-white/[0.08]; }
+  .btn-ghost { @apply text-ink-200 hover:bg-white/[0.06] hover:text-white; }
+  .btn-icon { @apply min-h-10 w-10 px-0; }
+
+  /* Superfícies e cards */
+  .surface { @apply rounded-3xl border border-white/[0.08] bg-white/[0.025] shadow-panel; }
+  .card { @apply relative rounded-2xl border border-white/[0.08] bg-white/[0.025] transition-all duration-300 ease-out-expo; }
+  .card-link { @apply card block outline-none hover:-translate-y-1 hover:border-brand-500/40 hover:bg-white/[0.04] hover:shadow-lift focus-visible:border-brand-400 focus-visible:ring-2 focus-visible:ring-brand-400/40; }
+  .card-link:hover .card-arrow, .card-link:focus-visible .card-arrow { @apply translate-x-0.5 -translate-y-0.5 border-brand-500/60 bg-brand-500 text-ink-900; }
+  .card-arrow { @apply grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/10 text-ink-200 transition-all duration-300 ease-out-expo; }
+  .icon-tile { @apply grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-500/10 text-brand-300 ring-1 ring-inset ring-brand-500/20; }
+  .icon-tile-solid { @apply grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand-500 text-ink-900 shadow-glow-sm; }
+
+  /* Badges, indicadores e chips de filtro */
+  .badge { @apply inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-semibold uppercase leading-none tracking-[0.12em]; }
+  .badge-brand { @apply border-brand-500/30 bg-brand-500/10 text-brand-300; }
+  .badge-muted { @apply border-white/10 bg-white/[0.04] text-ink-200; }
+  .badge-solid { @apply border-transparent bg-brand-500 text-ink-900; }
+  .badge-glass { @apply border-white/15 bg-ink-900/60 text-white backdrop-blur-md; }
+  .chip {
+    @apply inline-flex min-h-10 items-center gap-2 whitespace-nowrap rounded-full border border-white/10 bg-white/[0.03] px-4 text-sm font-medium text-ink-200 transition-all duration-200;
+    @apply hover:border-white/25 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400/60;
+  }
+  .chip[aria-pressed="true"] { @apply border-brand-500 bg-brand-500 text-ink-900 shadow-glow-sm; }
+  .chip-count { @apply rounded-full bg-white/10 px-1.5 py-0.5 text-[11px] font-semibold leading-none; }
+  .chip[aria-pressed="true"] .chip-count { @apply bg-ink-900/15; }
+
+  /* Campos */
+  .field { @apply relative flex items-center; }
+  .field > svg { @apply pointer-events-none absolute left-4 h-4 w-4 text-ink-400; }
+  .input {
+    @apply min-h-11 w-full rounded-full border border-white/10 bg-white/[0.04] pl-11 pr-4 text-sm text-white placeholder:text-ink-400 transition-all duration-200;
+    @apply hover:border-white/20 focus:border-brand-500/60 focus:bg-white/[0.06] focus:outline-none focus:ring-4 focus:ring-brand-500/15;
+  }
+
+  /* Estados: vazio, sucesso, erro, carregando */
+  .empty-state { @apply flex flex-col items-center rounded-3xl border border-dashed border-white/15 px-6 py-14 text-center; }
+  .alert { @apply flex items-start gap-3 rounded-2xl border px-4 py-3 text-sm; }
+  .alert-success { @apply border-brand-500/40 bg-brand-500/10 text-brand-100; }
+  .alert-error { @apply border-red-400/40 bg-red-500/10 text-red-100; }
+  .toast { @apply fixed bottom-6 left-1/2 z-[90] flex animate-toast-in items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-medium shadow-lift backdrop-blur-md; }
+  .toast-success { @apply border-brand-500/40 bg-ink-800/95 text-brand-100; }
+  .toast-error { @apply border-red-400/40 bg-ink-800/95 text-red-100; }
+  .skeleton { background: linear-gradient(90deg, #ffffff08 0, #ffffff14 40px, #ffffff08 80px) #121212; background-size: 800px 100%; @apply animate-shimmer; }
+
+  /* Mídia: moldura com fundo de marca (aparece se a foto não carregar) e sombreamento */
+  .media {
+    @apply relative overflow-hidden bg-ink-800;
+    background-image: radial-gradient(circle at 30% 20%, #1DB31D22, transparent 55%), linear-gradient(135deg, #161a16, #0c0f0c);
+  }
+  .media > img { @apply h-full w-full object-cover transition-[transform,opacity] duration-700 ease-out-expo; }
+  .media img.img-failed { opacity: 0; }
+  .group:hover .media-zoom > img, .media-zoom:hover > img { transform: scale(1.04); }
+  .shade-b { @apply pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/35 to-transparent; }
+  .shade-hero { @apply pointer-events-none absolute inset-0; background: linear-gradient(180deg, #0A0A0Acc 0%, #0A0A0A99 40%, #0A0A0A 100%), linear-gradient(90deg, #0A0A0Af0 0%, #0A0A0A80 55%, #0A0A0A30 100%); }
+  .photo-credit { @apply text-[11px] text-ink-400; }
+  .photo-credit a { @apply underline decoration-white/20 underline-offset-2 transition-colors hover:text-brand-300 hover:decoration-brand-300/60; }
+
+  /* Breadcrumb */
+  .crumbs a { @apply rounded-md transition-colors hover:text-brand-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400/60; }
+
+  /* Seção */
+  .section-head { @apply max-w-3xl; }
+  .divider { @apply h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent; }
+  .dot-grid { background-image: radial-gradient(#ffffff14 1px, transparent 1px); background-size: 22px 22px; }
+}
+
+/* Artigo (blog e soluções): leitura confortável, tabelas roláveis e legendas */
+.article { @apply prose prose-invert prose-lg max-w-none; }
+.article :where(p, li) { @apply text-ink-200; }
+.article :where(p) { text-wrap: pretty; }
+.article :where(h2) { @apply relative mt-16 scroll-mt-28 pt-2 font-display text-[1.6rem] font-bold leading-tight text-white sm:text-[1.85rem]; text-wrap: balance; }
+.article :where(h2)::before { content: ''; @apply absolute -top-3 left-0 h-[3px] w-10 rounded-full bg-gradient-to-r from-brand-400 to-brand-600; }
+.article :where(h3) { @apply mt-10 scroll-mt-28 font-display text-xl font-semibold text-white; }
+.article :where(a) { @apply font-medium text-brand-300 decoration-brand-500/40 underline-offset-4 transition-colors hover:text-brand-200 hover:decoration-brand-300; }
+.article :where(strong) { @apply text-white; }
+.article :where(ul > li)::marker { @apply text-brand-400; }
+.article :where(ol > li)::marker { @apply font-display font-semibold text-brand-300; }
+.article :where(blockquote) { @apply rounded-r-2xl border-l-4 border-brand-500 bg-brand-500/[0.06] px-6 py-1 not-italic text-ink-100; }
+.article :where(hr) { @apply border-white/10; }
+.article :where(code):not(pre code) { @apply rounded-md bg-white/10 px-1.5 py-0.5 text-[0.85em] font-medium text-brand-100 before:content-none after:content-none; }
+.article :where(p:has(> img)) { @apply my-10; }
+.article :where(img) { @apply my-0 w-full rounded-2xl border border-white/10 bg-ink-800; }
+.article :where(p:has(> img) > em) { @apply mt-3 block text-xs not-italic text-ink-400; }
+.article :where(p:has(> img) > em a) { @apply font-normal text-ink-300 no-underline hover:text-brand-300; }
+.table-wrap {
+  @apply my-10 overflow-x-auto rounded-2xl border border-white/10; scrollbar-width: thin;
+  /* Sombras de rolagem: aparecem na borda quando há conteúdo escondido para o lado. */
+  background:
+    linear-gradient(to right, #111 30%, transparent) left center / 48px 100% no-repeat local,
+    linear-gradient(to left, #111 30%, transparent) right center / 48px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, #54D65433, transparent) left center / 16px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, #54D65433, transparent) right center / 16px 100% no-repeat scroll,
+    #111;
+}
+.table-wrap:focus-visible { @apply outline-none ring-2 ring-brand-400/50; }
+.article .table-wrap table { @apply my-0 w-full min-w-[34rem] border-collapse text-[0.92rem]; }
+.article .table-wrap thead { @apply border-b border-white/10 bg-white/[0.04]; }
+.article .table-wrap th { @apply whitespace-nowrap px-4 py-3 text-left text-xs font-semibold uppercase tracking-[0.08em] text-brand-200; }
+.article .table-wrap td { @apply border-t border-white/[0.06] px-4 py-3 align-top leading-relaxed text-ink-200; }
+.article .table-wrap tbody tr { @apply transition-colors hover:bg-white/[0.03]; }
+.article .table-wrap td:first-child { @apply font-medium text-white; }
+
+/* FAQ: abre e fecha com animação onde o navegador suporta */
+.faq-item { interpolate-size: allow-keywords; }
+.faq-item::details-content { block-size: 0; overflow: hidden; transition: block-size .35s cubic-bezier(.16,1,.3,1), content-visibility .35s allow-discrete; }
+.faq-item[open]::details-content { block-size: auto; }
+.faq-item summary::-webkit-details-marker { display: none; }
+
+/* Sumário do artigo: item ativo conforme a leitura */
+.toc-link { @apply relative block rounded-lg py-1.5 pl-4 pr-2 text-sm leading-snug text-ink-300 transition-colors hover:text-white; }
+.toc-link::before { content: ''; @apply absolute left-0 top-1/2 h-4 w-[2px] -translate-y-1/2 rounded-full bg-white/10 transition-all; }
+.toc-link[aria-current="true"] { @apply text-white; }
+.toc-link[aria-current="true"]::before { @apply h-5 bg-brand-400; box-shadow: 0 0 10px #54D654; }
+
+/* Filtros: item escondido */
+[data-filtro-item][hidden] { display: none !important; }
+
+/* Menu móvel das páginas de conteúdo */
+.nav-sheet { @apply m-0 ml-auto h-[100dvh] max-h-none w-[88%] max-w-sm border-0 border-l border-white/10 bg-ink-800 p-0 text-ink-100; }
+.nav-sheet::backdrop { @apply bg-ink-900/70 backdrop-blur-sm; }
+.nav-sheet[open] { animation: sheet-in .35s cubic-bezier(.16,1,.3,1) both; }
+@keyframes sheet-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Barra fixa de CTA no celular (soluções) */
+.mobile-cta { transform: translateY(120%); transition: transform .4s cubic-bezier(.16,1,.3,1); }
+.mobile-cta.is-visible { transform: none; }
 
 /* Custom scrollbar */
 ::-webkit-scrollbar { width: 10px; height: 10px; }

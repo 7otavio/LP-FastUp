@@ -17,7 +17,7 @@ export function About() {
       <div className="mx-auto max-w-7xl container-px">
         {/* Header */}
         <div className="reveal max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-brand-400">Quem somos</p>
+          <p className="eyebrow">Quem somos</p>
           <h2 className="mt-4 font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">
             Seu negócio merece um <span className="text-gradient-green">Up</span>
           </h2>

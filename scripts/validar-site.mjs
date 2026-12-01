@@ -21,9 +21,10 @@
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const DIST = join(ROOT, 'dist');
 const CONTENT = join(ROOT, 'src/content');
 
@@ -173,7 +174,7 @@ for (let i = 0; i < solucoes.length; i++) {
 if (!existsSync(DIST)) {
   erro('dist', 'pasta dist/ não encontrada. Rode `astro build` antes.');
 } else {
-  const htmls = walk(DIST, '.html').filter((f) => !f.endsWith('/404.html'));
+  const htmls = walk(DIST, '.html').filter((f) => !/[\\/]404\.html$/.test(f));
   const titulos = new Map();
   const descricoes = new Map();
 
@@ -187,7 +188,7 @@ if (!existsSync(DIST)) {
 
   for (const arquivo of htmls) {
     const html = readFileSync(arquivo, 'utf8');
-    const url = '/' + relative(DIST, arquivo).replace(/index\.html$/, '');
+    const url = '/' + relative(DIST, arquivo).replaceAll('\\', '/').replace(/index\.html$/, '');
     const soNoNavegador = html.includes('client="only"');
 
     const h1 = (html.match(/<h1[\s>]/g) ?? []).length;

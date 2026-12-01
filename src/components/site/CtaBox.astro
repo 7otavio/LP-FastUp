@@ -1,4 +1,5 @@
 ---
+import { ArrowRight, MessageCircle, Zap } from 'lucide-react';
 import { whatsappLink } from '@/contact';
 
 type Props = {
@@ -6,21 +7,30 @@ type Props = {
   texto: string;
   mensagem: string;
   link?: { href: string; label: string };
+  /** Texto pequeno acima do título. */
+  selo?: string;
 };
-const { titulo, texto, mensagem, link } = Astro.props;
+const { titulo, texto, mensagem, link, selo = 'Fale com a Fast Up' } = Astro.props;
 ---
 
-<aside class="mt-16 overflow-hidden rounded-3xl border border-brand-500/30 bg-gradient-to-br from-brand-500/15 via-ink-800 to-ink-900 p-6 sm:p-10">
-  <p class="font-display text-2xl font-bold text-white sm:text-3xl">{titulo}</p>
-  <p class="mt-3 max-w-2xl leading-relaxed text-ink-200">{texto}</p>
-  <div class="mt-6 flex flex-wrap gap-3">
-    <a href={whatsappLink(mensagem)} target="_blank" rel="noreferrer noopener" class="inline-flex items-center gap-2 rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold text-ink-900 shadow-glow transition-all hover:bg-brand-400">
-      Falar no WhatsApp
-    </a>
-    {link && (
-      <a href={link.href} class="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-brand-500/60 hover:text-brand-300">
-        {link.label}
+<aside class="relative mt-20 overflow-hidden rounded-[2rem] border border-brand-500/25 bg-ink-800 p-7 shadow-panel sm:p-10 lg:p-12">
+  <div aria-hidden="true" class="dot-grid absolute inset-0 opacity-60 [mask-image:radial-gradient(ellipse_at_top_right,black,transparent_70%)]"></div>
+  <div aria-hidden="true" class="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand-500/25 blur-[90px]"></div>
+  <div class="relative grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+    <div>
+      <span class="badge badge-brand"><Zap className="h-3.5 w-3.5" />{selo}</span>
+      <p class="mt-5 font-display text-2xl font-extrabold leading-tight text-white sm:text-3xl" style="text-wrap: balance">{titulo}</p>
+      <p class="mt-3 max-w-2xl leading-relaxed text-ink-200">{texto}</p>
+    </div>
+    <div class="flex flex-col gap-3 sm:flex-row lg:flex-col">
+      <a href={whatsappLink(mensagem)} target="_blank" rel="noreferrer noopener" class="btn btn-primary btn-lg">
+        <MessageCircle className="h-5 w-5" /> Falar no WhatsApp
       </a>
-    )}
+      {link && (
+        <a href={link.href} class="btn btn-secondary btn-lg group">
+          {link.label} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+        </a>
+      )}
+    </div>
   </div>
 </aside>
