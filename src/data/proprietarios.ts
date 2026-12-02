@@ -50,6 +50,6 @@ export const FAQ_PROPRIETARIO = [
   },
   {
     pergunta: 'Vocês atendem fora de Belo Horizonte?',
-    resposta: 'A Fast Up atende Belo Horizonte e a região metropolitana, onde faz as gravações presenciais. Se o imóvel fica em outra cidade, chame no WhatsApp para ver se dá para encaixar a gravação.',
+    resposta: 'As gravações presenciais são em Belo Horizonte e na região metropolitana. Os anúncios podem ser feitos para imóveis de outras cidades; se o imóvel fica fora da região, chame no WhatsApp para ver como fica a gravação.',
   },
 ];

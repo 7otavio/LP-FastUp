@@ -16,7 +16,8 @@ export const SITE = {
 } as const;
 
 /**
- * Área de atendimento: Belo Horizonte e região metropolitana (a mesma do Perfil da Empresa no Google).
+ * Área de atendimento: gravação presencial em Belo Horizonte e região metropolitana (a mesma do Perfil da
+ * Empresa no Google); tráfego pago e cursos também atendem outras cidades, a distância (confirmado em 02/12/2026).
  * Usada no texto das páginas e no areaServed do schema. Não há uma página por cidade:
  * a única página regional é /marketing-imobiliario-bh/.
  */

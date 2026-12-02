@@ -49,7 +49,7 @@ export function Contact({ publico = 'mercado' }: ContactProps) {
               )}
               <div className="flex gap-3">
                 <MapPin className="mt-1 h-5 w-5 shrink-0 text-brand-400" />
-                <p className="text-sm leading-relaxed text-ink-200"><strong className="text-white">Belo Horizonte e região metropolitana.</strong> Gravações presenciais em BH e nas cidades vizinhas; o atendimento e o acompanhamento são pelo WhatsApp. <a href="/marketing-imobiliario-bh/" className="font-medium text-brand-300 underline decoration-brand-500/40 underline-offset-4 hover:text-brand-200">Veja como funciona em BH</a>.</p>
+                <p className="text-sm leading-relaxed text-ink-200"><strong className="text-white">Belo Horizonte e região metropolitana.</strong> Gravações presenciais em BH e nas cidades vizinhas. O tráfego pago e os cursos também atendem outras cidades, a distância, com acompanhamento pelo WhatsApp. <a href="/marketing-imobiliario-bh/" className="font-medium text-brand-300 underline decoration-brand-500/40 underline-offset-4 hover:text-brand-200">Veja como funciona em BH</a>.</p>
               </div>
             </div>
           </div>

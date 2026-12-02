@@ -46,8 +46,9 @@ export function readingTime(markdown = '') {
   return Math.max(1, Math.round(wordCount(markdown) / 200));
 }
 
-/** Área de atendimento no formato do schema.org: BH, a região metropolitana e as cidades citadas no site. */
+/** Área de atendimento no formato do schema.org: Brasil (tráfego pago e cursos a distância), BH, a região metropolitana e as cidades citadas no site. */
 export const AREA_SERVED = [
+  { '@type': 'Country', name: 'Brasil' },
   { '@type': 'AdministrativeArea', name: 'Região Metropolitana de Belo Horizonte' },
   ...AREA.cidades.map((cidade) => ({ '@type': 'City', name: `${cidade}, MG` })),
 ];

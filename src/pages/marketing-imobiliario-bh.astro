@@ -46,7 +46,7 @@ const publicos = [
 const faq = [
   {
     pergunta: 'A Fast Up atende fora de Belo Horizonte?',
-    resposta: `Sim, nas cidades da região metropolitana, como ${listaCidades}. As gravações são presenciais e o atendimento e o acompanhamento das campanhas acontecem pelo WhatsApp. Para outras cidades, chame no WhatsApp para ver se a gravação é possível.`,
+    resposta: `Sim. As gravações presenciais acontecem em BH e nas cidades da região metropolitana, como ${listaCidades}. O tráfego pago e os cursos também atendem outras cidades, a distância, com acompanhamento pelo WhatsApp. Para gravação fora da região, chame no WhatsApp para ver se é possível.`,
   },
   {
     pergunta: 'Os anúncios podem aparecer só para quem está em BH?',
@@ -149,7 +149,7 @@ const jsonLd = [
         <div>
           <span class="icon-tile-solid"><MapPin className="h-5 w-5" /></span>
           <h2 id="cidades" class="display-2 mt-5">Cidades atendidas</h2>
-          <p class="mt-4 leading-relaxed text-ink-200">A Fast Up atende Belo Horizonte e as cidades da região metropolitana, como {listaCidades}. A gravação vai até o imóvel; as campanhas podem anunciar para a cidade do imóvel, para um raio em volta dele ou para as cidades de onde vêm os compradores.</p>
+          <p class="mt-4 leading-relaxed text-ink-200">A Fast Up atende Belo Horizonte e as cidades da região metropolitana, como {listaCidades}. A gravação vai até o imóvel; as campanhas podem anunciar para a cidade do imóvel, para um raio em volta dele ou para as cidades de onde vêm os compradores. O tráfego pago e os cursos também atendem clientes de outras cidades, a distância.</p>
         </div>
         <ul class="flex flex-wrap gap-2" aria-label="Cidades da região metropolitana citadas">
           {AREA.cidades.map((cidade) => <li class="badge badge-muted px-3 py-1.5 normal-case tracking-normal text-[13px]">{cidade}</li>)}

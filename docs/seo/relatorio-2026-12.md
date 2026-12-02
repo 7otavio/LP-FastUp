@@ -51,10 +51,10 @@ Posts: `/blog/formulario-ou-whatsapp-em-anuncios-de-imoveis/`, `/blog/publico-pa
 
 1. OK para publicar (merge de `redesign-visual` + `seo-2026-12` na `main`).
 2. Acesso ao Search Console nesta sessão (extensão Claude in Chrome) ou as exportações citadas no item b.
-3. Área de atendimento (pergunta 5): o site diz BH e região metropolitana, como o Perfil da Empresa. Confirmar se o tráfego pago atende outras cidades.
+3. ~~Área de atendimento~~: respondido em 02/12/2026. Gravação presencial em BH e região; tráfego pago e cursos também atendem outras cidades, a distância. Site e schema (`areaServed` com Brasil) já ajustados.
 4. Autor dos posts (pergunta 6): nome, cargo e bio para trocar o autor do BlogPosting de Organization para Person e mostrar o autor nos posts. Hoje aparece "Equipe Fast Up".
 5. Autorização de uso no site das pessoas que aparecem nos vídeos do portfólio (corretoras dos vídeos de 14/10 e do bairro Ouro Preto).
-6. Confirmar o que a página de BH afirma sobre o atendimento: gravação presencial em BH e região e acompanhamento pelo WhatsApp.
+6. Confirmar o que a página de BH afirma sobre o atendimento: gravação presencial em BH e região, e acompanhamento pelo WhatsApp.
 7. Atualizar o telefone do Perfil da Empresa, se ainda não for o (31) 97304-2537, e o link do Perfil quando existir (vai no `sameAs` do schema).
 
 ## Rotina semanal
