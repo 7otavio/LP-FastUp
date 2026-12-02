@@ -66,6 +66,8 @@ Causas prováveis:
 
 O que testar: o mesmo vídeo com uma abertura nova, mostrando primeiro o melhor ambiente, e duas ou três versões de texto. O guia de [como fazer vídeo de imóvel](/blog/como-fazer-video-de-imovel/) mostra como montar o gancho.
 
+Se o problema está aqui, revise o criativo com o guia de [criativos para anúncios de imóveis](/blog/criativos-para-anuncios-de-imoveis/) e confira se o anúncio está chegando ao [público certo](/blog/publico-para-anuncios-de-imoveis/).
+
 ## Passo 3: clicam, mas não chamam?
 
 **Sintoma:** os cliques chegam, mas as conversas iniciadas ou os formulários enviados são poucos.

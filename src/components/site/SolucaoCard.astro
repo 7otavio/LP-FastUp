@@ -31,7 +31,7 @@ const busca = `${data.title} ${data.nicho} ${pub?.nome ?? ''} ${serv?.nome ?? ''
   <div class="media media-zoom aspect-[16/9]">
     <Image src={data.capa.src} alt={data.capa.alt} widths={[400, 640, 900]} sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw" />
     <div class="shade-b"></div>
-    <span class="badge badge-glass absolute left-4 top-4">{ServIcon && <ServIcon className="h-3.5 w-3.5 text-brand-300" />}{serv?.slug === 'video-imobiliario' ? 'Vídeo' : serv?.nome}</span>
+    <span class="badge badge-glass absolute left-4 top-4">{ServIcon && <ServIcon className="h-3.5 w-3.5 text-brand-300" />}{serv?.slug === 'video-imobiliario' ? 'Vídeo' : serv?.slug === 'site' ? 'Site' : serv?.nome}</span>
     <span class="absolute bottom-3 left-4 right-4 truncate font-display text-sm font-semibold text-white/90">{capitalizar(data.nicho)}</span>
   </div>
   <div class="flex flex-1 flex-col p-5">

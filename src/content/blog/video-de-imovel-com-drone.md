@@ -45,6 +45,8 @@ A pergunta certa não é se o drone deixa o vídeo mais bonito. Quase sempre dei
 
 Em comum, todos têm algo que o comprador só entende olhando de cima: tamanho, posição ou vizinhança. Para quem mora em outra cidade, isso pesa ainda mais.
 
+Em casas, condomínios e loteamentos, as imagens aéreas combinam com um [tour virtual de imóvel](/blog/tour-virtual-de-imovel/) e com uma página que reúna mapa, vídeo e contato, como na solução de [site para loteamento](/solucoes/site-para-loteamento/).
+
 ## Quando o drone não compensa
 
 Em alguns casos, o dinheiro rende mais num tour interno bem feito:

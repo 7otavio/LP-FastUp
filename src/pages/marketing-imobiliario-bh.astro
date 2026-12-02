@@ -1,0 +1,205 @@
+---
+import { Image } from 'astro:assets';
+import { ArrowRight, Building2, Clapperboard, HardHat, Home, Map, MapPin, Megaphone, MessageCircle, MonitorSmartphone, UserRound } from 'lucide-react';
+import ContentLayout from '@/layouts/ContentLayout.astro';
+import Breadcrumb from '@/components/site/Breadcrumb.astro';
+import FaqList from '@/components/site/FaqList.astro';
+import CtaBox from '@/components/site/CtaBox.astro';
+import PostCard from '@/components/site/PostCard.astro';
+import { Portfolio } from '@/components/Portfolio';
+import { AREA, CATEGORIES } from '@/config/site';
+import { whatsappLink } from '@/contact';
+import { AREA_SERVED, ORGANIZATION, absolute, breadcrumbLd, faqLd, getPosts } from '@/lib/content';
+import capa from '@/assets/paginas/bh-capa.jpg';
+
+/**
+ * Única página regional do site (exceção registrada no README e no docs/seo/pauta.md):
+ * as cidades aparecem no texto, sem uma página por cidade.
+ */
+const mensagem = 'Olá! Vi a página de marketing imobiliário em BH no site da Fast Up e quero conversar.';
+const posts = await getPosts();
+const guias = CATEGORIES.map((cat) => posts.find((p) => p.data.category === cat.slug && p.data.pillar)).filter((p) => p !== undefined).slice(0, 3);
+const outrasCidades = AREA.cidades.filter((c) => c !== 'Belo Horizonte');
+const listaCidades = `${outrasCidades.slice(0, -1).join(', ')} e ${outrasCidades.at(-1)}`;
+
+const servicos = [
+  { icon: Clapperboard, titulo: 'Produção de vídeo', texto: 'Gravação no imóvel com roteiro, corretor em cena quando faz sentido e edição com legendas para anúncio e redes sociais.', href: '/solucoes/#video-imobiliario' },
+  { icon: Megaphone, titulo: 'Tráfego pago', texto: 'Campanhas no Instagram e no Facebook direcionadas às cidades e à região de cada imóvel, com os contatos chegando no WhatsApp.', href: '/solucoes/#trafego-pago' },
+  { icon: MonitorSmartphone, titulo: 'Site e landing page', texto: 'Páginas para corretores, imobiliárias e empreendimentos, feitas para receber o tráfego dos anúncios e do Google.', href: '/solucoes/#site' },
+];
+
+const etapas = [
+  { titulo: 'Conversa pelo WhatsApp', texto: 'Você conta o que vende, para quem e em quais cidades. A Fast Up indica o caminho: vídeo, tráfego, site ou a combinação deles.' },
+  { titulo: 'Gravação presencial', texto: 'A equipe vai até o imóvel, o empreendimento ou o escritório, em BH ou nas cidades da região, com roteiro definido antes.' },
+  { titulo: 'Edição e anúncios', texto: 'O material é editado para cada formato e as campanhas são montadas para a região onde estão os compradores.' },
+  { titulo: 'Contatos e acompanhamento', texto: 'Os contatos chegam no WhatsApp de quem atende, e o acompanhamento das campanhas segue pelo WhatsApp, sem precisar de reunião presencial a cada ajuste.' },
+];
+
+const publicos = [
+  { icon: UserRound, titulo: 'Corretores autônomos', href: '/solucoes/trafego-pago-para-corretor-autonomo/' },
+  { icon: Building2, titulo: 'Imobiliárias de bairro', href: '/solucoes/trafego-pago-para-imobiliaria-de-bairro/' },
+  { icon: HardHat, titulo: 'Construtoras e incorporadoras', href: '/solucoes/trafego-pago-para-construtoras-e-incorporadoras/' },
+  { icon: Map, titulo: 'Loteadoras', href: '/solucoes/trafego-pago-para-loteamentos/' },
+  { icon: Home, titulo: 'Proprietários que vão vender', href: '/proprietarios/' },
+];
+
+const faq = [
+  {
+    pergunta: 'A Fast Up atende fora de Belo Horizonte?',
+    resposta: `Sim, nas cidades da região metropolitana, como ${listaCidades}. As gravações são presenciais e o atendimento e o acompanhamento das campanhas acontecem pelo WhatsApp. Para outras cidades, chame no WhatsApp para ver se a gravação é possível.`,
+  },
+  {
+    pergunta: 'Os anúncios podem aparecer só para quem está em BH?',
+    resposta: 'Sim. No Meta Ads dá para escolher as cidades ou um raio em volta do imóvel. Quando o comprador costuma vir de fora, como em imóveis para investidores ou de lazer, a campanha também pode ir para as cidades de onde ele vem.',
+  },
+  {
+    pergunta: 'Preciso ter site para anunciar?',
+    resposta: 'Não. Os anúncios podem levar o contato direto para o WhatsApp. O site ou a landing page ajuda quando você quer reunir vários imóveis, mostrar a sua marca, receber visitas do Google ou apresentar um empreendimento com mais detalhes.',
+  },
+  {
+    pergunta: 'Quem a Fast Up atende em BH?',
+    resposta: 'Corretores autônomos, imobiliárias, construtoras, incorporadoras e loteadoras, além de proprietários que querem divulgar o próprio imóvel. A Fast Up faz o marketing; a intermediação da venda fica com o corretor ou a imobiliária.',
+  },
+  {
+    pergunta: 'Como começa o trabalho?',
+    resposta: 'Com uma conversa no WhatsApp. Você conta o tipo de imóvel, o público e a região, e a Fast Up explica como seria o trabalho e o que entra em cada etapa.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Marketing imobiliário em BH e região metropolitana',
+    serviceType: 'Marketing imobiliário: produção de vídeo, tráfego pago e site',
+    provider: ORGANIZATION,
+    areaServed: AREA_SERVED,
+    url: absolute('/marketing-imobiliario-bh/'),
+  },
+  faqLd(faq),
+  breadcrumbLd([{ name: 'Início', path: '/' }, { name: 'Marketing imobiliário em BH', path: '/marketing-imobiliario-bh/' }]),
+];
+---
+
+<ContentLayout
+  title="Marketing imobiliário em BH e região | Fast Up"
+  description="Vídeo de imóveis, tráfego pago e sites para corretores, imobiliárias e construtoras de Belo Horizonte e região metropolitana. Gravação presencial em BH."
+  ogImage={{ src: '/assets/brand-original-3.png', width: 1080, height: 1080, alt: 'Fast Up, marketing imobiliário em BH' }}
+  jsonLd={jsonLd}
+>
+  <section class="relative isolate overflow-hidden border-b border-white/[0.06]">
+    <div class="media absolute inset-0 -z-10">
+      <Image src={capa} alt="" widths={[640, 1024, 1600]} sizes="100vw" loading="eager" fetchpriority="high" class="opacity-80" />
+      <div class="shade-hero"></div>
+    </div>
+    <div class="mx-auto max-w-7xl container-px pb-14 pt-8 sm:pb-20 sm:pt-12">
+      <Breadcrumb items={[{ label: 'Início', href: '/' }, { label: 'Marketing imobiliário em BH' }]} />
+      <div class="mt-10 max-w-3xl sm:mt-14">
+        <p class="eyebrow">Belo Horizonte e região</p>
+        <h1 class="display-1 mt-4">Marketing imobiliário em BH e região metropolitana</h1>
+        <p class="lead mt-5">A Fast Up é de Belo Horizonte e trabalha só com o mercado imobiliário. Grava os imóveis no local, monta os anúncios para a região certa e cria os sites que recebem esse tráfego, para corretores, imobiliárias, construtoras e loteadoras da capital e das cidades vizinhas.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href={whatsappLink(mensagem)} target="_blank" rel="noreferrer noopener" class="btn btn-primary btn-lg"><MessageCircle className="h-5 w-5" />Falar no WhatsApp</a>
+          <a href="/solucoes/" class="btn btn-secondary btn-lg group">Ver soluções <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></a>
+        </div>
+      </div>
+      <p class="photo-credit mt-10">Foto: <a href="https://www.pexels.com/@ramzi-belaidi-527587592" target="_blank" rel="noreferrer noopener">Ramzi Belaidi</a> / <a href="https://www.pexels.com/photo/aerial-view-of-a-city-at-sunset-19576818/" target="_blank" rel="noreferrer noopener">Pexels</a></p>
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-7xl container-px pb-24">
+    <section aria-labelledby="servicos-bh" class="mt-20">
+      <div class="section-head">
+        <p class="eyebrow">Serviços</p>
+        <h2 id="servicos-bh" class="display-2 mt-3">O que a Fast Up faz para quem vende imóveis em BH</h2>
+      </div>
+      <div class="mt-10 grid gap-4 md:grid-cols-3">
+        {servicos.map((s) => (
+          <a href={s.href} class="card-link group flex flex-col p-6 sm:p-7">
+            <span class="icon-tile"><s.icon className="h-5 w-5" /></span>
+            <h3 class="mt-5 font-display text-xl font-bold text-white">{s.titulo}</h3>
+            <p class="mt-2 leading-relaxed text-ink-300">{s.texto}</p>
+            <span class="mt-auto flex items-center gap-1.5 pt-5 text-sm font-semibold text-brand-300">Ver soluções <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="atendimento" class="mt-24 grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <div class="lg:sticky lg:top-28 lg:self-start">
+        <p class="eyebrow">Atendimento</p>
+        <h2 id="atendimento" class="display-2 mt-3">Como funciona o atendimento presencial</h2>
+        <p class="mt-4 leading-relaxed text-ink-300">A gravação acontece no imóvel. O resto do trabalho, do roteiro ao acompanhamento das campanhas, segue pelo WhatsApp, para você não perder tempo com deslocamento.</p>
+      </div>
+      <ol class="relative space-y-4 before:absolute before:bottom-6 before:left-[1.4rem] before:top-6 before:w-px before:bg-gradient-to-b before:from-brand-500/60 before:via-white/10 before:to-transparent">
+        {etapas.map((etapa, index) => (
+          <li class="relative flex gap-5">
+            <span class="relative z-10 grid h-11 w-11 shrink-0 place-items-center rounded-full border border-brand-500/40 bg-ink-900 font-display text-sm font-bold text-brand-300 shadow-glow-sm">{index + 1}</span>
+            <div class="card flex-1 p-5 sm:p-6">
+              <h3 class="font-display text-lg font-bold leading-snug text-white">{etapa.titulo}</h3>
+              <p class="mt-2 leading-relaxed text-ink-300">{etapa.texto}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section aria-labelledby="cidades" class="surface mt-24 p-7 sm:p-10">
+      <div class="grid gap-8 lg:grid-cols-[1fr_1.1fr] lg:items-center">
+        <div>
+          <span class="icon-tile-solid"><MapPin className="h-5 w-5" /></span>
+          <h2 id="cidades" class="display-2 mt-5">Cidades atendidas</h2>
+          <p class="mt-4 leading-relaxed text-ink-200">A Fast Up atende Belo Horizonte e as cidades da região metropolitana, como {listaCidades}. A gravação vai até o imóvel; as campanhas podem anunciar para a cidade do imóvel, para um raio em volta dele ou para as cidades de onde vêm os compradores.</p>
+        </div>
+        <ul class="flex flex-wrap gap-2" aria-label="Cidades da região metropolitana citadas">
+          {AREA.cidades.map((cidade) => <li class="badge badge-muted px-3 py-1.5 normal-case tracking-normal text-[13px]">{cidade}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="para-quem" class="mt-24">
+      <div class="section-head">
+        <p class="eyebrow">Para quem</p>
+        <h2 id="para-quem" class="display-2 mt-3">Uma estratégia para cada tipo de operação</h2>
+        <p class="mt-3 text-ink-300">Veja como o trabalho se adapta a quem você é e ao que você vende.</p>
+      </div>
+      <div class="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        {publicos.map((p) => (
+          <a href={p.href} class="card-link group flex items-center gap-3 p-4 lg:flex-col lg:items-start lg:p-5">
+            <span class="icon-tile"><p.icon className="h-5 w-5" /></span>
+            <span class="font-semibold leading-snug text-white">{p.titulo}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <div class="mt-24">
+      <Portfolio titulo="Vídeos gravados pela Fast Up" texto="Trabalhos reais, entre eles um imóvel no bairro Ouro Preto, em BH, gravado com a corretora em cena." />
+    </div>
+
+    <section aria-labelledby="guias" class="mt-24">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="eyebrow">Blog</p>
+          <h2 id="guias" class="display-2 mt-3 !text-2xl sm:!text-3xl">Guias para quem vende imóveis</h2>
+        </div>
+        <a href="/blog/" class="btn btn-ghost btn-sm">Ver todos os artigos <ArrowRight className="h-4 w-4" /></a>
+      </div>
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {guias.map((p) => <PostCard post={p} />)}
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-4xl">
+      <FaqList items={faq} titulo="Perguntas sobre o atendimento em BH" />
+    </div>
+
+    <CtaBox
+      titulo="Vende imóveis em BH ou na região?"
+      texto="Conte pelo WhatsApp o que você vende e em quais cidades. A Fast Up mostra como vídeo, tráfego pago e site podem trabalhar juntos no seu caso."
+      mensagem={mensagem}
+      link={{ href: '/sobre/', label: 'Conhecer a Fast Up' }}
+      selo="Belo Horizonte e região"
+    />
+  </div>
+</ContentLayout>

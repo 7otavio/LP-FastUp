@@ -2,6 +2,7 @@
 title: "CRM imobiliário: o que é, para que serve e como escolher"
 description: "O que é CRM imobiliário, sinais de que a planilha não dá mais conta, funções essenciais, perguntas para o fornecedor e como implantar sem a equipe abandonar."
 pubDate: 2026-11-16
+updatedDate: 2026-12-01
 category: leads-e-atendimento
 keywords:
   - crm imobiliário
@@ -102,6 +103,18 @@ Uma tarde de treino com os leads da semana vale mais do que uma apresentação d
 ### 5. Acompanhe de perto o primeiro mês
 
 Nas primeiras semanas, o gestor confere todo dia se os contatos novos entraram e se as tarefas estão sendo cumpridas. Leve o CRM para a reunião semanal e use os números dele, não os da memória. Como montar essa rotina está no guia de [gestão de equipe de corretores](/blog/gestao-de-equipe-de-corretores/).
+
+## CRM para corretor autônomo
+
+O CRM para corretor que trabalha sozinho é mais simples do que o de uma imobiliária. Não há distribuição de leads nem permissões de equipe; o que importa é não esquecer ninguém. As funções que fazem diferença para o autônomo:
+
+- cadastro rápido pelo celular, logo depois da conversa;
+- funil com poucas etapas, como contato, visita, proposta e fechamento;
+- lembrete de retorno com data, para cada cliente;
+- registro da origem do contato, para saber se o anúncio, o portal ou a indicação trouxe a venda;
+- integração com o WhatsApp ou, pelo menos, um campo para colar o resumo da conversa.
+
+Se você recebe poucos contatos por semana, uma planilha bem organizada ou as etiquetas do WhatsApp Business podem bastar no começo. O sinal de que chegou a hora de um CRM para corretor é perder retornos por esquecimento ou não conseguir dizer de onde vieram os clientes do último mês. Na escolha, prefira o sistema que você vai abrir todo dia ao que tem mais funções. Os contatos que alimentam o CRM podem vir de um site próprio com botão de WhatsApp, como mostra a solução de [site para corretor de imóveis](/solucoes/site-para-corretor-de-imoveis/).
 
 ## Erros que transformam o CRM em enfeite
 

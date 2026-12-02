@@ -95,6 +95,8 @@ Um roteiro fictício, para você adaptar:
 
 Repare que o vídeo não começa pela fachada nem pelo logo. Começa pelo que faz a pessoa parar de rolar a tela. A fachada entra depois, quando ela já está interessada.
 
+Modelos prontos por tipo de imóvel estão em [roteiro de Reels para imóveis](/blog/roteiro-de-reels-para-imoveis/), e a ajuda da inteligência artificial para escrever roteiros e legendas, em [IA para corretores de imóveis](/blog/ia-para-corretores-de-imoveis/).
+
 ## Como gravar: luz, enquadramento e movimento
 
 **Luz.** Grave de dia, com a luz natural entrando. Evite gravar contra a janela, porque o celular escurece o resto do ambiente. Se o imóvel tem um horário em que o sol bate bonito, aproveite.
@@ -108,6 +110,8 @@ Repare que o vídeo não começa pela fachada nem pelo logo. Começa pelo que fa
 **Detalhes.** Faça tomadas curtas de acabamentos: metais, piso, bancada, vista da janela. São ótimas para cortes rápidos.
 
 **Entorno.** Mostre a fachada, a rua e o que tem por perto, quando for um ponto forte. O comprador também compra a localização.
+
+Os mesmos cuidados de luz e enquadramento valem para as fotos, como mostra o guia de [como fotografar imóvel com celular](/blog/como-fotografar-imovel-com-celular/). Para quem mora longe, o vídeo pode ser completado por um [tour virtual de imóvel](/blog/tour-virtual-de-imovel/).
 
 ## Edição: cortes, legendas e informações na tela
 

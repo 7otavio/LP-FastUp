@@ -14,7 +14,7 @@ import ShareBar from '@/components/site/ShareBar.astro';
 import AutorBox from '@/components/site/AutorBox.astro';
 import { categoria } from '@/config/site';
 import { CATEGORY_ICON } from '@/lib/icons';
-import { ORGANIZATION, absolute, breadcrumbLd, faqLd, formatDate, getPosts, getSolucoes, imagemDeCompartilhamento, postUrl, readingTime, type Post } from '@/lib/content';
+import { ORGANIZATION, absolute, breadcrumbLd, faqLd, formatDate, getPosts, getSolucoes, imagemDeCompartilhamento, postUrl, readingTime, tituloPagina, type Post } from '@/lib/content';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -90,7 +90,7 @@ const jsonLd = [
 ];
 ---
 
-<ContentLayout title={`${data.title} | Fast Up`} description={data.description} ogType="article" ogImage={og} jsonLd={jsonLd} progresso>
+<ContentLayout title={tituloPagina(data.title)} description={data.description} ogType="article" ogImage={og} jsonLd={jsonLd} progresso>
   <article>
     <header class="relative">
       <div class="mx-auto max-w-6xl container-px pt-8 sm:pt-12">
@@ -102,9 +102,9 @@ const jsonLd = [
         <h1 class="display-1 mt-5 max-w-4xl">{data.title}</h1>
         <p class="lead mt-5 max-w-3xl">{data.description}</p>
         <dl class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-ink-300">
-          <div class="flex items-center gap-2"><dt class="sr-only">Publicado em</dt><CalendarDays className="h-4 w-4 text-brand-400" /><dd><time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate)}</time></dd></div>
-          {data.updatedDate && <div class="flex items-center gap-2"><dt class="sr-only">Atualizado em</dt><RefreshCw className="h-4 w-4 text-brand-400" /><dd>atualizado em <time datetime={data.updatedDate.toISOString()}>{formatDate(data.updatedDate)}</time></dd></div>}
-          <div class="flex items-center gap-2"><dt class="sr-only">Tempo de leitura</dt><Clock className="h-4 w-4 text-brand-400" /><dd>{minutos} min de leitura</dd></div>
+          <div><dt class="sr-only">Publicado em</dt><dd class="flex items-center gap-2"><CalendarDays className="h-4 w-4 text-brand-400" /><time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate)}</time></dd></div>
+          {data.updatedDate && <div><dt class="sr-only">Atualizado em</dt><dd class="flex items-center gap-2"><RefreshCw className="h-4 w-4 text-brand-400" />atualizado em <time datetime={data.updatedDate.toISOString()}>{formatDate(data.updatedDate)}</time></dd></div>}
+          <div><dt class="sr-only">Tempo de leitura</dt><dd class="flex items-center gap-2"><Clock className="h-4 w-4 text-brand-400" />{minutos} min de leitura</dd></div>
         </dl>
       </div>
       <figure class="mx-auto mt-10 max-w-6xl px-0 sm:container-px">

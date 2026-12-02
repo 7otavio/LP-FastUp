@@ -120,6 +120,8 @@ Parte da qualificação acontece antes da conversa, no próprio anúncio.
 
 Cada segmento pede filtros diferentes. Em [imóveis econômicos](/solucoes/trafego-pago-para-imoveis-economicos/), financiamento e forma de pagamento costumam ser o centro da conversa. No [alto padrão](/solucoes/trafego-pago-para-imoveis-de-alto-padrao/), o volume é menor e a qualificação depende mais de entender rotina, preferências e discrição.
 
+As perguntas do formulário de anúncio são uma forma de qualificar antes da conversa, como mostra o post sobre [formulário ou WhatsApp em anúncios de imóveis](/blog/formulario-ou-whatsapp-em-anuncios-de-imoveis/). De onde vêm esses contatos está em [como gerar leads imobiliários](/blog/como-gerar-leads-imobiliarios/).
+
 ## Erros comuns na qualificação
 
 - **Julgar pela aparência.** Roupa, carro, jeito de escrever ou foto de perfil não dizem quem tem condição de comprar. Qualifique pelas respostas.

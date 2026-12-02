@@ -23,15 +23,19 @@ export function About() {
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-ink-200">
             A <span className="font-semibold text-white">Fast Up</span> é uma empresa de marketing digital
-            feita exclusivamente para o mercado imobiliário. Unimos produção de vídeo, tráfego pago e
-            estratégia para colocar corretores, imobiliárias e imóveis em evidência e transformar
-            visibilidade em contatos e vendas.
+            feita exclusivamente para o mercado imobiliário, com base em Belo Horizonte. Unimos produção
+            de vídeo, tráfego pago, sites e estratégia para colocar corretores, imobiliárias e imóveis da
+            capital e da região metropolitana em evidência e transformar visibilidade em contatos e vendas.
           </p>
           <p className="mt-4 text-lg leading-relaxed text-ink-200">
             Nosso nome diz como trabalhamos: <span className="font-semibold text-white">Fast</span>,
             que significa rápido, porque o mercado imobiliário não espera; <span className="font-semibold text-brand-400">Up</span>,
             porque o objetivo é sempre levar o seu negócio para cima. Mais que divulgar, a gente
             trabalha lado a lado com cada parceiro para que ele chegue ao topo.
+          </p>
+          <p className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+            <a href="/sobre/" className="text-brand-300 underline decoration-brand-500/40 underline-offset-4 transition-colors hover:text-brand-200">Conheça a Fast Up</a>
+            <a href="/marketing-imobiliario-bh/" className="text-brand-300 underline decoration-brand-500/40 underline-offset-4 transition-colors hover:text-brand-200">Marketing imobiliário em BH</a>
           </p>
         </div>
 

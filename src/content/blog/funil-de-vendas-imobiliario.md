@@ -139,3 +139,6 @@ O funil só funciona se for atualizado. E corretor ocupado tende a deixar a plan
 O funil só gira se entrar contato no topo. Portais, Instagram, indicação e anúncios pagos são as entradas mais comuns, e cada uma traz um tipo de cliente. O guia de [como anunciar imóveis na internet](/blog/como-anunciar-imoveis-na-internet/) compara esses canais.
 
 Um bom vídeo do imóvel também ajuda o funil inteiro: o cliente que assistiu ao tour chega à visita mais decidido. A Fast Up trabalha no topo do funil, com produção de vídeo e campanhas no Meta Ads que levam contatos qualificados para o WhatsApp da sua equipe. E o curso Corretor de Autoridade ajuda cada corretor a fazer a parte dele no digital.
+
+Para transformar a meta de vendas em ações de marketing, veja como montar um [plano de marketing imobiliário](/blog/plano-de-marketing-imobiliario/). E, antes de anunciar, o preço certo define quantas pessoas entram no funil, assunto do guia de [como precificar imóvel para venda](/blog/como-precificar-imovel-para-venda/).
+

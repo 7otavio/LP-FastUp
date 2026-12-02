@@ -50,7 +50,7 @@ export function ProductionVisual({ frame = 90 }: ProductionVisualProps) {
         <path d="M 1 110 V 146 M 1 165 V 221 M 299 157 V 230" stroke="#7C8D83" strokeWidth="3" strokeLinecap="round" />
         <rect x="2" y="2" width="296" height="616" rx="44" fill="#080C0A" stroke="url(#recording-phone-rim)" strokeWidth="3" />
         <g clipPath="url(#recording-phone-screen)">
-          <image href="/assets/architecture.jpg" x="11" y="11" width="278" height="598" preserveAspectRatio="xMidYMid slice" style={{ transformOrigin: '150px 310px', transform: `scale(${1.08 - Math.min(frame, 135) * .0003})` }} />
+          <image href="/assets/architecture.webp" x="11" y="11" width="278" height="598" preserveAspectRatio="xMidYMid slice" style={{ transformOrigin: '150px 310px', transform: `scale(${1.08 - Math.min(frame, 135) * .0003})` }} />
           <rect x="11" y="11" width="278" height="598" fill="url(#recording-phone-screen-shade)" />
           <g fill="white" fontFamily="Inter, sans-serif" fontSize="11" fontWeight="500" letterSpacing="1">
             <circle cx="38" cy="68" r="3.5" fill="#F46E68" opacity={frame % 36 < 24 ? 1 : .6} />

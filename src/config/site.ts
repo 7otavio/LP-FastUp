@@ -7,12 +7,27 @@
 export const SITE = {
   name: 'Fast Up',
   fullName: 'Fast Up — MKT Imobiliário',
+  alternateName: ['Fast Up MKT Imobiliário', 'Fast Up Marketing Imobiliário'],
   url: 'https://sejafastup.com.br',
   description:
-    'Marketing digital focado no mercado imobiliário: produção de vídeo, tráfego pago e o curso Corretor de Autoridade.',
+    'Marketing digital focado no mercado imobiliário: produção de vídeo, tráfego pago, sites e o curso Corretor de Autoridade.',
   ogImage: '/assets/brand-original-3.png',
   instagram: 'https://www.instagram.com/sejafastup/',
 } as const;
+
+/**
+ * Área de atendimento: Belo Horizonte e região metropolitana (a mesma do Perfil da Empresa no Google).
+ * Usada no texto das páginas e no areaServed do schema. Não há uma página por cidade:
+ * a única página regional é /marketing-imobiliario-bh/.
+ */
+export const AREA = {
+  regiao: 'Belo Horizonte e região metropolitana',
+  curta: 'BH e região metropolitana',
+  cidades: ['Belo Horizonte', 'Contagem', 'Betim', 'Nova Lima', 'Sabará', 'Santa Luzia', 'Lagoa Santa', 'Vespasiano', 'Ribeirão das Neves', 'Ibirité', 'Brumadinho', 'Pedro Leopoldo'],
+} as const;
+
+/** Data da última alteração da home e da /proprietarios/ (lastmod no sitemap). */
+export const PAGINAS_FIXAS_ATUALIZADAS = '2026-12-01';
 
 /** Categorias do blog. Cada categoria tem (ou terá) um post pilar. */
 export const CATEGORIES = [
@@ -49,6 +64,11 @@ export const SERVICOS = [
     slug: 'video-imobiliario',
     nome: 'Produção de vídeo imobiliário',
     descricao: 'Roteiro, captação e edição de vídeos de imóveis para anúncios e redes sociais.',
+  },
+  {
+    slug: 'site',
+    nome: 'Site e landing page',
+    descricao: 'Sites e landing pages para corretores, imobiliárias e empreendimentos, feitos para receber o tráfego e gerar contato.',
   },
 ] as const;
 
@@ -88,8 +108,10 @@ export const FOOTER_LINKS = {
   solucoes: [
     { href: '/solucoes/#trafego-pago', label: 'Tráfego pago por tipo de imóvel' },
     { href: '/solucoes/#video-imobiliario', label: 'Vídeo imobiliário por tipo de imóvel' },
+    { href: '/solucoes/#site', label: 'Site e landing page' },
+    { href: '/marketing-imobiliario-bh/', label: 'Marketing imobiliário em BH' },
     { href: '/proprietarios/', label: 'Para proprietários' },
-    { href: '/#curso', label: 'Curso Corretor de Autoridade' },
+    { href: '/sobre/', label: 'Sobre a Fast Up' },
   ],
 };
 

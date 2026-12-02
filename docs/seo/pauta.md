@@ -108,3 +108,52 @@ Observação: "google ads para imóveis" aparece como palavra-chave secundária 
 
 - Posts: roteiro de vídeo para Reels de imóvel (cuidar da sobreposição com o pilar de vídeo); landing page para imóveis; formulário instantâneo ou WhatsApp em anúncios de imóveis; como precificar imóvel para venda; reunião semanal de vendas na imobiliária; portais imobiliários: como escolher.
 - Soluções: só abrir novas se entrar um serviço novo em `SERVICOS` (por exemplo, estratégia ou consultoria comercial) ou um nicho com processo realmente diferente.
+
+## Rodada 2026-12
+
+Rodada pedida junto com o trabalho de SEO a partir do Search Console (situação em 01/12/2026: 47 de 48 páginas indexadas, 209 impressões, 5 cliques e posição média 42,6 nos últimos 3 meses). Feito: **14 posts + 6 soluções**, além de duas páginas fixas novas (`/marketing-imobiliario-bh/` e `/sobre/`).
+
+Decisões desta rodada:
+
+- **Novo serviço em `SERVICOS`: `site` (Site e landing page).** O Otávio confirmou que a Fast Up vende site e landing page. Daí as 4 soluções `site-para-*`.
+- **Exceção à regra "nada de páginas por cidade":** existe uma única página regional, `/marketing-imobiliario-bh/`, porque o Perfil da Empresa no Google é de BH e região metropolitana. As cidades aparecem no texto; não há uma página por cidade, e nenhuma outra página regional deve ser criada.
+- **/proprietarios/ sem corretagem:** a Fast Up não tem CRECI, então a página oferece marketing para quem vende (vídeo e anúncios), sem intermediação e sem comissão.
+- **Nicho das soluções de site:** usa o mesmo texto de `nicho` das soluções de tráfego e vídeo (por exemplo, "lançamentos na planta"), para o mapa de soluções e o bloco "Combine com" juntarem os três serviços do mesmo tipo de operação.
+- **Títulos:** páginas novas com até 60 caracteres; o validador avisa acima disso. Os 36 títulos antigos acima de 60 continuam como aviso e devem ser revistos com os dados do Search Console.
+- **Reforço de páginas perto da primeira página:** `/blog/crm-imobiliario/` ganhou a seção "CRM para corretor autônomo" (consulta "crm corretor", posição 8) e `/blog/conteudo-para-corretor-de-imoveis/` teve a seção de ideias renomeada para "Ideias de conteúdo para corretor de imóveis" (posição 18). As duas com `updatedDate: 2026-12-01`.
+- **Consultas que caíam na página errada:** "tráfego pago para construtora" e "mídia paga para construtoras e incorporadoras" agora têm página própria (`trafego-pago-para-construtoras-e-incorporadoras`); "como gerar leads para o mercado imobiliário", que caía em `/blog/`, ganhou o post `como-gerar-leads-imobiliarios`.
+- **Imagens:** 2 fotos do Pexels por post (capa + corpo) e 1 por solução, com crédito. Os vídeos do portfólio são trabalhos reais da Fast Up (pasta Fast Up/Conteúdos).
+
+### Posts
+
+| Slug | Título | Palavra-chave principal | Intenção | Categoria | Links internos |
+| --- | --- | --- | --- | --- | --- |
+| formulario-ou-whatsapp-em-anuncios-de-imoveis | Formulário ou WhatsApp em anúncios de imóveis: qual usar | formulário instantâneo para imóveis | Informacional: quem monta a campanha e não sabe para onde levar o clique | trafego-pago | trafego-pago-para-imobiliarias, como-responder-lead-imobiliario-no-whatsapp, qualificacao-de-leads-imobiliarios, site-para-lancamento-imobiliario |
+| publico-para-anuncios-de-imoveis | Público para anúncios de imóveis: como definir no Meta Ads | público para anúncios de imóveis | Informacional: quem anuncia e erra a segmentação | trafego-pago | trafego-pago-para-imobiliarias, remarketing-para-imoveis, criativos-para-anuncios-de-imoveis, trafego-pago-para-construtoras-e-incorporadoras |
+| remarketing-para-imoveis | Remarketing para imóveis: anunciar de novo para quem viu | remarketing para imóveis | Informacional: quem tem tráfego e perde quem não chamou | trafego-pago | trafego-pago-para-imobiliarias, criativos-para-anuncios-de-imoveis, como-responder-lead-imobiliario-no-whatsapp, trafego-pago-para-construtoras-e-incorporadoras |
+| criativos-para-anuncios-de-imoveis | Criativos para anúncios de imóveis: o que mostrar e testar | criativos para anúncios de imóveis | Informacional: quem anuncia e não sabe o que mostrar ou testar | trafego-pago | trafego-pago-para-imobiliarias, publico-para-anuncios-de-imoveis, como-fazer-video-de-imovel, como-fotografar-imovel-com-celular, site-para-lancamento-imobiliario |
+| roteiro-de-reels-para-imoveis | Roteiro de Reels para imóveis: modelos por tipo de imóvel | roteiro de reels para imóveis | Informacional: corretor que precisa de roteiro pronto por tipo de imóvel | video-imobiliario | como-fazer-video-de-imovel, video-imobiliario-para-construtoras-e-incorporadoras, conteudo-para-corretor-de-imoveis |
+| como-fotografar-imovel-com-celular | Como fotografar imóvel com celular: guia passo a passo | como fotografar imóvel com celular | Informacional: corretor que fotografa os próprios imóveis | video-imobiliario | como-fazer-video-de-imovel, criativos-para-anuncios-de-imoveis, site-para-corretor-de-imoveis |
+| ia-para-corretores-de-imoveis | IA para corretores de imóveis: usos práticos no dia a dia | ia para corretores de imóveis | Informacional: corretor querendo usar IA no dia a dia | video-imobiliario | como-fazer-video-de-imovel, roteiro-de-reels-para-imoveis, conteudo-para-corretor-de-imoveis, video-imobiliario-para-construtoras-e-incorporadoras |
+| tour-virtual-de-imovel | Tour virtual de imóvel: quando usar e como fazer em 360° | tour virtual de imóvel | Informacional: quem avalia oferecer tour 360° | video-imobiliario | como-fazer-video-de-imovel, video-de-imovel-com-drone, site-para-loteamento |
+| instagram-para-imobiliaria | Instagram para imobiliária: marca, equipe e imóveis | instagram para imobiliária | Informacional: gestor cuidando do perfil da imobiliária (não do corretor) | video-imobiliario | conteudo-para-corretor-de-imoveis, roteiro-de-reels-para-imoveis, site-para-imobiliaria |
+| como-gerar-leads-imobiliarios | Como gerar leads imobiliários: canais e rotina que funcionam | como gerar leads imobiliários | Informacional: corretor ou gestor buscando canais de contato | leads-e-atendimento | como-anunciar-imoveis-na-internet, trafego-pago-para-imobiliarias, portais-imobiliarios, google-meu-negocio-para-imobiliaria, como-captar-imoveis, qualificacao-de-leads-imobiliarios, site-para-imobiliaria |
+| portais-imobiliarios | Portais imobiliários: como escolher e anunciar melhor | portais imobiliários | Informacional e comercial: quem decide onde anunciar | leads-e-atendimento | como-anunciar-imoveis-na-internet, como-fotografar-imovel-com-celular, site-para-imobiliaria, como-gerar-leads-imobiliarios |
+| google-meu-negocio-para-imobiliaria | Google Meu Negócio para imobiliária: perfil que gera contato | google meu negócio para imobiliária | Informacional: imobiliária que quer aparecer no mapa | leads-e-atendimento | como-anunciar-imoveis-na-internet, como-gerar-leads-imobiliarios, site-para-imobiliaria |
+| como-precificar-imovel-para-venda | Como precificar imóvel para venda: método passo a passo | como precificar imóvel | Informacional: corretor definindo preço com o proprietário | gestao-comercial | funil-de-vendas-imobiliario, como-captar-imoveis, trafego-pago-para-captacao-de-imoveis |
+| plano-de-marketing-imobiliario | Plano de marketing imobiliário: como montar o seu em etapas | plano de marketing imobiliário | Informacional: gestor organizando o marketing do período | gestao-comercial | funil-de-vendas-imobiliario, roteiro-de-reels-para-imoveis, quanto-custa-trafego-pago-para-imobiliaria, trafego-pago-para-construtoras-e-incorporadoras |
+
+### Soluções
+
+| Slug | Título | Palavra-chave principal | Intenção | Serviço × público × nicho | Relacionados (blog) |
+| --- | --- | --- | --- | --- | --- |
+| site-para-corretor-de-imoveis | Site para corretor de imóveis: vitrine que gera contato | site para corretor de imóveis | Comercial: corretor autônomo sem site próprio | site × corretores × corretores autônomos | conteudo-para-corretor-de-imoveis, como-anunciar-imoveis-na-internet, como-gerar-leads-imobiliarios |
+| site-para-imobiliaria | Site para imobiliária: carteira organizada e contato rápido | site para imobiliária | Comercial: imobiliária com site desatualizado ou sem site | site × imobiliarias × imobiliárias | portais-imobiliarios, como-captar-imoveis, google-meu-negocio-para-imobiliaria |
+| site-para-lancamento-imobiliario | Landing page para lançamento imobiliário que gera contato | landing page para lançamento imobiliário | Comercial: incorporadora preparando a página do lançamento | site × incorporadoras × lançamentos na planta | funil-de-vendas-imobiliario, formulario-ou-whatsapp-em-anuncios-de-imoveis, criativos-para-anuncios-de-imoveis |
+| site-para-loteamento | Site para loteamento: lotes, mapa e contato no WhatsApp | site para loteamento | Comercial: loteadora sem página que mostre os lotes | site × loteadoras × loteamentos | video-de-imovel-com-drone, qualificacao-de-leads-imobiliarios, tour-virtual-de-imovel |
+| trafego-pago-para-construtoras-e-incorporadoras | Tráfego pago para construtoras e incorporadoras | tráfego pago para construtoras | Comercial: construtora com vários empreendimentos e parceiros | trafego-pago × incorporadoras × construtoras e incorporadoras | trafego-pago-para-imobiliarias, publico-para-anuncios-de-imoveis, remarketing-para-imoveis |
+| video-imobiliario-para-construtoras-e-incorporadoras | Vídeo para construtoras e incorporadoras: marca e entregas | vídeo para construtoras e incorporadoras | Comercial: construtora sem vídeos de marca e de entregas | video-imobiliario × incorporadoras × construtoras e incorporadoras | como-fazer-video-de-imovel, roteiro-de-reels-para-imoveis, instagram-para-imobiliaria |
+
+### Reserva (não usada nesta rodada)
+
+landing page para imóveis; como reativar lead imobiliário frio; reunião semanal de vendas na imobiliária; tráfego pago para multipropriedade (solução).

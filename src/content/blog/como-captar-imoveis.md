@@ -89,6 +89,8 @@ Quase todo proprietário chega com um preço na cabeça, muitas vezes baseado no
 
 Explique também o custo de anunciar acima do mercado: poucos contatos, poucas visitas e um anúncio que envelhece no portal. Se você for emitir uma avaliação formal por escrito, confira as exigências do CRECI para esse tipo de documento.
 
+O passo a passo da análise está no guia de [como precificar imóvel para venda](/blog/como-precificar-imovel-para-venda/). Para atrair proprietários pela internet, a imobiliária pode ter uma página de captação no próprio site, como mostra a solução de [site para imobiliária](/solucoes/site-para-imobiliaria/).
+
 ## O plano de marketing que conquista a captação
 
 O proprietário quer saber o que você vai fazer de diferente para vender o imóvel dele. Um plano concreto, apresentado já na primeira reunião, convence mais do que qualquer promessa.

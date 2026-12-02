@@ -55,12 +55,15 @@ Para publicação manual, execute `npm run check` e envie a pasta `dist/` pelo N
 - `scripts/validar-site.mjs`: validação de SEO e conteúdo rodada no `npm run check`.
 - `docs/seo/pauta.md`: histórico das rodadas de conteúdo.
 - `docs/redesign/checklist-48-paginas.md`: reformulação visual de dezembro de 2026, página por página.
-- `public/`: logos, imagens, favicon, `robots.txt`, `_redirects` e `404.html`.
+- `public/`: logos, imagens, favicon, fontes (`fonts/`, Sora e Inter hospedadas no site), vídeos do portfólio (`videos/portfolio/`), `robots.txt`, `_redirects` e `404.html`.
+- `src/data/`: textos da /proprietarios/ e lista do portfólio (vídeos reais da Fast Up).
 
 ## Páginas
 
 - `/`: serviços, quem somos, curso, conteúdo e soluções, e contato. A landing é renderizada no build (HTML completo) e hidratada no navegador (`client:load`).
-- `/proprietarios/`: corretagem com marketing para proprietários (`/proprietarios.html` redireciona para cá).
+- `/proprietarios/`: marketing para quem vai vender o imóvel, sem intermediação (a Fast Up não tem CRECI). `/proprietarios.html` redireciona para cá.
+- `/marketing-imobiliario-bh/`: a única página regional (BH e região metropolitana).
+- `/sobre/`: quem é a Fast Up, área de atendimento e contato.
 - `/blog/` e `/blog/<slug>/`: posts.
 - `/solucoes/` e `/solucoes/<slug>/`: serviço aplicado a um nicho.
 
@@ -99,4 +102,6 @@ A capa aparece no topo do post, nos cards e como imagem de compartilhamento (og:
 
 Páginas de solução seguem o schema `solucoes` (veja `src/content/solucoes/trafego-pago-para-loteamentos.md` como exemplo): slug `<servico>-para-<nicho>`, `capa` obrigatória (foto em `src/content/solucoes/imagens/`), corpo de 300 a 500 palavras com 2 ou 3 subtítulos `##` e 2 ou 3 posts em `relacionados`.
 
-Regras de conteúdo: nada de estatísticas, preços, cases ou resultados inventados (números só em exemplos marcados como hipotéticos), nada de páginas por cidade ou bairro e nada de travessão longo no texto.
+Regras de conteúdo: nada de estatísticas, preços, cases ou resultados inventados (números só em exemplos marcados como hipotéticos), nada de páginas por cidade ou bairro (a única exceção é `/marketing-imobiliario-bh/`, registrada em `docs/seo/pauta.md`; as cidades da região aparecem no texto dela) e nada de travessão longo no texto.
+
+Serviços em `SERVICOS`: tráfego pago, produção de vídeo imobiliário e site e landing page (desde a rodada 2026-12). Títulos novos com até 60 caracteres: o validador avisa acima disso e o `<title>` só ganha " | Fast Up" quando o total cabe em 60.

@@ -44,6 +44,8 @@ Cada canal atrai um tipo de comprador. A tabela resume:
 
 Você não precisa estar em todos ao mesmo tempo. Comece pelos canais onde os seus compradores já estão e faça bem feito antes de abrir o próximo.
 
+Três canais têm guias próprios: [portais imobiliários](/blog/portais-imobiliarios/), [Google Meu Negócio para imobiliária](/blog/google-meu-negocio-para-imobiliaria/) e o [Instagram para imobiliária](/blog/instagram-para-imobiliaria/). Para juntar tudo numa rotina, veja [como gerar leads imobiliários](/blog/como-gerar-leads-imobiliarios/). O site que recebe esses canais está na solução de [site para imobiliária](/solucoes/site-para-imobiliaria/).
+
 ## Como escrever um anúncio de imóvel que gera contato
 
 O texto do anúncio tem uma função simples: fazer o comprador certo chamar e o curioso seguir em frente. Uma estrutura que funciona:

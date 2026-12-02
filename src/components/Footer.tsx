@@ -1,6 +1,6 @@
 import { EMAIL, WHATSAPP_DISPLAY, whatsappLink } from '@/contact';
-import { FOOTER_LINKS, NAV, NAV_INICIO, SITE } from '@/config/site';
-import { ArrowUpRight, Instagram, MessageCircle, Mail } from 'lucide-react';
+import { AREA, FOOTER_LINKS, NAV, NAV_INICIO, SITE } from '@/config/site';
+import { ArrowUpRight, Instagram, MapPin, MessageCircle, Mail } from 'lucide-react';
 import { Logo } from './Logo';
 
 const COLUNAS = [
@@ -20,9 +20,10 @@ export function Footer() {
           <div className="max-w-sm">
             <a href="/" aria-label="Fast Up — início" className="inline-block rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400/60"><Logo className="w-[176px]" /></a>
             <p className="mt-5 text-sm leading-relaxed text-ink-300">
-              Marketing digital focado no mercado imobiliário. Produção de vídeo, tráfego pago e
+              Marketing digital focado no mercado imobiliário. Produção de vídeo, tráfego pago, sites e
               estratégia para corretores, imobiliárias e proprietários.
             </p>
+            <p className="mt-3 flex items-center gap-2 text-sm text-ink-300"><MapPin className="h-4 w-4 shrink-0 text-brand-400" />{AREA.regiao}</p>
             <p className="mt-4 font-display text-sm font-semibold text-white">Você no topo do mercado imobiliário.</p>
             <div className="mt-6 flex flex-col gap-2.5 text-sm text-ink-200">
               <a href={whatsappLink()} target="_blank" rel="noreferrer noopener" className="inline-flex w-fit items-center gap-2.5 rounded-md transition-colors hover:text-brand-300">

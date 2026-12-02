@@ -75,3 +75,6 @@ Enquanto isso, a unidade parada segue gerando condomínio e manutenção. A medi
 ## Corretores parceiros com o mesmo material
 
 Muitas construtoras vendem o estoque também por imobiliárias parceiras. Se cada corretor apresenta a unidade de um jeito, o comprador recebe informações desencontradas. Por isso o vídeo, a ficha e o texto de cada unidade vão também para os parceiros, e os contatos dos anúncios chegam com a origem registrada. O guia de [funil de vendas imobiliário](/blog/funil-de-vendas-imobiliario/) mostra como acompanhar cada contato até a proposta.
+
+O estoque é uma das frentes da operação de marketing da construtora, junto com lançamentos e marca, como mostra a solução de [tráfego pago para construtoras e incorporadoras](/solucoes/trafego-pago-para-construtoras-e-incorporadoras/).
+

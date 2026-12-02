@@ -77,3 +77,6 @@ A mensagem também muda conforme o público. Quem compra para morar quer saber d
 ## Lançamento é operação de equipe
 
 Nenhuma campanha salva um plantão despreparado. Antes de ativar os anúncios, vale combinar quem responde os contatos, em quanto tempo, como a lista de interesse será avisada e como cada contato será registrado. O guia de [funil de vendas imobiliário](/blog/funil-de-vendas-imobiliario/) mostra como incluir etapas como lista de interesse e visita ao decorado, e o de [tráfego pago para imobiliárias](/blog/trafego-pago-para-imobiliarias/) explica como calcular o custo de cada visita.
+
+Quando a construtora tem vários empreendimentos ao mesmo tempo, o lançamento entra numa operação maior, descrita em [tráfego pago para construtoras e incorporadoras](/solucoes/trafego-pago-para-construtoras-e-incorporadoras/). A página que recebe o tráfego de cada fase está em [landing page para lançamento imobiliário](/solucoes/site-para-lancamento-imobiliario/).
+

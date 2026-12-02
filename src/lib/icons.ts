@@ -1,4 +1,4 @@
-import { BarChart3, Building2, Clapperboard, HardHat, Map, Megaphone, MessagesSquare, UserRound, type LucideIcon } from 'lucide-react';
+import { BarChart3, Building2, Clapperboard, HardHat, Map, Megaphone, MessagesSquare, MonitorSmartphone, UserRound, type LucideIcon } from 'lucide-react';
 
 /** Ícone de cada categoria do blog. */
 export const CATEGORY_ICON: Record<string, LucideIcon> = {
@@ -12,6 +12,7 @@ export const CATEGORY_ICON: Record<string, LucideIcon> = {
 export const SERVICO_ICON: Record<string, LucideIcon> = {
   'trafego-pago': Megaphone,
   'video-imobiliario': Clapperboard,
+  site: MonitorSmartphone,
 };
 
 /** Ícone de cada público atendido. */

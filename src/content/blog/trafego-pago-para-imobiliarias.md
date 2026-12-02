@@ -95,6 +95,8 @@ Inclua também o número do CRECI da imobiliária. As normas do sistema COFECI/C
 
 Um erro comum é mudar público, texto e verba todo dia. A plataforma precisa de alguns dias para entender quem responde ao anúncio. Defina um período de teste, acompanhe os números e só então ajuste.
 
+Cada decisão dessa montagem tem um guia próprio no blog: [público para anúncios de imóveis](/blog/publico-para-anuncios-de-imoveis/), [criativos para anúncios de imóveis](/blog/criativos-para-anuncios-de-imoveis/) e a escolha entre [formulário ou WhatsApp](/blog/formulario-ou-whatsapp-em-anuncios-de-imoveis/). Para quem já interagiu e não chamou, veja [remarketing para imóveis](/blog/remarketing-para-imoveis/).
+
 ## Quanto investir em tráfego pago no começo
 
 Não existe um valor certo para todas as imobiliárias. O custo de cada contato muda com a região, o tipo de imóvel, a época do ano e a qualidade do criativo. O caminho mais seguro é fazer a conta de trás para frente.

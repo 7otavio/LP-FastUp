@@ -87,15 +87,18 @@ export function Course() {
           <div className="relative flex items-center justify-center overflow-hidden motion-card rounded-3xl border border-white/10 bg-gradient-to-br from-ink-800 to-ink-900 p-5 sm:p-7">
             <div className="absolute inset-0 grid-bg opacity-40" />
             <div className="pointer-events-none absolute -bottom-20 -right-20 h-56 w-56 rounded-full bg-brand-500/20 blur-3xl" />
-            <video
-              className="relative aspect-[9/16] w-full max-w-[300px] rounded-2xl border border-white/10 bg-ink-900 object-cover shadow-card"
-              src="/videos/curso-corretor-de-autoridade.mp4"
-              poster="/videos/curso-poster.jpg"
-              controls
-              playsInline
-              preload="metadata"
-              aria-label="Vídeo de apresentação do curso Corretor de Autoridade"
-            />
+            {/* data-poster: a capa só é aplicada quando o vídeo chega perto da tela (script no BaseLayout). */}
+            <div className="relative aspect-[9/16] w-full max-w-[300px] overflow-hidden rounded-2xl border border-white/10 bg-ink-900 shadow-card">
+              <video
+                className="relative h-full w-full object-cover"
+                src="/videos/curso-corretor-de-autoridade.mp4"
+                data-poster="/videos/curso-poster.jpg"
+                controls
+                playsInline
+                preload="none"
+                aria-label="Vídeo de apresentação do curso Corretor de Autoridade"
+              />
+            </div>
           </div>
         </div>
 

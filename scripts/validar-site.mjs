@@ -5,7 +5,7 @@
  *
  * Conteúdo (src/content):
  *  - tamanho do corpo (posts: 1.100 a 1.800 palavras; soluções: 300 a 500)
- *  - description com 120 a 160 caracteres
+ *  - description com 120 a 160 caracteres; aviso para título acima de 60
  *  - links internos mínimos (posts: 3, incluindo /blog/ e /solucoes/; soluções: 1 para /blog/)
  *  - links internos em Markdown terminando com "/"
  *  - subtítulos ## (soluções: 2 ou 3)
@@ -15,7 +15,7 @@
  *  - travessão longo (—) no texto
  *
  * Site gerado (dist):
- *  - um único <h1> por página (exceto páginas renderizadas só no navegador)
+ *  - um único <h1> por página e nenhuma página renderizada só no navegador (client:only)
  *  - <title>, meta description e canonical presentes e únicos
  *  - todos os links internos apontam para páginas que existem
  */
@@ -37,6 +37,7 @@ const LIMITES = {
   blog: { min: 1100, max: 1800, links: 3 },
   solucoes: { min: 300, max: 500, h2Min: 2, h2Max: 3 },
   description: { min: 120, max: 160 },
+  titulo: { max: 60 },
 };
 
 function walk(dir, ext) {
@@ -98,6 +99,8 @@ for (const p of paginas) {
   if (desc.length < LIMITES.description.min || desc.length > LIMITES.description.max) {
     erro(onde, `description com ${desc.length} caracteres (esperado ${LIMITES.description.min} a ${LIMITES.description.max})`);
   }
+  const titulo = String(p.data.title ?? '');
+  if (titulo.length > LIMITES.titulo.max) aviso(onde, `título com ${titulo.length} caracteres (o Google costuma cortar acima de ${LIMITES.titulo.max})`);
   if (/^#\s/m.test(p.body)) erro(onde, 'o corpo não pode ter título # (H1). Use ## para subtítulos.');
 
   const textoTodo = JSON.stringify(p.data) + p.body;
@@ -189,10 +192,10 @@ if (!existsSync(DIST)) {
   for (const arquivo of htmls) {
     const html = readFileSync(arquivo, 'utf8');
     const url = '/' + relative(DIST, arquivo).replaceAll('\\', '/').replace(/index\.html$/, '');
-    const soNoNavegador = html.includes('client="only"');
+    if (html.includes('client="only"')) erro(url, 'conteúdo renderizado só no navegador (client:only): o Google recebe o HTML vazio');
 
     const h1 = (html.match(/<h1[\s>]/g) ?? []).length;
-    if (!soNoNavegador && h1 !== 1) erro(url, `tem ${h1} <h1> (esperado 1)`);
+    if (h1 !== 1) erro(url, `tem ${h1} <h1> (esperado 1)`);
 
     const titulo = html.match(/<title>([^<]*)<\/title>/)?.[1]?.trim();
     if (!titulo) erro(url, 'sem <title>');

@@ -2,9 +2,11 @@
 title: "Conteúdo para corretor de imóveis: o que postar para ganhar autoridade"
 description: "Conteúdo para corretor de imóveis: os seis pilares, ideias de posts, um calendário semanal viável, formatos e os erros que fazem o perfil parecer catálogo."
 pubDate: 2026-11-16
+updatedDate: 2026-12-01
 category: video-imobiliario
 keywords:
   - conteúdo para corretor de imóveis
+  - ideias de conteúdo para corretor de imóveis
   - o que postar no instagram corretor de imóveis
   - ideias de posts para corretor de imóveis
   - marketing pessoal para corretor de imóveis
@@ -61,9 +63,9 @@ Entrega de chaves, depoimento de quem comprou ou vendeu com você, uma mensagem 
 
 Como você prepara e divulga um imóvel, o que costuma atrasar uma venda, por que fotos e vídeo bem feitos importam, o que é a autorização de venda. É o pilar que traz captação. As estratégias para conseguir imóveis estão no guia de [como captar imóveis](/blog/como-captar-imoveis/).
 
-## Ideias de posts por pilar
+## Ideias de conteúdo para corretor de imóveis
 
-Uma lista para não travar na hora de criar:
+Uma lista de ideias de conteúdo para corretor de imóveis, separada por pilar, para não travar na hora de criar:
 
 **Imóveis**
 
@@ -103,6 +105,8 @@ Uma lista para não travar na hora de criar:
 - Como eu divulgo um imóvel, do preparo ao anúncio
 - Erros que atrasam a venda
 - Como comparar o preço com imóveis parecidos da região
+
+Para transformar essas ideias em vídeo, use os modelos de [roteiro de Reels para imóveis](/blog/roteiro-de-reels-para-imoveis/). Para gerar mais ideias a partir das dúvidas dos seus clientes, a [IA para corretores de imóveis](/blog/ia-para-corretores-de-imoveis/) ajuda a montar a lista do mês. Se você trabalha numa imobiliária, o perfil da empresa segue outra lógica, explicada em [Instagram para imobiliária](/blog/instagram-para-imobiliaria/).
 
 ## Calendário semanal viável
 

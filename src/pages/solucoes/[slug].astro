@@ -8,10 +8,11 @@ import FaqList from '@/components/site/FaqList.astro';
 import CtaBox from '@/components/site/CtaBox.astro';
 import PostCard from '@/components/site/PostCard.astro';
 import SolucaoCard from '@/components/site/SolucaoCard.astro';
+import { Portfolio } from '@/components/Portfolio';
 import { publico, servico } from '@/config/site';
 import { PUBLICO_ICON, SERVICO_ICON } from '@/lib/icons';
 import { whatsappLink } from '@/contact';
-import { ORGANIZATION, absolute, capitalizar, breadcrumbLd, faqLd, getSolucoes, imagemDeCompartilhamento, solucaoUrl, type Solucao } from '@/lib/content';
+import { ORGANIZATION, absolute, capitalizar, chaveNicho, breadcrumbLd, faqLd, getSolucoes, imagemDeCompartilhamento, solucaoUrl, tituloPagina, type Solucao } from '@/lib/content';
 
 export async function getStaticPaths() {
   const solucoes = await getSolucoes();
@@ -30,11 +31,10 @@ const relacionados = await getEntries(data.relacionados);
 const todas = await getSolucoes();
 const outras = todas.filter((s) => s.id !== solucao.id && s.data.servico === data.servico).slice(0, 3);
 
-// Mesma operação com o outro serviço (ex.: tráfego pago para loteamentos <-> vídeo imobiliário para loteamentos).
-const nichoSlug = solucao.id.replace(/^[a-z-]+?-para-/, '');
-const complementar = todas.find((s) => s.data.servico !== data.servico && s.id.endsWith(`-para-${nichoSlug}`));
-const servComplementar = complementar ? servico(complementar.data.servico) : undefined;
-const CompIcon = complementar ? SERVICO_ICON[complementar.data.servico] : undefined;
+// Mesma operação com os outros serviços (ex.: tráfego pago, vídeo e site para loteamentos).
+const complementares = todas
+  .filter((s) => s.data.servico !== data.servico && chaveNicho(s.data.nicho) === chaveNicho(data.nicho))
+  .map((s) => ({ solucao: s, serv: servico(s.data.servico)!, Icon: SERVICO_ICON[s.data.servico] }));
 
 const mensagem = `Olá! Vi a página "${data.title}" no site da Fast Up e quero conversar.`;
 const og = await imagemDeCompartilhamento(data.capa);
@@ -61,7 +61,7 @@ const jsonLd = [
 ];
 ---
 
-<ContentLayout title={`${data.title} | Fast Up`} description={data.description} ogImage={og} jsonLd={jsonLd}>
+<ContentLayout title={tituloPagina(data.title)} description={data.description} ogImage={og} jsonLd={jsonLd}>
   <article>
     <header class="mx-auto max-w-7xl container-px pt-8 sm:pt-12">
       <Breadcrumb items={[{ label: 'Início', href: '/' }, { label: 'Soluções', href: '/solucoes/' }, { label: data.title }]} />
@@ -94,11 +94,11 @@ const jsonLd = [
         </figure>
       </div>
 
-      <dl class="surface mt-12 grid divide-y divide-white/[0.06] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-        <div class="flex items-center gap-4 p-5"><span class="icon-tile">{ServIcon && <ServIcon className="h-5 w-5" />}</span><div><dt class="text-xs text-ink-400">Serviço</dt><dd class="font-semibold text-white">{serv.nome}</dd></div></div>
-        <div class="flex items-center gap-4 p-5"><span class="icon-tile">{PubIcon && <PubIcon className="h-5 w-5" />}</span><div><dt class="text-xs text-ink-400">Para quem</dt><dd class="font-semibold text-white">{pub.nome}</dd></div></div>
-        <div class="flex items-center gap-4 p-5"><span class="icon-tile"><Target className="h-5 w-5" /></span><div><dt class="text-xs text-ink-400">Tipo de operação</dt><dd class="font-semibold text-white">{capitalizar(data.nicho)}</dd></div></div>
-      </dl>
+      <ul class="surface mt-12 grid divide-y divide-white/[0.06] sm:grid-cols-3 sm:divide-x sm:divide-y-0" aria-label="Resumo da solução">
+        <li class="flex items-center gap-4 p-5"><span class="icon-tile">{ServIcon && <ServIcon className="h-5 w-5" />}</span><span><span class="block text-xs text-ink-400">Serviço</span><span class="font-semibold text-white">{serv.nome}</span></span></li>
+        <li class="flex items-center gap-4 p-5"><span class="icon-tile">{PubIcon && <PubIcon className="h-5 w-5" />}</span><span><span class="block text-xs text-ink-400">Para quem</span><span class="font-semibold text-white">{pub.nome}</span></span></li>
+        <li class="flex items-center gap-4 p-5"><span class="icon-tile"><Target className="h-5 w-5" /></span><span><span class="block text-xs text-ink-400">Tipo de operação</span><span class="font-semibold text-white">{capitalizar(data.nicho)}</span></span></li>
+      </ul>
     </header>
 
     <div class="mx-auto max-w-7xl container-px pb-24">
@@ -163,15 +163,25 @@ const jsonLd = [
         </div>
       </section>
 
-      {complementar && servComplementar && (
-        <a href={solucaoUrl(complementar.id)} class="card-link group mt-8 flex flex-col gap-5 p-6 sm:flex-row sm:items-center sm:p-7">
-          <span class="icon-tile">{CompIcon && <CompIcon className="h-5 w-5" />}</span>
-          <div class="min-w-0 flex-1">
-            <p class="text-xs font-semibold uppercase tracking-[0.16em] text-brand-300">Combine com {servComplementar.nome.toLowerCase()}</p>
-            <p class="mt-1.5 font-display text-lg font-bold leading-snug text-white">{complementar.data.title}</p>
-          </div>
-          <span class="card-arrow"><ArrowRight className="h-4 w-4" /></span>
-        </a>
+      {complementares.length > 0 && (
+        <div class:list={['mt-8 grid gap-4', complementares.length > 1 && 'lg:grid-cols-2']}>
+          {complementares.map(({ solucao: c, serv: cs, Icon }) => (
+            <a href={solucaoUrl(c.id)} class="card-link group flex flex-col gap-5 p-6 sm:flex-row sm:items-center sm:p-7">
+              <span class="icon-tile">{Icon && <Icon className="h-5 w-5" />}</span>
+              <div class="min-w-0 flex-1">
+                <p class="text-xs font-semibold uppercase tracking-[0.16em] text-brand-300">Combine com {cs.nome.toLowerCase()}</p>
+                <p class="mt-1.5 font-display text-lg font-bold leading-snug text-white">{c.data.title}</p>
+              </div>
+              <span class="card-arrow"><ArrowRight className="h-4 w-4" /></span>
+            </a>
+          ))}
+        </div>
+      )}
+
+      {data.servico === 'video-imobiliario' && (
+        <div class="mt-24">
+          <Portfolio titulo="Veja vídeos que a Fast Up já produziu" />
+        </div>
       )}
 
       <div class="mx-auto max-w-4xl">

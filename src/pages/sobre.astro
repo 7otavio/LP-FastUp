@@ -1,0 +1,104 @@
+---
+import { Image } from 'astro:assets';
+import { ArrowRight, Clapperboard, GraduationCap, Instagram, Mail, MapPin, Megaphone, MessageCircle, MonitorSmartphone, Target } from 'lucide-react';
+import ContentLayout from '@/layouts/ContentLayout.astro';
+import Breadcrumb from '@/components/site/Breadcrumb.astro';
+import CtaBox from '@/components/site/CtaBox.astro';
+import { Portfolio } from '@/components/Portfolio';
+import { AREA, SITE } from '@/config/site';
+import { EMAIL, WHATSAPP_DISPLAY, whatsappLink } from '@/contact';
+import { ORGANIZATION, absolute, breadcrumbLd } from '@/lib/content';
+import bastidores from '@/assets/paginas/sobre-bastidores.jpg';
+
+const servicos = [
+  { icon: Clapperboard, titulo: 'Produção de vídeo', texto: 'Roteiro, gravação e edição de vídeos de imóveis para anúncios e redes sociais.', href: '/solucoes/#video-imobiliario' },
+  { icon: Megaphone, titulo: 'Tráfego pago', texto: 'Campanhas no Meta Ads com os contatos chegando direto no WhatsApp.', href: '/solucoes/#trafego-pago' },
+  { icon: MonitorSmartphone, titulo: 'Site e landing page', texto: 'Páginas feitas para receber o tráfego e transformar visita em contato.', href: '/solucoes/#site' },
+  { icon: GraduationCap, titulo: 'Curso Corretor de Autoridade', texto: 'Para o corretor aprender a gravar, editar, usar IA e anunciar sozinho.', href: '/#curso' },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: 'Sobre a Fast Up',
+    url: absolute('/sobre/'),
+    inLanguage: 'pt-BR',
+    mainEntity: ORGANIZATION,
+  },
+  breadcrumbLd([{ name: 'Início', path: '/' }, { name: 'Sobre', path: '/sobre/' }]),
+];
+---
+
+<ContentLayout
+  title="Sobre a Fast Up: marketing imobiliário em BH"
+  description="Quem é a Fast Up: marketing digital só para o mercado imobiliário, com vídeo, tráfego pago e sites. Atendimento em Belo Horizonte e região metropolitana."
+  jsonLd={jsonLd}
+>
+  <div class="mx-auto max-w-7xl container-px pb-24 pt-8 sm:pt-12">
+    <Breadcrumb items={[{ label: 'Início', href: '/' }, { label: 'Sobre' }]} />
+
+    <section class="mt-8 grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
+      <div>
+        <p class="eyebrow">Sobre a Fast Up</p>
+        <h1 class="display-1 mt-4">Marketing feito só para o mercado imobiliário</h1>
+        <p class="lead mt-5">A Fast Up é uma empresa de marketing digital de Belo Horizonte que trabalha apenas com quem vende imóveis. Unimos produção de vídeo, tráfego pago, sites e estratégia para colocar corretores, imobiliárias, construtoras e imóveis em evidência e transformar visibilidade em contatos e vendas.</p>
+        <p class="mt-5 leading-relaxed text-ink-200">O nome diz como trabalhamos: <strong class="text-white">Fast</strong>, porque o mercado imobiliário não espera, e <strong class="text-brand-300">Up</strong>, porque o objetivo é sempre levar o negócio de cada parceiro para cima.</p>
+      </div>
+      <figure>
+        <div class="media mx-auto aspect-[9/14] max-w-sm rounded-[2rem] border border-white/10 shadow-panel">
+          <Image src={bastidores} alt="Celular num estabilizador gravando uma corretora dentro de um prédio residencial, durante uma gravação da Fast Up" widths={[360, 576]} sizes="(min-width: 1024px) 384px, 80vw" loading="eager" />
+        </div>
+        <figcaption class="photo-credit mx-auto mt-3 max-w-sm text-center">Bastidores de uma gravação da Fast Up em outubro de 2026.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="missao" class="mt-24 grid gap-5 lg:grid-cols-2">
+      <div class="surface p-7">
+        <span class="icon-tile"><Target className="h-5 w-5" /></span>
+        <h2 id="missao" class="mt-5 font-display text-xl font-bold text-white">Missão</h2>
+        <p class="mt-3 leading-relaxed text-ink-200">Colocar corretores, imobiliárias e proprietários no topo do mercado imobiliário, com um marketing que gera contatos reais e ajuda a vender imóveis.</p>
+      </div>
+      <div class="surface p-7">
+        <span class="icon-tile"><MapPin className="h-5 w-5" /></span>
+        <h2 class="mt-5 font-display text-xl font-bold text-white">Área de atendimento</h2>
+        <p class="mt-3 leading-relaxed text-ink-200">{AREA.regiao}, incluindo {AREA.cidades.filter((c) => c !== 'Belo Horizonte').join(', ')}. As gravações são presenciais; o atendimento e o acompanhamento das campanhas são pelo WhatsApp. Veja como funciona em <a href="/marketing-imobiliario-bh/" class="font-medium text-brand-300 underline decoration-brand-500/40 underline-offset-4 hover:text-brand-200">marketing imobiliário em BH</a>.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="o-que-fazemos" class="mt-24">
+      <p class="eyebrow">O que fazemos</p>
+      <h2 id="o-que-fazemos" class="display-2 mt-3">Uma equipe só para vídeo, anúncios e site</h2>
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {servicos.map((s) => (
+          <a href={s.href} class="card-link group flex flex-col p-6">
+            <span class="icon-tile"><s.icon className="h-5 w-5" /></span>
+            <h3 class="mt-5 font-display text-lg font-bold text-white">{s.titulo}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-300">{s.texto}</p>
+            <span class="mt-auto flex items-center gap-1.5 pt-5 text-sm font-semibold text-brand-300">Saiba mais <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <div class="mt-24">
+      <Portfolio />
+    </div>
+
+    <section aria-labelledby="contato" class="surface mt-24 p-7 sm:p-10">
+      <h2 id="contato" class="display-2">Contato</h2>
+      <ul class="mt-6 grid gap-3 sm:grid-cols-3">
+        <li><a href={whatsappLink()} target="_blank" rel="noreferrer noopener" class="card-link flex items-center gap-3 p-4"><span class="icon-tile"><MessageCircle className="h-5 w-5" /></span><span><span class="block text-xs text-ink-400">WhatsApp</span><span class="font-semibold text-white">{WHATSAPP_DISPLAY}</span></span></a></li>
+        <li><a href={`mailto:${EMAIL}`} class="card-link flex items-center gap-3 p-4"><span class="icon-tile"><Mail className="h-5 w-5" /></span><span class="min-w-0"><span class="block text-xs text-ink-400">E-mail</span><span class="block truncate font-semibold text-white">{EMAIL}</span></span></a></li>
+        <li><a href={SITE.instagram} target="_blank" rel="noreferrer noopener" class="card-link flex items-center gap-3 p-4"><span class="icon-tile"><Instagram className="h-5 w-5" /></span><span><span class="block text-xs text-ink-400">Instagram</span><span class="font-semibold text-white">@sejafastup</span></span></a></li>
+      </ul>
+    </section>
+
+    <CtaBox
+      titulo="Vamos conversar sobre o seu negócio?"
+      texto="Conte para a Fast Up o que você vende e para quem. A resposta é pelo WhatsApp."
+      mensagem="Olá! Li a página Sobre no site da Fast Up e quero conversar."
+      link={{ href: '/solucoes/', label: 'Ver soluções' }}
+    />
+  </div>
+</ContentLayout>

@@ -74,6 +74,8 @@ O que gera confiança é a regularidade. Um dia fixo de gravação, por exemplo 
 
 Quando a incorporadora tem câmera de time-lapse ou imagens aéreas feitas por piloto habilitado, elas entram na edição e mostram o tamanho da obra. O guia de [vídeo de imóvel com drone](/blog/video-de-imovel-com-drone/) explica o que pedir nessas imagens.
 
+Quando a obra é entregue, a entrega das chaves e o depoimento dos moradores viram material de marca, assunto da solução de [vídeo para construtoras e incorporadoras](/solucoes/video-imobiliario-para-construtoras-e-incorporadoras/).
+
 ## Segurança no canteiro e informação aprovada
 
 Canteiro de obra não é estúdio. A equipe grava com equipamento de proteção, só nos locais liberados e acompanhada por alguém indicado pela engenharia. O horário é combinado para não atrapalhar o trabalho.

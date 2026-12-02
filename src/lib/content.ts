@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { getImage } from 'astro:assets';
-import { SITE } from '@/config/site';
+import { AREA, SITE } from '@/config/site';
 import { EMAIL, WHATSAPP_E164 } from '@/contact';
 
 export type Post = CollectionEntry<'blog'>;
@@ -18,6 +18,12 @@ export async function getSolucoes() {
 
 /** Primeira letra maiúscula (nichos vêm em minúsculas: "imóveis na praia"). */
 export const capitalizar = (texto: string) => texto.charAt(0).toUpperCase() + texto.slice(1);
+
+/** <title> da página: acrescenta " | Fast Up" só quando o total cabe em 60 caracteres. */
+export const tituloPagina = (titulo: string) => (titulo.length + ' | Fast Up'.length <= 60 ? `${titulo} | Fast Up` : titulo);
+
+/** Chave do nicho para agrupar soluções de serviços diferentes (ignora maiúsculas e acentos). */
+export const chaveNicho = (nicho: string) => nicho.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
 
 export const postUrl = (id: string) => `/blog/${id}/`;
 export const solucaoUrl = (id: string) => `/solucoes/${id}/`;
@@ -40,18 +46,29 @@ export function readingTime(markdown = '') {
   return Math.max(1, Math.round(wordCount(markdown) / 200));
 }
 
+/** Área de atendimento no formato do schema.org: BH, a região metropolitana e as cidades citadas no site. */
+export const AREA_SERVED = [
+  { '@type': 'AdministrativeArea', name: 'Região Metropolitana de Belo Horizonte' },
+  ...AREA.cidades.map((cidade) => ({ '@type': 'City', name: `${cidade}, MG` })),
+];
+
 export const ORGANIZATION = {
   '@type': 'Organization',
+  '@id': `${SITE.url}/#organization`,
   name: SITE.fullName,
+  alternateName: [...SITE.alternateName],
   url: SITE.url,
   logo: absolute('/assets/logo-light.webp'),
   email: EMAIL,
+  telephone: WHATSAPP_E164,
   sameAs: [SITE.instagram],
+  areaServed: AREA_SERVED,
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'customer service',
     telephone: WHATSAPP_E164,
     email: EMAIL,
+    areaServed: 'BR',
     availableLanguage: 'Portuguese',
   },
 };

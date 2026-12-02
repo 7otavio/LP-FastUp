@@ -79,3 +79,6 @@ Esses vídeos rendem ainda mais quando viram anúncio. Veja como a mídia se org
 ## Vídeo também é material para os parceiros
 
 Em muitos lançamentos, boa parte das vendas vem de imobiliárias e corretores parceiros. Quando cada um grava do seu jeito, o comprador recebe informações diferentes sobre o mesmo empreendimento. Um kit de vídeos padronizado resolve isso: todos divulgam o mesmo conteúdo, com as mesmas informações e a mesma qualidade. Para a incorporadora, é controle sobre a imagem do produto. Para o parceiro, é material pronto para anunciar e enviar aos clientes. O guia de [tráfego pago para imobiliárias](/blog/trafego-pago-para-imobiliarias/) mostra como esses vídeos funcionam nos anúncios.
+
+Os vídeos de marca da construtora, como institucional e entregas de obra, completam o material do lançamento, como descreve a solução de [vídeo para construtoras e incorporadoras](/solucoes/video-imobiliario-para-construtoras-e-incorporadoras/).
+

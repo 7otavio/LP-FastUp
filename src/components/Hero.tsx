@@ -31,9 +31,9 @@ export function Hero() {
             </h1>
 
             <p className="hero-body mt-7 max-w-xl text-lg leading-relaxed text-ink-200">
-              Marketing digital feito exclusivamente para quem vende imóveis. Unimos
-              produção de vídeo, tráfego pago e estratégia para transformar
-              visibilidade em <span className="text-white">contatos reais e vendas</span>.
+              Marketing digital feito exclusivamente para quem vende imóveis em Belo Horizonte
+              e região metropolitana. Unimos produção de vídeo, tráfego pago e estratégia para
+              transformar visibilidade em <span className="text-white">contatos reais e vendas</span>.
             </p>
 
             <div className="hero-pills mt-7 flex flex-wrap gap-2.5">
