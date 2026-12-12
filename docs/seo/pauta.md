@@ -117,7 +117,7 @@ Decisões desta rodada:
 
 - **Novo serviço em `SERVICOS`: `site` (Site e landing page).** O Otávio confirmou que a Fast Up vende site e landing page. Daí as 4 soluções `site-para-*`.
 - **Exceção à regra "nada de páginas por cidade":** existe uma única página regional, `/marketing-imobiliario-bh/`, porque o Perfil da Empresa no Google é de BH e região metropolitana. As cidades aparecem no texto; não há uma página por cidade, e nenhuma outra página regional deve ser criada.
-- **/proprietarios/ sem corretagem:** a Fast Up não tem CRECI, então a página oferece marketing para quem vende (vídeo e anúncios), sem intermediação e sem comissão.
+- **/proprietarios/ sem corretagem (substituída em 12/12/2026):** a Fast Up tem CRECI. A página virou `/vender-meu-imovel/`, com a palavra-chave "vender meu imóvel", e oferece divulgação e venda. O número do CRECI ainda não está na página.
 - **Nicho das soluções de site:** usa o mesmo texto de `nicho` das soluções de tráfego e vídeo (por exemplo, "lançamentos na planta"), para o mapa de soluções e o bloco "Combine com" juntarem os três serviços do mesmo tipo de operação.
 - **Títulos:** páginas novas com até 60 caracteres; o validador avisa acima disso. Os 36 títulos antigos acima de 60 continuam como aviso e devem ser revistos com os dados do Search Console.
 - **Reforço de páginas perto da primeira página:** `/blog/crm-imobiliario/` ganhou a seção "CRM para corretor autônomo" (consulta "crm corretor", posição 8) e `/blog/conteudo-para-corretor-de-imoveis/` teve a seção de ideias renomeada para "Ideias de conteúdo para corretor de imóveis" (posição 18). As duas com `updatedDate: 2026-12-01`.

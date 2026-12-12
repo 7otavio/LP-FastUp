@@ -27,8 +27,11 @@ export const AREA = {
   cidades: ['Belo Horizonte', 'Contagem', 'Betim', 'Nova Lima', 'Sabará', 'Santa Luzia', 'Lagoa Santa', 'Vespasiano', 'Ribeirão das Neves', 'Ibirité', 'Brumadinho', 'Pedro Leopoldo'],
 } as const;
 
-/** Data da última alteração da home e da /proprietarios/ (lastmod no sitemap). */
+/** Data da última alteração da home, da /marketing-imobiliario-bh/ e da /sobre/ (lastmod no sitemap). */
 export const PAGINAS_FIXAS_ATUALIZADAS = '2026-12-01';
+
+/** Data da última alteração da /vender-meu-imovel/ (lastmod no sitemap). */
+export const VENDER_ATUALIZADA = '2026-12-12';
 
 /** Categorias do blog. Cada categoria tem (ou terá) um post pilar. */
 export const CATEGORIES = [
@@ -111,7 +114,7 @@ export const FOOTER_LINKS = {
     { href: '/solucoes/#video-imobiliario', label: 'Vídeo imobiliário por tipo de imóvel' },
     { href: '/solucoes/#site', label: 'Site e landing page' },
     { href: '/marketing-imobiliario-bh/', label: 'Marketing imobiliário em BH' },
-    { href: '/proprietarios/', label: 'Para proprietários' },
+    { href: '/vender-meu-imovel/', label: 'Vender meu imóvel' },
     { href: '/sobre/', label: 'Sobre a Fast Up' },
   ],
 };

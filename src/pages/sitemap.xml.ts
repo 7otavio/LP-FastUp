@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { absolute, getPosts, getSolucoes, postUrl, solucaoUrl } from '@/lib/content';
-import { PAGINAS_FIXAS_ATUALIZADAS } from '@/config/site';
+import { PAGINAS_FIXAS_ATUALIZADAS, VENDER_ATUALIZADA } from '@/config/site';
 
 const day = (date: Date) => date.toISOString().slice(0, 10);
 
@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
 
   const urls: { loc: string; lastmod?: string }[] = [
     { loc: '/', lastmod: PAGINAS_FIXAS_ATUALIZADAS },
-    { loc: '/proprietarios/', lastmod: PAGINAS_FIXAS_ATUALIZADAS },
+    { loc: '/vender-meu-imovel/', lastmod: VENDER_ATUALIZADA },
     { loc: '/marketing-imobiliario-bh/', lastmod: PAGINAS_FIXAS_ATUALIZADAS },
     { loc: '/sobre/', lastmod: PAGINAS_FIXAS_ATUALIZADAS },
     { loc: '/blog/', lastmod: latest ? day(latest) : undefined },

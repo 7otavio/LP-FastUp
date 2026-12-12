@@ -1,0 +1,33 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import App from '@/App';
+import { ORGANIZATION, absolute, breadcrumbLd, faqLd } from '@/lib/content';
+import { AREA } from '@/config/site';
+import { FAQ_PROPRIETARIO } from '@/data/proprietarios';
+
+const title = 'Quer vender seu imóvel? Conte com nossa imobiliária';
+const description = 'Quer vender seu imóvel? Cuidamos da divulgação com fotos profissionais, vídeos e anúncios digitais para atrair potenciais compradores.';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Venda de imóveis para proprietários',
+    serviceType: 'Divulgação e venda de imóveis',
+    provider: ORGANIZATION,
+    areaServed: AREA.cidades.map((cidade) => ({ '@type': 'City', name: `${cidade}, MG` })),
+    url: absolute('/vender-meu-imovel/'),
+  },
+  breadcrumbLd([{ name: 'Início', path: '/' }, { name: 'Vender meu imóvel', path: '/vender-meu-imovel/' }]),
+  faqLd(FAQ_PROPRIETARIO),
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  ogImage={{ src: '/assets/vender-meu-imovel-sala-de-estar.jpg', width: 1200, height: 900, alt: 'Sala de estar iluminada de um imóvel à venda' }}
+  jsonLd={jsonLd}
+>
+  <div id="root"><App client:idle page="proprietarios" /></div>
+</BaseLayout>

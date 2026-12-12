@@ -1,55 +1,101 @@
 /**
- * Conteúdo da página /proprietarios/ (usado pelo componente React e pelo schema FAQPage da rota Astro).
- * A Fast Up não tem CRECI: a página oferece marketing para quem vende, nunca intermediação.
+ * Conteúdo da página /vender-meu-imovel/ (usado pelo componente React e pelo schema FAQPage da rota Astro).
+ * Palavra-chave principal: "vender meu imóvel". A Fast Up tem CRECI (confirmado pelo Otávio em 12/12/2026)
+ * e cuida da divulgação e da venda.
  */
+
+export const DIFERENCIAIS_PROPRIETARIO = [
+  {
+    titulo: 'Fotos profissionais do imóvel',
+    texto: 'Ambientes arrumados, boa luz e os ângulos que mostram o espaço de verdade. A foto é a primeira coisa que o comprador vê no anúncio.',
+  },
+  {
+    titulo: 'Vídeo com roteiro e edição',
+    texto: 'Gravamos o imóvel na ordem de uma visita, da fachada aos cômodos, com legendas e cortes curtos para as redes sociais.',
+  },
+  {
+    titulo: 'Anúncios digitais na região certa',
+    texto: 'Campanhas no Instagram e no Facebook para pessoas com perfil de comprador, nas cidades e nos bairros que fazem sentido para o seu imóvel.',
+  },
+  {
+    titulo: 'Atendimento até a venda',
+    texto: 'Recebemos os interessados, tiramos as dúvidas, combinamos as visitas com você e levamos as propostas para a sua decisão.',
+  },
+];
 
 export const ETAPAS_PROPRIETARIO = [
   {
     titulo: 'Conversa sobre o imóvel',
-    texto: 'Você conta pelo WhatsApp onde fica o imóvel, o tipo, o valor pedido e quem vai atender os interessados: você mesmo ou o corretor de sua confiança.',
+    texto: 'Você conta pelo WhatsApp onde fica o imóvel, o tipo, o valor que espera e o prazo que tem em mente.',
   },
   {
-    titulo: 'Gravação no imóvel',
-    texto: 'Combinamos um horário, deixamos os ambientes prontos e gravamos com roteiro: fachada, entorno, cômodos e diferenciais, na ordem de uma visita de verdade.',
+    titulo: 'Fotos e vídeo no local',
+    texto: 'Combinamos um horário, deixamos os ambientes prontos e registramos fachada, entorno, cômodos e diferenciais.',
   },
   {
-    titulo: 'Anúncios para quem pode comprar',
-    texto: 'Com o vídeo editado, montamos campanhas no Instagram e no Facebook para pessoas com perfil de comprador na região do imóvel.',
+    titulo: 'Divulgação do imóvel',
+    texto: 'Com o material pronto, colocamos os anúncios no ar para quem procura um imóvel como o seu na região.',
   },
   {
-    titulo: 'Contatos no WhatsApp',
-    texto: 'Os interessados chegam direto no WhatsApp de quem vai atender, com a mensagem já dizendo de qual imóvel se trata. Visita e negociação ficam com você ou com o seu corretor.',
+    titulo: 'Visitas, propostas e venda',
+    texto: 'Atendemos os interessados, acompanhamos as visitas e conduzimos a negociação. A decisão final é sempre sua.',
   },
 ];
 
 export const ENTREGAS_PROPRIETARIO = [
-  'Vídeo do imóvel editado, com legendas, para anúncio e redes sociais',
-  'Cortes curtos para Reels e Stories',
-  'Texto de anúncio com as informações que o comprador procura',
-  'Campanha no Meta Ads direcionada à região do imóvel',
-  'Contatos chegando no WhatsApp de quem vai atender',
-  'Acompanhamento da campanha e ajustes durante a divulgação',
+  'Fotos profissionais do imóvel, prontas para os anúncios',
+  'Vídeo editado, com legendas, e cortes para Reels e Stories',
+  'Texto do anúncio com as informações que o comprador procura',
+  'Campanha no Instagram e no Facebook direcionada à região do imóvel',
+  'Atendimento aos interessados e agendamento das visitas',
+  'Acompanhamento da negociação até a venda',
+];
+
+/** Guias do blog que ajudam quem vai vender (links internos por assunto). */
+export const GUIAS_PROPRIETARIO = [
+  {
+    titulo: 'Como definir o preço do imóvel',
+    texto: 'Comece por imóveis parecidos na mesma região e considere estado de conservação, vagas e andar. Preço muito acima do mercado afasta o comprador logo no anúncio.',
+    href: '/blog/como-precificar-imovel-para-venda/',
+    link: 'Ver como precificar um imóvel para venda',
+  },
+  {
+    titulo: 'Como preparar a casa para as fotos',
+    texto: 'Guarde objetos pessoais, abra cortinas, acenda as luzes e resolva os reparos pequenos. O comprador precisa enxergar o espaço, não a bagunça do dia a dia.',
+    href: '/blog/como-fotografar-imovel-com-celular/',
+    link: 'Ver como fotografar um imóvel',
+  },
+  {
+    titulo: 'Onde o imóvel deve ser anunciado',
+    texto: 'Portais, redes sociais e anúncios pagos alcançam pessoas em momentos diferentes da busca. O melhor caminho depende do tipo de imóvel e da região.',
+    href: '/blog/como-anunciar-imoveis-na-internet/',
+    link: 'Ver como anunciar imóveis na internet',
+  },
 ];
 
 export const FAQ_PROPRIETARIO = [
   {
-    pergunta: 'A Fast Up cobra comissão sobre a venda?',
-    resposta: 'Não. A Fast Up faz o marketing do imóvel, não a intermediação: não cobra comissão sobre a venda e não participa da negociação. O valor do trabalho de vídeo e anúncios é combinado antes, na conversa pelo WhatsApp.',
+    pergunta: 'O que preciso fazer para vender meu imóvel com a Fast Up?',
+    resposta: 'Basta chamar no WhatsApp e contar onde fica o imóvel, o tipo e o valor que você espera. A partir daí combinamos as fotos e o vídeo, colocamos os anúncios no ar e atendemos os interessados.',
   },
   {
-    pergunta: 'Preciso dar exclusividade para a Fast Up?',
-    resposta: 'Não. Como a Fast Up não intermedeia a venda, não existe exclusividade de venda com a gente. Se o imóvel estiver com um corretor ou uma imobiliária, o vídeo e os anúncios trabalham junto com eles, e os contatos vão para quem você indicar.',
+    pergunta: 'Quanto custa vender meu imóvel com a Fast Up?',
+    resposta: 'As condições dependem do imóvel e do trabalho de divulgação. Tudo é explicado na conversa inicial e combinado por escrito antes de o anúncio ir ao ar, para você decidir com clareza.',
   },
   {
-    pergunta: 'Em quanto tempo o imóvel vende?',
-    resposta: 'Ninguém consegue prometer prazo: a venda depende do preço, da localização, do estado do imóvel e do momento do mercado. O marketing apresenta bem o imóvel e leva o anúncio a quem tem perfil de comprador. O tempo de gravação e de campanha é combinado na conversa inicial.',
+    pergunta: 'Em quanto tempo consigo vender meu imóvel?',
+    resposta: 'Ninguém consegue prometer prazo: a venda depende do preço, da localização, do estado do imóvel e do momento do mercado. O que está ao nosso alcance é apresentar bem o imóvel, divulgar para quem tem perfil de comprador e responder rápido aos interessados.',
   },
   {
-    pergunta: 'Quais documentos preciso separar?',
-    resposta: 'Para o marketing, basta liberar o acesso ao imóvel para a gravação e passar as informações do anúncio: metragem, quartos, vagas, valor pedido e condomínio, se houver. A documentação da venda, como matrícula, certidões e contrato, fica com você e com o profissional que conduzir a negociação.',
+    pergunta: 'Quais documentos preciso para vender meu imóvel?',
+    resposta: 'Em geral, são pedidos a matrícula atualizada do imóvel, os documentos pessoais dos proprietários, o carnê do IPTU e, em prédios e condomínios, a declaração de quitação do condomínio. A lista pode mudar em casos como financiamento, inventário ou divórcio, então confirme o seu caso antes de assinar qualquer contrato.',
   },
   {
-    pergunta: 'Vocês atendem fora de Belo Horizonte?',
-    resposta: 'As gravações presenciais são em Belo Horizonte e na região metropolitana. Os anúncios podem ser feitos para imóveis de outras cidades; se o imóvel fica fora da região, chame no WhatsApp para ver como fica a gravação.',
+    pergunta: 'Posso vender um imóvel que ainda está financiado?',
+    resposta: 'Sim, na maioria dos casos. O saldo devedor costuma ser quitado na própria venda ou no financiamento do comprador, conforme as regras do banco. Peça ao banco o saldo atualizado e conte essa informação na primeira conversa.',
+  },
+  {
+    pergunta: 'Vocês atendem imóveis fora de Belo Horizonte?',
+    resposta: 'As fotos e gravações presenciais são em Belo Horizonte e na região metropolitana. Se o seu imóvel fica em outra cidade, chame no WhatsApp para ver como podemos ajudar.',
   },
 ];

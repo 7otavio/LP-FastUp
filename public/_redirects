@@ -1,1 +1,9 @@
-/proprietarios.html    /proprietarios/    301
+/proprietarios         /vender-meu-imovel/    301
+/proprietarios/        /vender-meu-imovel/    301
+/proprietarios.html    /vender-meu-imovel/    301
+# Endereço interno do Netlify: evita o site duplicado no Google.
+https://sejafastup.netlify.app/*    https://sejafastup.com.br/:splat    301!
+# Imagens renomeadas em 12/12/2026.
+/assets/interior.jpg         /assets/vender-meu-imovel-sala-de-estar.jpg         301
+/assets/interior.webp        /assets/vender-meu-imovel-sala-de-estar.webp        301
+/assets/interior-800.webp    /assets/vender-meu-imovel-sala-de-estar-800.webp    301

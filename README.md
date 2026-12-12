@@ -43,7 +43,7 @@ Para publicação manual, execute `npm run check` e envie a pasta `dist/` pelo N
 
 ## Estrutura
 
-- `src/pages/`: rotas do site. `index.astro` e `proprietarios.astro` carregam a landing em React; `blog/` e `solucoes/` geram as páginas de conteúdo; `sitemap.xml.ts` gera o sitemap com todas as páginas.
+- `src/pages/`: rotas do site. `index.astro` e `vender-meu-imovel.astro` carregam a landing em React; `blog/` e `solucoes/` geram as páginas de conteúdo; `sitemap.xml.ts` gera o sitemap com todas as páginas.
 - `src/App.tsx` e `src/components/`: landing (seções, navegação e componentes visuais).
 - `src/components/site/`: componentes das páginas de conteúdo: cabeçalho (com menu móvel e barra de leitura), breadcrumb, cards de post e de solução (`PostCard`, `SolucaoCard`), sumário, FAQ, compartilhar, autoria, chamada para ação e o filtro reutilizável (`Filtro.astro`) dos índices.
 - `src/index.css`: design system (camada `components`): tipografia (`display-1`, `lead`, `eyebrow`), botões (`btn` + `btn-primary`/`btn-secondary`/`btn-ghost` + tamanhos), cards, badges, chips de filtro, campos, estados (vazio, sucesso, erro, carregando), mídia com fallback e o estilo dos artigos (`.article`, tabelas roláveis).
@@ -56,12 +56,12 @@ Para publicação manual, execute `npm run check` e envie a pasta `dist/` pelo N
 - `docs/seo/pauta.md`: histórico das rodadas de conteúdo.
 - `docs/redesign/checklist-48-paginas.md`: reformulação visual de dezembro de 2026, página por página.
 - `public/`: logos, imagens, favicon, fontes (`fonts/`, Sora e Inter hospedadas no site), vídeos do portfólio (`videos/portfolio/`), `robots.txt`, `_redirects` e `404.html`.
-- `src/data/`: textos da /proprietarios/ e lista do portfólio (vídeos reais da Fast Up).
+- `src/data/`: textos da /vender-meu-imovel/ e lista do portfólio (vídeos reais da Fast Up).
 
 ## Páginas
 
 - `/`: serviços, quem somos, curso, conteúdo e soluções, e contato. A landing é renderizada no build (HTML completo) e hidratada no navegador (`client:load`).
-- `/proprietarios/`: marketing para quem vai vender o imóvel, sem intermediação (a Fast Up não tem CRECI). `/proprietarios.html` redireciona para cá.
+- `/vender-meu-imovel/`: divulgação e venda de imóveis para proprietários (palavra-chave "vender meu imóvel"). `/proprietarios/` e `/proprietarios.html` redirecionam para cá.
 - `/marketing-imobiliario-bh/`: a única página regional (BH e região metropolitana).
 - `/sobre/`: quem é a Fast Up, área de atendimento e contato.
 - `/blog/` e `/blog/<slug>/`: posts.
